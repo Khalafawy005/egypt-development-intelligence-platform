@@ -1,0 +1,168 @@
+﻿table,column,dtype,description_ar,aggregation
+population_governorate_2024,population_total,int64,إجمالي السكان بالداخل لكل الأعمار؛ ليس السكان15+ أو قوة العمل,See source scope and row grain.
+population_governorate_2024,population_female,int64,الإناث لكل الأعمار,See source scope and row grain.
+population_governorate_2024,population_male,int64,الذكور لكل الأعمار,See source scope and row grain.
+population_governorate_2024,population_rural,int64,سكان الريف لكل الأعمار,See source scope and row grain.
+population_governorate_2024,population_rural_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_governorate_2024,population_rural_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_governorate_2024,population_urban,int64,سكان الحضر لكل الأعمار,See source scope and row grain.
+population_governorate_2024,population_urban_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_governorate_2024,population_urban_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_governorate_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,See source scope and row grain.
+population_governorate_2024,source_row_label,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_governorate_2024,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,See source scope and row grain.
+population_governorate_2024,governorate_name_ar,str,اسم المحافظة بالعربية,See source scope and row grain.
+population_governorate_2024,population_reference_date,str,تاريخ تقدير السكان1يوليو2024؛ ليس1يناير أو متوسط ربع,See source scope and row grain.
+population_governorate_2024,population_year,int64,سنة التقدير2024,See source scope and row grain.
+population_governorate_2024,population_scope,str,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_governorate_2024,source_pdf_page,int64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_governorate_2024,population_urban_pct,float64,سكان الحضر ÷ إجمالي سكان المحافظة ×100,Recompute ratios from sums; never sum governorate rates.
+population_governorate_2024,population_female_pct,float64,الإناث ÷ إجمالي سكان المحافظة ×100,Recompute ratios from sums; never sum governorate rates.
+population_by_residence_sex_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,See source scope and row grain.
+population_by_residence_sex_2024,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,See source scope and row grain.
+population_by_residence_sex_2024,residence,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_by_residence_sex_2024,sex,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_by_residence_sex_2024,population,int64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_by_residence_sex_2024,population_reference_date,str,تاريخ تقدير السكان1يوليو2024؛ ليس1يناير أو متوسط ربع,See source scope and row grain.
+population_by_residence_sex_2024,population_year,int64,سنة التقدير2024,See source scope and row grain.
+population_national_2024,population_total,int64,إجمالي السكان بالداخل لكل الأعمار؛ ليس السكان15+ أو قوة العمل,See source scope and row grain.
+population_national_2024,population_female,int64,الإناث لكل الأعمار,See source scope and row grain.
+population_national_2024,population_male,int64,الذكور لكل الأعمار,See source scope and row grain.
+population_national_2024,population_rural,int64,سكان الريف لكل الأعمار,See source scope and row grain.
+population_national_2024,population_rural_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_national_2024,population_rural_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_national_2024,population_urban,int64,سكان الحضر لكل الأعمار,See source scope and row grain.
+population_national_2024,population_urban_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_national_2024,population_urban_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_national_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,See source scope and row grain.
+population_national_2024,source_row_label,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+population_national_2024,population_reference_date,str,تاريخ تقدير السكان1يوليو2024؛ ليس1يناير أو متوسط ربع,See source scope and row grain.
+population_national_2024,population_year,int64,سنة التقدير2024,See source scope and row grain.
+population_national_2024,population_scope,str,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+population_national_2024,source_pdf_page,int64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+development_governorate_master_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,See source scope and row grain.
+development_governorate_master_2024,teachers_total,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,teachers_female,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,teachers_male,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,pupils_total,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,pupils_female,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,pupils_male,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,classes,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,education_units,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,academic_year,str,عام التعليم الدراسي2023/2024، وليس السنة الميلادية2024 تمامًا,See source scope and row grain.
+development_governorate_master_2024,academic_start_year,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,academic_end_year,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,country_code,str,كود الدولة EGY,See source scope and row grain.
+development_governorate_master_2024,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,See source scope and row grain.
+development_governorate_master_2024,governorate_name_ar,str,اسم المحافظة بالعربية,See source scope and row grain.
+development_governorate_master_2024,pupils_per_teacher,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,pupils_per_class,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,female_pupils_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,female_teachers_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,technical_pupils_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,labor_calendar_year,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_population_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_labor_force_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_employed_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_unemployed_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_unemployment_rate_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,labor_participation_rate_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,labor_employment_to_population_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,labor_records_labor_force_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,labor_data_available,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,period_alignment,str,ربط سياقي بين تعليم2023/24 وقوة عاملة وصحة2024؛ ليس تتبع أفراد,See source scope and row grain.
+development_governorate_master_2024,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,See source scope and row grain.
+development_governorate_master_2024,gov_dialysis_devices,float64,عدد أجهزة الغسيل الكلوي؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,gov_oxygen_cylinders,int64,عدد أسطوانات الأكسجين؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,gov_incubators,float64,عدد الحضانات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,gov_icu_beds,float64,عدد أسرة العناية المركزة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,gov_beds,int64,عدد الأسرة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,gov_hospitals,int64,عدد المستشفيات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,See source scope and row grain.
+development_governorate_master_2024,directorate_health_assistants_female,float64,المعاونون الصحيون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_health_assistants_male,float64,المعاونون الصحيون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_nurses_female,int64,هيئة التمريض - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_nurses_male,int64,هيئة التمريض - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_dentists_female,int64,أطباء الأسنان - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_dentists_male,int64,أطباء الأسنان - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_pharmacists_female,int64,الصيادلة - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_pharmacists_male,int64,الصيادلة - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_physicians_female,int64,الأطباء البشريون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_physicians_male,int64,الأطباء البشريون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_physicians_total,int64,الأطباء البشريون - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_dentists_total,int64,أطباء الأسنان - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_pharmacists_total,int64,الصيادلة - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,directorate_nurses_total,int64,هيئة التمريض - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,See source scope and row grain.
+development_governorate_master_2024,phc_family_planning_mobile_clinics,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_family_planning_fixed_rural,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_family_planning_fixed_urban,int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_health_offices,int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_primary_care_facilities_total,int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_rural_family_medicine_units,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_urban_comprehensive_insurance_facilities,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_urban_family_medicine_centers,int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_urban_centers,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_child_care_units,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,phc_comprehensive_urban_clinics,float64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,See source scope and row grain.
+development_governorate_master_2024,private_reported_oxygen_cylinders,int64,عدد أسطوانات الأكسجين؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,See source scope and row grain.
+development_governorate_master_2024,private_reported_incubators,float64,عدد الحضانات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,See source scope and row grain.
+development_governorate_master_2024,private_reported_icu_beds,int64,عدد أسرة العناية المركزة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,See source scope and row grain.
+development_governorate_master_2024,private_reported_beds,int64,عدد الأسرة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,See source scope and row grain.
+development_governorate_master_2024,private_reported_hospitals,int64,عدد المستشفيات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,See source scope and row grain.
+development_governorate_master_2024,ambulance_vehicles,int64,عدد مركبات الخدمة الإسعافية؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,ambulance_centers,int64,عدد مراكز الإسعاف؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,See source scope and row grain.
+development_governorate_master_2024,covered_hospitals_reported_sum,int64,المستشفيات الحكومية + الخاصة المستجيبة فقط؛ ليست جميع مستشفيات إطار الخاص,See source scope and row grain.
+development_governorate_master_2024,covered_beds_reported_sum,int64,الأسرة الحكومية + الخاصة المستجيبة فقط حسب تغطية النشرة,See source scope and row grain.
+development_governorate_master_2024,private_detail_response_caveat,str,تنبيه تغطية القطاع الخاص:1153مستشفى مستجيبًا من إطار1529؛ لم نطبق أي تضخيم أو تعويض,See source scope and row grain.
+development_governorate_master_2024,staff_scope,str,نطاق أعداد العاملين هو مديريات الشؤون الصحية فقط,See source scope and row grain.
+development_governorate_master_2024,per_capita_status,str,حالة حساب معدلات الخدمات بمقامات سكان المحافظات الرسمية,See source scope and row grain.
+development_governorate_master_2024,population_total,int64,إجمالي السكان بالداخل لكل الأعمار؛ ليس السكان15+ أو قوة العمل,See source scope and row grain.
+development_governorate_master_2024,population_female,int64,الإناث لكل الأعمار,See source scope and row grain.
+development_governorate_master_2024,population_male,int64,الذكور لكل الأعمار,See source scope and row grain.
+development_governorate_master_2024,population_rural,int64,سكان الريف لكل الأعمار,See source scope and row grain.
+development_governorate_master_2024,population_rural_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+development_governorate_master_2024,population_rural_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+development_governorate_master_2024,population_urban,int64,سكان الحضر لكل الأعمار,See source scope and row grain.
+development_governorate_master_2024,population_urban_female,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+development_governorate_master_2024,population_urban_male,int64,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+development_governorate_master_2024,population_reference_date,str,تاريخ تقدير السكان1يوليو2024؛ ليس1يناير أو متوسط ربع,See source scope and row grain.
+development_governorate_master_2024,population_year,int64,سنة التقدير2024,See source scope and row grain.
+development_governorate_master_2024,population_scope,str,عدد سكان الفئة المحددة باسم العمود في1يوليو2024؛ المصدر صفحة1,See source scope and row grain.
+development_governorate_master_2024,population_urban_pct,float64,سكان الحضر ÷ إجمالي سكان المحافظة ×100,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,population_female_pct,float64,الإناث ÷ إجمالي سكان المحافظة ×100,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,education_units_per_10k,float64,المدارس والمعاهد حسب النشرة لكل10آلاف نسمة؛ Contextual all-age population denominator; not an enrollment rate or unique-building count,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,education_teachers_per_10k,float64,المدرسون بالتعليم قبل الجامعي لكل10آلاف نسمة؛ Contextual all-age population denominator; not pupils per teacher,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,education_classes_per_10k,float64,الفصول بالتعليم قبل الجامعي لكل10آلاف نسمة؛ Not class density; class density is pupils divided by classes,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,gov_hospitals_per_10k,float64,المستشفيات الحكومية في نطاق جدول2 لكل10آلاف نسمة؛ Source table2 coverage only,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,gov_beds_per_10k,float64,الأسرة الحكومية في نطاق جدول2 لكل10آلاف نسمة؛ Source table2 coverage only,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,private_reported_hospitals_per_10k,float64,المستشفيات الخاصة المستجيبة لكل10آلاف نسمة؛ 1153 respondents from1529-frame; not complete private sector,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,private_reported_beds_per_10k,float64,أسرة المستشفيات الخاصة المستجيبة لكل10آلاف نسمة؛ Partial response; no response-rate inflation,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,covered_hospitals_reported_per_10k,float64,المستشفيات المغطاة بالجداول لكل10آلاف نسمة؛ Government plus responding private; not every facility in Egypt,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,covered_beds_reported_per_10k,float64,الأسرة المغطاة بالجداول لكل10آلاف نسمة؛ Government plus responding private; affected by source coverage and affiliation,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,directorate_physicians_per_10k,float64,"أطباء مديريات الشؤون الصحية لكل10آلاف نسمة؛ Health affairs directorates only, NOT all doctors",Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,directorate_nurses_per_10k,float64,"تمريض مديريات الشؤون الصحية لكل10آلاف نسمة؛ Health affairs directorates only, NOT all nurses",Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,phc_facilities_per_10k,float64,منشآت الرعاية الأولية حسب جدول27 لكل10آلاف نسمة؛ Published primary-care total; do not add its components again,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,ambulance_centers_per_10k,float64,مراكز الإسعاف لكل10آلاف نسمة؛ Regional subtotal rows excluded,Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,ambulance_vehicles_per_10k,float64,"مركبات الخدمة الإسعافية لكل10آلاف نسمة؛ Vehicle counts, not ambulance trips or response times",Recompute ratios from sums; never sum governorate rates.
+development_governorate_master_2024,population_is_labor_denominator,int64,دائمًا0: لا يعاد حساب البطالة أو المشاركة باستخدام سكان كل الأعمار,See source scope and row grain.
+national_service_indicators_2024,indicator,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+national_service_indicators_2024,label_ar,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+national_service_indicators_2024,numerator_sum,int64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+national_service_indicators_2024,population_total,int64,إجمالي السكان بالداخل لكل الأعمار؛ ليس السكان15+ أو قوة العمل,See source scope and row grain.
+national_service_indicators_2024,value,float64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+national_service_indicators_2024,unit,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+national_service_indicators_2024,population_reference_date,str,تاريخ تقدير السكان1يوليو2024؛ ليس1يناير أو متوسط ربع,See source scope and row grain.
+national_service_indicators_2024,scope_caveat,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,indicator,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,numerator,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,denominator,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,multiplier,int64,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,domain,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,label_ar,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,numerator_period,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,denominator_date,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+indicator_catalog,scope_caveat,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+dim_governorate,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,See source scope and row grain.
+dim_governorate,governorate_code,string,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+dim_governorate,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,See source scope and row grain.
+dim_governorate,governorate_name_en,str,مفتاح أو وصف موثق فيREADME_AR.md وقاموس المؤشرات,See source scope and row grain.
+dim_governorate,governorate_name_ar,str,اسم المحافظة بالعربية,See source scope and row grain.

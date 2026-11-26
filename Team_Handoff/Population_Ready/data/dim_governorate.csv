@@ -1,0 +1,28 @@
+﻿governorate_id,governorate_code,region_key,governorate_name_en,governorate_name_ar
+1,01,EGY-01,Cairo,القاهرة
+2,02,EGY-02,Alexandria,الإسكندرية
+3,03,EGY-03,Port Said,بورسعيد
+4,04,EGY-04,Suez,السويس
+11,11,EGY-11,Damietta,دمياط
+12,12,EGY-12,Dakahlia,الدقهلية
+13,13,EGY-13,Sharqia,الشرقية
+14,14,EGY-14,Qalyubia,القليوبية
+15,15,EGY-15,Kafr El Sheikh,كفر الشيخ
+16,16,EGY-16,Gharbia,الغربية
+17,17,EGY-17,Monufia,المنوفية
+18,18,EGY-18,Beheira,البحيرة
+19,19,EGY-19,Ismailia,الإسماعيلية
+21,21,EGY-21,Giza,الجيزة
+22,22,EGY-22,Beni Suef,بني سويف
+23,23,EGY-23,Fayoum,الفيوم
+24,24,EGY-24,Minya,المنيا
+25,25,EGY-25,Assiut,أسيوط
+26,26,EGY-26,Sohag,سوهاج
+27,27,EGY-27,Qena,قنا
+28,28,EGY-28,Aswan,أسوان
+29,29,EGY-29,Luxor,الأقصر
+31,31,EGY-31,Red Sea,البحر الأحمر
+32,32,EGY-32,New Valley,الوادي الجديد
+33,33,EGY-33,Matrouh,مطروح
+34,34,EGY-34,North Sinai,شمال سيناء
+35,35,EGY-35,South Sinai,جنوب سيناء

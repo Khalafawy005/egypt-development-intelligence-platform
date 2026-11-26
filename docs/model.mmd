@@ -1,0 +1,10 @@
+flowchart TD
+  G[Dim_Governorate] -->|1 to many| P[Fact_Population]
+  G -->|1 to many| E[Fact_Education]
+  G -->|1 to many| ES[Fact_Education_Stage]
+  G -->|1 to many| H[Fact_Health]
+  G -->|1 to many| LA[Fact_Labor_Annual]
+  G -->|1 to many| LQ[Fact_Labor_Quarter]
+  ST[Dim_Education_Stage] -->|1 to many| ES
+  Q[Dim_Quarter] -->|1 to many| LQ
+  C[Governorate_Coordinates] <-->|1 to 1 retained lookup| G

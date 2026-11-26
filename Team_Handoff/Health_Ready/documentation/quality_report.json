@@ -1,0 +1,562 @@
+{
+  "status": "passed",
+  "checks_passed": 75,
+  "checks": [
+    {
+      "check": "source_page_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "government_capacity_unique_geographies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "government_capacity_national_plus27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "government_capacity_dialysis_devices_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 8084,
+        "national": 8084,
+        "missing_governorates": 1
+      }
+    },
+    {
+      "check": "government_capacity_oxygen_cylinders_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 30819,
+        "national": 30819,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "government_capacity_incubators_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 2708,
+        "national": 2708,
+        "missing_governorates": 5
+      }
+    },
+    {
+      "check": "government_capacity_icu_beds_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 4655,
+        "national": 4655,
+        "missing_governorates": 1
+      }
+    },
+    {
+      "check": "government_capacity_beds_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 84225,
+        "national": 84225,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "government_capacity_hospitals_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 677,
+        "national": 677,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_unique_geographies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_workforce_national_plus27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_workforce_health_assistants_female_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 108,
+        "national": 108,
+        "missing_governorates": 16
+      }
+    },
+    {
+      "check": "directorate_workforce_health_assistants_male_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 11307,
+        "national": 11307,
+        "missing_governorates": 1
+      }
+    },
+    {
+      "check": "directorate_workforce_nurses_female_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 155638,
+        "national": 155638,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_nurses_male_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 19416,
+        "national": 19416,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_dentists_female_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 20238,
+        "national": 20238,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_dentists_male_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 18807,
+        "national": 18807,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_pharmacists_female_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 53089,
+        "national": 53089,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_pharmacists_male_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 22687,
+        "national": 22687,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_physicians_female_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 47466,
+        "national": 47466,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "directorate_workforce_physicians_male_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 40551,
+        "national": 40551,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "primary_care_unique_geographies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary_care_national_plus27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "primary_care_family_planning_mobile_clinics_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 419,
+        "national": 419,
+        "missing_governorates": 4
+      }
+    },
+    {
+      "check": "primary_care_family_planning_fixed_rural_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 4063,
+        "national": 4063,
+        "missing_governorates": 3
+      }
+    },
+    {
+      "check": "primary_care_family_planning_fixed_urban_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 1173,
+        "national": 1173,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "primary_care_health_offices_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 326,
+        "national": 326,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "primary_care_primary_care_facilities_total_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 5206,
+        "national": 5206,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "primary_care_rural_family_medicine_units_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 4221,
+        "national": 4221,
+        "missing_governorates": 3
+      }
+    },
+    {
+      "check": "primary_care_urban_comprehensive_insurance_facilities_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 127,
+        "national": 127,
+        "missing_governorates": 21
+      }
+    },
+    {
+      "check": "primary_care_urban_family_medicine_centers_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 600,
+        "national": 600,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "primary_care_urban_centers_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 46,
+        "national": 46,
+        "missing_governorates": 15
+      }
+    },
+    {
+      "check": "primary_care_child_care_units_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 137,
+        "national": 137,
+        "missing_governorates": 7
+      }
+    },
+    {
+      "check": "primary_care_comprehensive_urban_clinics_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 75,
+        "national": 75,
+        "missing_governorates": 12
+      }
+    },
+    {
+      "check": "private_hospital_capacity_unique_geographies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "private_hospital_capacity_national_plus27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "private_hospital_capacity_oxygen_cylinders_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 25348,
+        "national": 25348,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "private_hospital_capacity_incubators_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 3443,
+        "national": 3443,
+        "missing_governorates": 1
+      }
+    },
+    {
+      "check": "private_hospital_capacity_icu_beds_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 5636,
+        "national": 5636,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "private_hospital_capacity_beds_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 36014,
+        "national": 36014,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "private_hospital_capacity_hospitals_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 1153,
+        "national": 1153,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "ambulance_resources_unique_geographies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ambulance_resources_national_plus27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ambulance_resources_ambulance_vehicles_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 3306,
+        "national": 3306,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "ambulance_resources_ambulance_centers_sum_known_cells",
+      "passed": true,
+      "detail": {
+        "known_sum": 1744,
+        "national": 1744,
+        "missing_governorates": 0
+      }
+    },
+    {
+      "check": "physicians_sex_counts_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "dentists_sex_counts_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pharmacists_sex_counts_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nurses_sex_counts_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_hospitals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_icu_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_incubators",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_dialysis_devices",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_government_capacity_oxygen_cylinders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_private_hospital_capacity_hospitals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_private_hospital_capacity_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_private_hospital_capacity_icu_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_private_hospital_capacity_incubators",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_private_hospital_capacity_oxygen_cylinders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_primary_care_primary_care_facilities_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_primary_care_health_offices",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_ambulance_resources_ambulance_centers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_reference_ambulance_resources_ambulance_vehicles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_staff_reference_physicians",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_staff_reference_dentists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_staff_reference_pharmacists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "directorate_staff_reference_nurses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_combined_hospitals_1830",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_combined_beds_120239",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "existing_context_27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "three_domain_join_27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_health_governorates_matched",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "north_sinai_labor_still_missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "sqlite_integrity",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "table_rows": {
+    "government_capacity": 27,
+    "directorate_workforce": 27,
+    "primary_care": 27,
+    "private_hospital_capacity": 27,
+    "ambulance_resources": 27,
+    "health_governorate_2024": 27,
+    "development_governorate_context_2024": 27,
+    "dim_governorate": 27
+  },
+  "source_file": "Health Services Bulletin 2024.pdf",
+  "source_sha256": "a47fac1b6c7c8fdf081893f419922e351a24c990efc473eccef0cb56cdd830e2",
+  "source_pdf_pages": 218,
+  "data_year": 2024,
+  "publication_date": "2026-01",
+  "source_tables": [
+    2,
+    19,
+    27,
+    32,
+    62
+  ],
+  "null_source_cells": 90,
+  "private_response": {
+    "frame_hospitals": 1529,
+    "responding_hospitals": 1153,
+    "published_response_pct": 75.4,
+    "source_pdf_page": 11
+  },
+  "population_reference": {
+    "national_population": 106556174,
+    "reference_date": "2024-07-01",
+    "source_pdf_page": 21,
+    "not_a_governorate_denominator": true
+  },
+  "limits": [
+    "Selected five tables/six data pages, not the entire bulletin.",
+    "Private sector details have partial response; no imputation or response inflation.",
+    "Directorate workforce is not total governorate health workforce.",
+    "Dash in source means no data; retained null even if observed values sum to national total.",
+    "No governorate per-capita indicators without population denominators.",
+    "Separate health insurance tables are not added to hospital capacities, avoiding potential overlap.",
+    "Education academic2023/24 differs from health and labor calendar2024."
+  ],
+  "source_files_modified": false
+}

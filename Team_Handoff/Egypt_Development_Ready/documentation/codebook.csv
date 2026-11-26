@@ -1,0 +1,75 @@
+﻿domain,code,label_en,label_ar,basis
+sex,1,Male,ذكر,questionnaire pp. 6-29
+sex,2,Female,أنثى,questionnaire pp. 6-29
+residence,1,Urban,حضر,questionnaire pp. 6-29
+residence,2,Rural,ريف,questionnaire pp. 6-29
+education,1,Below reporting age,أقل من سن الإبلاغ عن الحالة التعليمية,questionnaire pp. 6-29
+education,2,Illiterate,أمي,questionnaire pp. 6-29
+education,3,Literacy certificate,شهادة محو أمية,questionnaire pp. 6-29
+education,4,Reads and writes,يقرأ ويكتب,questionnaire pp. 6-29
+education,5,Reads only,يقرأ فقط,questionnaire pp. 6-29
+education,6,Writes only,يكتب فقط,questionnaire pp. 6-29
+education,7,Primary,ابتدائي,questionnaire pp. 6-29
+education,8,Preparatory,إعدادي,questionnaire pp. 6-29
+education,9,General secondary,ثانوية عامة,questionnaire pp. 6-29
+education,10,Al-Azhar secondary,ثانوية أزهرية,questionnaire pp. 6-29
+education,11,International secondary,ثانوي دولي,questionnaire pp. 6-29
+education,12,Technical secondary,ثانوي فني,questionnaire pp. 6-29
+education,13,Post-secondary below university,فوق المتوسط وأقل من الجامعي,questionnaire pp. 6-29
+education,14,University,مؤهل جامعي,questionnaire pp. 6-29
+education,15,Postgraduate,مؤهل فوق جامعي,questionnaire pp. 6-29
+education,16,Other education,تعليم آخر,questionnaire pp. 6-29
+education_group,0,Not applicable under 6,غير منطبق: أقل من 6 سنوات,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,1,Below reporting age,أقل من سن الإبلاغ,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,2,No formal qualification,بدون مؤهل رسمي,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,3,Basic education,تعليم أساسي,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,4,Secondary education,تعليم ثانوي,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,5,Post-secondary below university,فوق المتوسط,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,6,University and above,جامعي فأعلى,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+education_group,7,Other education,تعليم آخر,Project analytical grouping of questionnaire EDU_CODE; not ISCED
+employment_status,1,Employed,مشتغل,SAV variable labels + exact consistency with EMP_CODE_1..4
+employment_status,2,Unemployed,متعطل,SAV variable labels + exact consistency with EMP_CODE_1..4
+employment_status,3,Outside labor force,خارج قوة العمل,SAV variable labels + exact consistency with EMP_CODE_1..4
+employment_status,4,Outside manpower - source classification,خارج القوة البشرية حسب تصنيف المصدر,SAV variable labels + exact consistency with EMP_CODE_1..4
+employment_type,1,Employee for pay,يعمل لدى الغير بأجر,questionnaire pp. 6-29
+employment_type,2,Employer,صاحب عمل يستخدم آخرين,questionnaire pp. 6-29
+employment_type,3,Own-account worker,يعمل لحسابه ولا يستخدم أحدًا,questionnaire pp. 6-29
+employment_type,4,Paid apprentice,متدرب بأجر أو أجر رمزي,questionnaire pp. 6-29
+employment_type,5,Unpaid family worker,يعمل في مشروع أسري بدون أجر,questionnaire pp. 6-29
+sector,1,Government,حكومي,questionnaire pp. 6-29
+sector,2,Public / public business,عام أو أعمال عام,questionnaire pp. 6-29
+sector,3,Private,خاص,questionnaire pp. 6-29
+sector,4,Cooperative,تعاونيات,questionnaire pp. 6-29
+sector,5,NGO / civil association,جمعيات أهلية وما شابهها,questionnaire pp. 6-29
+sector,96,Other,أخرى,questionnaire pp. 6-29
+marital,1,Never married,لم يتزوج أبدًا,questionnaire pp. 6-29
+marital,2,Marriage contract signed,عقد قران,questionnaire pp. 6-29
+marital,3,Married,متزوج,questionnaire pp. 6-29
+marital,4,Divorced,مطلق,questionnaire pp. 6-29
+marital,5,Widowed,أرمل,questionnaire pp. 6-29
+marital,6,Separated,منفصل أو مهجور,questionnaire pp. 6-29
+marital,7,Under 18 - source code,أقل من 18 سنة حسب المصدر,questionnaire pp. 6-29
+pay_period,1,Day,يوم,questionnaire pp. 6-29
+pay_period,2,Week,أسبوع,questionnaire pp. 6-29
+pay_period,3,Month,شهر,questionnaire pp. 6-29
+contract,1,Indefinite contract,عقد غير محدد المدة,questionnaire pp. 6-29
+contract,2,No contract,لا يوجد عقد,questionnaire pp. 6-29
+contract,3,Fixed-term contract,عقد محدد المدة,questionnaire pp. 6-29
+job_nature,1,Permanent,دائم,questionnaire pp. 6-29
+job_nature,2,Temporary,مؤقت,questionnaire pp. 6-29
+job_nature,3,Seasonal,موسمي,questionnaire pp. 6-29
+job_nature,4,Intermittent / casual,متقطع أو عارض,questionnaire pp. 6-29
+difficulty,1,Some difficulty,صعوبة بسيطة,questionnaire pp. 6-29
+difficulty,2,A lot of difficulty,صعوبة كبيرة,questionnaire pp. 6-29
+difficulty,3,Cannot do at all,صعوبة مطلقة,questionnaire pp. 6-29
+difficulty,4,No difficulty,لا يوجد صعوبة,questionnaire pp. 6-29
+smoking,1,Daily,يومي,questionnaire pp. 6-29
+smoking,2,Less than daily,أقل من يومي,questionnaire pp. 6-29
+smoking,3,Does not smoke,لا يدخن على الإطلاق,questionnaire pp. 6-29
+yes_no,1,Yes,نعم,questionnaire pp. 6-29
+yes_no,2,No,لا,questionnaire pp. 6-29
+enrollment,1,Never enrolled,لم يلتحق مطلقًا,questionnaire pp. 6-29
+enrollment,2,Dropped out,التحق وتسرب,questionnaire pp. 6-29
+enrollment,3,Did not complete,التحق ولم يكمل,questionnaire pp. 6-29
+enrollment,4,Currently enrolled,ملتحق حاليًا,questionnaire pp. 6-29
+enrollment,5,Completed studies,خريج أنهى الدراسة,questionnaire pp. 6-29

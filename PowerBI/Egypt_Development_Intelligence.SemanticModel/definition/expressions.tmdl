@@ -1,0 +1,5 @@
+expression DataFolder = "C:\Users\Atef Khalaf\Documents\Codex\2026-10-28\4-104-2023-https-images-openai\outputs\Egypt_Final_Submission\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 485ced60-89f3-43b9-b9fb-a1d548dd366b
+
+	annotation PBI_ResultType = Text
+

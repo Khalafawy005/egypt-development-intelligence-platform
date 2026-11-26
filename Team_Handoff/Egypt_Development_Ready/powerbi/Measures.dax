@@ -1,0 +1,34 @@
+// Create each measure separately. Rates return fractions; format as Percentage.
+// Model: dim_period etc -> dashboard_cube_quarterly, single direction 1:*.
+
+Selected Quarters = COUNTROWS(VALUES(dim_period[period_key]))
+
+Labor Force Estimate =
+DIVIDE(SUM(dashboard_cube_quarterly[labor_force_15plus]), [Selected Quarters])
+
+Employed Estimate =
+DIVIDE(SUM(dashboard_cube_quarterly[employed_15plus]), [Selected Quarters])
+
+Unemployed Estimate =
+DIVIDE(SUM(dashboard_cube_quarterly[unemployed_15plus]), [Selected Quarters])
+
+Population 15plus Estimate =
+DIVIDE(SUM(dashboard_cube_quarterly[population_15plus]), [Selected Quarters])
+
+Unemployment Rate =
+DIVIDE(SUM(dashboard_cube_quarterly[unemployed_15plus]), SUM(dashboard_cube_quarterly[labor_force_15plus]))
+
+Participation Rate =
+DIVIDE(SUM(dashboard_cube_quarterly[labor_force_15plus]), SUM(dashboard_cube_quarterly[population_15plus]))
+
+Employment to Population Ratio =
+DIVIDE(SUM(dashboard_cube_quarterly[employed_15plus]), SUM(dashboard_cube_quarterly[population_15plus]))
+
+Sample Observations = SUM(dashboard_cube_quarterly[records_all_ages])
+
+Labor Force Sample = SUM(dashboard_cube_quarterly[records_labor_force_15plus])
+
+Low Sample Review = IF([Labor Force Sample] < 30, 1, 0)
+
+Unemployment Rate Review Filtered =
+IF([Labor Force Sample] < 30, BLANK(), [Unemployment Rate])

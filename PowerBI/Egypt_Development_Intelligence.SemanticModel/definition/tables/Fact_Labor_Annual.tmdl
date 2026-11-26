@@ -1,0 +1,233 @@
+table Fact_Labor_Annual
+	lineageTag: a3f1eaf3-6350-467b-a782-f976c1538d5c
+
+	measure 'Annual Labor Force' =
+			
+			SUM('Fact_Labor_Annual'[labor_force_15plus])
+		lineageTag: addb80ba-98f8-4456-87ab-3388da3512fe
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Annual Unemployed' =
+			
+			SUM('Fact_Labor_Annual'[unemployed_15plus])
+		lineageTag: 0554bcb4-cbdd-46e6-a31d-4d2bdd3feabb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Annual Unemployment Rate' =
+			
+			DIVIDE([Annual Unemployed], [Annual Labor Force])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 33f680d7-9b09-4465-8cf3-bfab815fa5bc
+
+	measure 'Annual Participation Rate' =
+			
+			DIVIDE(
+			    [Annual Labor Force],
+			    SUM('Fact_Labor_Annual'[population_15plus])
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2fd5e50f-5c2b-4b62-9b50-27f3a3653d80
+
+	measure 'Annual Employment to Population' =
+			
+			DIVIDE(
+			    SUM('Fact_Labor_Annual'[employed_15plus]),
+			    SUM('Fact_Labor_Annual'[population_15plus])
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 6e5843d9-5e2d-41fe-8167-3a144430c40b
+
+	measure 'Labor Governorates Available' =
+			
+			DISTINCTCOUNT('Fact_Labor_Annual'[governorate_id])
+		formatString: 0
+		lineageTag: 180f61be-d6d4-428a-a7be-9a588bb8889f
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: fd3e3fd4-6ea3-42e5-8cbb-dd1088f8419d
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = User
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ea6b8d4-6501-4bb3-abbc-bf352cd1f7df
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_all_ages
+		dataType: int64
+		formatString: 0
+		lineageTag: 945c1a36-cd96-407e-a7a4-d0c879ee09ad
+		summarizeBy: sum
+		sourceColumn: records_all_ages
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_age15plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fa3475b-4251-4bba-8328-2c8729743ca7
+		summarizeBy: sum
+		sourceColumn: records_age15plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_employed_15plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 967571d9-be9d-40b1-a913-f472ae46d128
+		summarizeBy: sum
+		sourceColumn: records_employed_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_unemployed_15plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 55884e7e-e25d-4846-9b3e-2341504389e9
+		summarizeBy: sum
+		sourceColumn: records_unemployed_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column records_labor_force_15plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 0771f34b-e7e9-4406-8141-3ca9a60561ad
+		summarizeBy: sum
+		sourceColumn: records_labor_force_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_15plus
+		dataType: double
+		lineageTag: 62fbbdb0-984d-49d9-805b-78c11c390e51
+		summarizeBy: sum
+		sourceColumn: population_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column employed_15plus
+		dataType: double
+		lineageTag: 83586cc8-b748-439c-a639-6a742353f2a9
+		summarizeBy: sum
+		sourceColumn: employed_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column unemployed_15plus
+		dataType: double
+		lineageTag: 3ed272cf-cc9a-45a8-9405-9abc75d084c9
+		summarizeBy: sum
+		sourceColumn: unemployed_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column labor_force_15plus
+		dataType: double
+		lineageTag: e638f33a-41c5-4db5-bc9b-e252ea215755
+		summarizeBy: sum
+		sourceColumn: labor_force_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column outside_labor_force_15plus
+		dataType: double
+		lineageTag: 1b38c882-3283-4449-a3ca-679e98f31838
+		summarizeBy: sum
+		sourceColumn: outside_labor_force_15plus
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column population_all_ages_survey_estimate
+		dataType: double
+		lineageTag: 25971c22-1132-436a-ab74-2f78256d18d0
+		summarizeBy: sum
+		sourceColumn: population_all_ages_survey_estimate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column unemployment_rate_pct
+		dataType: double
+		lineageTag: 4e5d6bfc-2a92-4cc4-b156-c7b8e010fe09
+		summarizeBy: none
+		sourceColumn: unemployment_rate_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column participation_rate_pct
+		dataType: double
+		lineageTag: 49a902de-89d6-4fd2-aa1d-d6b9a05f0c56
+		summarizeBy: none
+		sourceColumn: participation_rate_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column employment_to_population_pct
+		dataType: double
+		lineageTag: d4dada92-2afd-4162-af8d-75dd46d5aa1b
+		summarizeBy: none
+		sourceColumn: employment_to_population_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column low_labor_force_sample_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 4724c064-dd7e-4a5b-b3f7-5594ceb4fd96
+		summarizeBy: none
+		sourceColumn: low_labor_force_sample_flag
+
+		annotation SummarizationSetBy = User
+
+	column kish_effective_n_labor_force
+		dataType: double
+		lineageTag: 9d7e97fa-177f-455d-9c49-9b2772c2ae8a
+		summarizeBy: none
+		sourceColumn: kish_effective_n_labor_force
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Fact_Labor_Annual = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactLaborAnnual.csv"),[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"year", Int64.Type}, {"governorate_id", Int64.Type}, {"records_all_ages", Int64.Type}, {"records_age15plus", Int64.Type}, {"records_employed_15plus", Int64.Type}, {"records_unemployed_15plus", Int64.Type}, {"records_labor_force_15plus", Int64.Type}, {"population_15plus", type number}, {"employed_15plus", type number}, {"unemployed_15plus", type number}, {"labor_force_15plus", type number}, {"outside_labor_force_15plus", type number}, {"population_all_ages_survey_estimate", type number}, {"unemployment_rate_pct", type number}, {"participation_rate_pct", type number}, {"employment_to_population_pct", type number}, {"low_labor_force_sample_flag", Int64.Type}, {"kish_effective_n_labor_force", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,59 @@
+table Governorate_Coordinates
+	lineageTag: 122d5e41-d32a-4d3c-ab2e-20ae4ac135a2
+
+	column region_key
+		dataType: string
+		lineageTag: aae6cd5f-f4fe-4d32-baa4-2fb442163c2f
+		summarizeBy: none
+		sourceColumn: region_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column name_en
+		dataType: string
+		lineageTag: a65dbb8c-8567-4a56-8b47-99f3593c9521
+		summarizeBy: none
+		sourceColumn: name_en
+
+		annotation SummarizationSetBy = Automatic
+
+	column name_ar
+		dataType: string
+		lineageTag: ea240b15-a14e-42e2-816a-1bc23477dcd9
+		summarizeBy: none
+		sourceColumn: name_ar
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitude
+		dataType: double
+		lineageTag: bc18d87c-01b3-45d0-accc-1d7660bff157
+		summarizeBy: sum
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitude
+		dataType: double
+		lineageTag: cd9c2f15-7190-4a3e-99bc-b0164da9aefa
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Governorate_Coordinates = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\Governorate_Coordinates.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"region_key", type text}, {"name_en", type text}, {"name_ar", type text}, {"latitude", type number}, {"longitude", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

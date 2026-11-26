@@ -1,0 +1,173 @@
+table Fact_Population
+	lineageTag: fb1df70a-fdbe-4cd4-ae9c-670ba7e07f4f
+
+	measure Population = SUM('Fact_Population'[population_total])
+		formatString: 0
+		lineageTag: 8847cd2b-a6f9-4d6c-94be-8c63da16012c
+
+	column population_total
+		dataType: int64
+		formatString: 0
+		lineageTag: d3fc77ec-2fa4-4885-acd6-4ed448361b17
+		summarizeBy: sum
+		sourceColumn: population_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_female
+		dataType: int64
+		formatString: 0
+		lineageTag: cda8e4e9-0417-4c5e-a16a-faa6f9e7fb22
+		summarizeBy: sum
+		sourceColumn: population_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_male
+		dataType: int64
+		formatString: 0
+		lineageTag: d7037bc9-26a2-4564-b161-5ef935c5feb2
+		summarizeBy: sum
+		sourceColumn: population_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_rural
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fca22a7-4ee6-48b2-b088-597c7adb1838
+		summarizeBy: sum
+		sourceColumn: population_rural
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_rural_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 20c3359f-3f1e-4a02-b073-0ef8c3633373
+		summarizeBy: sum
+		sourceColumn: population_rural_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_rural_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 9857c502-8560-417c-800b-c09711a8c5be
+		summarizeBy: sum
+		sourceColumn: population_rural_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_urban
+		dataType: int64
+		formatString: 0
+		lineageTag: ea5b1b6c-d92c-480f-bda4-611f704fbe1f
+		summarizeBy: sum
+		sourceColumn: population_urban
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_urban_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fc31987-25ff-4976-9fc0-d1203f6cd5f7
+		summarizeBy: sum
+		sourceColumn: population_urban_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_urban_male
+		dataType: int64
+		formatString: 0
+		lineageTag: b7e0cbb3-44c8-4473-b198-bf5c885520ec
+		summarizeBy: sum
+		sourceColumn: population_urban_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b3f5044-8979-44a6-9c0c-483f92115756
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column population_reference_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9a802527-090b-4658-9fa3-474921cf1a96
+		summarizeBy: none
+		sourceColumn: population_reference_date
+
+		variation Variation
+			isDefault
+			relationship: b359c70c-3cef-4b65-88cf-e04400ec8fe1
+			defaultHierarchy: LocalDateTable_133d77d9-1b70-41b6-bd18-c00ad139807e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column population_year
+		dataType: int64
+		formatString: 0
+		lineageTag: f3db4202-6989-45d6-9fed-34ee59391574
+		summarizeBy: none
+		sourceColumn: population_year
+
+		annotation SummarizationSetBy = User
+
+	column population_scope
+		dataType: string
+		lineageTag: 94b8914e-27b5-4569-9f2d-875b80c57f58
+		summarizeBy: none
+		sourceColumn: population_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_pdf_page
+		dataType: int64
+		formatString: 0
+		lineageTag: dc83ecf4-cc92-4de2-962a-c63494cd5d51
+		summarizeBy: none
+		sourceColumn: source_pdf_page
+
+		annotation SummarizationSetBy = User
+
+	column population_urban_pct
+		dataType: double
+		lineageTag: 509666fb-c076-4de1-b7be-f16407b8a28c
+		summarizeBy: none
+		sourceColumn: population_urban_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column population_female_pct
+		dataType: double
+		lineageTag: 02fa2fc1-e825-47f7-8140-b695abd48d6f
+		summarizeBy: none
+		sourceColumn: population_female_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Fact_Population = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactPopulation.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"population_total", Int64.Type}, {"population_female", Int64.Type}, {"population_male", Int64.Type}, {"population_rural", Int64.Type}, {"population_rural_female", Int64.Type}, {"population_rural_male", Int64.Type}, {"population_urban", Int64.Type}, {"population_urban_female", Int64.Type}, {"population_urban_male", Int64.Type}, {"governorate_id", Int64.Type}, {"population_reference_date", type date}, {"population_year", Int64.Type}, {"population_scope", type text}, {"source_pdf_page", Int64.Type}, {"population_urban_pct", type number}, {"population_female_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

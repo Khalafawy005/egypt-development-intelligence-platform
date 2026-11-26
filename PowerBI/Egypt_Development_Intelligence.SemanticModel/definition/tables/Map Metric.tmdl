@@ -1,0 +1,52 @@
+table 'Map Metric'
+	lineageTag: b4da51c1-a9ff-4833-b7c0-70bbb0a930f8
+
+	column 'Map Metric'
+		lineageTag: 17659979-fab0-4f7c-a51f-7a33e9a64e18
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Map Metric Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Map Metric Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Map Metric Fields'
+		isHidden
+		lineageTag: 88920e9d-a68e-41c1-9072-29b3578889aa
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Map Metric Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Map Metric Order'
+		isHidden
+		formatString: 0
+		lineageTag: 61db99f0-1660-471c-8a25-05303a9883f9
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Map Metric' = calculated
+		mode: import
+		source =
+				{
+				    ("السكان", NAMEOF('Fact_Population'[Population]), 0),
+				    ("البطالة", NAMEOF('Fact_Labor_Annual'[Annual Unemployment Rate]), 1),
+				    ("المشاركة", NAMEOF('Fact_Labor_Annual'[Annual Participation Rate]), 2),
+				    ("تلميذ لكل معلم", NAMEOF('Fact_Education'[Pupils per Teacher]), 3),
+				    ("تلميذ لكل فصل", NAMEOF('Fact_Education'[Pupils per Class]), 4),
+				    ("أسرّة لكل 10 آلاف", NAMEOF('Fact_Health'[Government Beds per 10000]), 5)
+				}
+
+	annotation PBI_Id = ac832ca664bc4c2392388b828085f162
+

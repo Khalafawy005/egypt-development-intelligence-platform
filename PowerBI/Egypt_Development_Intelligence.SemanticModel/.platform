@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Egypt_Development_Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1cb6ecfc-4c5c-4a26-8a8a-49d74656ae1c"
+  }
+}

@@ -1,0 +1,459 @@
+table Fact_Health
+	lineageTag: 17d872b0-cc26-4c93-a6fb-d5537fc16715
+
+	measure 'Covered Reported Beds' =
+			
+			SUM('Fact_Health'[covered_beds_reported_sum])
+		formatString: 0
+		lineageTag: 832933f1-b8d9-4587-9f1a-3bfdf92378a4
+
+	measure 'Covered Beds per 10000' =
+			
+			DIVIDE([Covered Reported Beds], [Population]) * 10000
+		formatString: 0.00
+		lineageTag: 466932a2-0e29-431c-beb0-a43f1647fdb8
+
+	measure 'Government Beds per 10000' =
+			
+			DIVIDE(
+			    SUM('Fact_Health'[gov_beds]),
+			    [Population]
+			) * 10000
+		formatString: 0.00
+		lineageTag: 9edfa1ba-c125-48d8-9253-3952db8d28e6
+
+	measure 'Directorate Physicians per 10000' =
+			
+			DIVIDE(
+			    SUM('Fact_Health'[directorate_physicians_total]),
+			    [Population]
+			) * 10000
+		formatString: 0.00
+		lineageTag: 871dc48b-d429-42d5-a92e-9b0443d99134
+
+	measure 'Primary Care Facilities per 10000' =
+			
+			DIVIDE(
+			    SUM('Fact_Health'[phc_primary_care_facilities_total]),
+			    [Population]
+			) * 10000
+		formatString: 0.00
+		lineageTag: 3898b465-4728-463d-b0c0-8127f235594b
+
+	measure 'Ambulance Vehicles per 10000' =
+			
+			DIVIDE(
+			    SUM('Fact_Health'[ambulance_vehicles]),
+			    [Population]
+			) * 10000
+		formatString: 0.00
+		lineageTag: e666a56d-4825-4b9b-9db3-7974ec6fbeac
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f2a8001-0725-4b66-89ec-1e87254e7a56
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column health_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c35ccd5-2a98-4645-9914-789a99e318c5
+		summarizeBy: none
+		sourceColumn: health_year
+
+		annotation SummarizationSetBy = User
+
+	column gov_dialysis_devices
+		dataType: int64
+		formatString: 0
+		lineageTag: 80afc789-e1b9-4c82-a778-48015c8dcc40
+		summarizeBy: sum
+		sourceColumn: gov_dialysis_devices
+
+		annotation SummarizationSetBy = Automatic
+
+	column gov_oxygen_cylinders
+		dataType: int64
+		formatString: 0
+		lineageTag: dae42ab3-beb3-4d8c-b088-21cb86b93982
+		summarizeBy: sum
+		sourceColumn: gov_oxygen_cylinders
+
+		annotation SummarizationSetBy = Automatic
+
+	column gov_incubators
+		dataType: int64
+		formatString: 0
+		lineageTag: 7aa5bd88-d9cc-45f3-988d-71a57f0a18e0
+		summarizeBy: sum
+		sourceColumn: gov_incubators
+
+		annotation SummarizationSetBy = Automatic
+
+	column gov_icu_beds
+		dataType: int64
+		formatString: 0
+		lineageTag: c1bea98e-f2df-4e04-9e30-dc09061a16d1
+		summarizeBy: sum
+		sourceColumn: gov_icu_beds
+
+		annotation SummarizationSetBy = Automatic
+
+	column gov_beds
+		dataType: int64
+		formatString: 0
+		lineageTag: 51fa8abf-64dc-4819-a1f5-9e7bf3a9db54
+		summarizeBy: sum
+		sourceColumn: gov_beds
+
+		annotation SummarizationSetBy = Automatic
+
+	column gov_hospitals
+		dataType: int64
+		formatString: 0
+		lineageTag: e0ff1b18-a8fa-4624-ac0c-d0bb155a542b
+		summarizeBy: sum
+		sourceColumn: gov_hospitals
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_health_assistants_female
+		dataType: int64
+		formatString: 0
+		lineageTag: a8a8ead5-674b-4d24-9fd9-3c0feb7cd664
+		summarizeBy: sum
+		sourceColumn: directorate_health_assistants_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_health_assistants_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 35330416-594c-4da2-b7ab-fef8d86aad96
+		summarizeBy: sum
+		sourceColumn: directorate_health_assistants_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_nurses_female
+		dataType: int64
+		formatString: 0
+		lineageTag: c0fa6984-796d-42b3-b21a-25754c2a48b5
+		summarizeBy: sum
+		sourceColumn: directorate_nurses_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_nurses_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 212683af-14b9-42f0-91d0-ae703338bb53
+		summarizeBy: sum
+		sourceColumn: directorate_nurses_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_dentists_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 15b2ff05-4c3e-490c-b265-9b2b47ca3c82
+		summarizeBy: sum
+		sourceColumn: directorate_dentists_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_dentists_male
+		dataType: int64
+		formatString: 0
+		lineageTag: d2204826-f673-4963-841f-568765bfd0dc
+		summarizeBy: sum
+		sourceColumn: directorate_dentists_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_pharmacists_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 74a79269-3cc7-4330-a24c-8574a77033a8
+		summarizeBy: sum
+		sourceColumn: directorate_pharmacists_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_pharmacists_male
+		dataType: int64
+		formatString: 0
+		lineageTag: ad6dd893-b035-414b-9eb1-4855cd8ac88d
+		summarizeBy: sum
+		sourceColumn: directorate_pharmacists_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_physicians_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 38785dca-2fb6-4940-af15-4fc5510f0fe5
+		summarizeBy: sum
+		sourceColumn: directorate_physicians_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_physicians_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 7e704cf9-e68b-44d1-b5f9-e7feb0706579
+		summarizeBy: sum
+		sourceColumn: directorate_physicians_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_physicians_total
+		dataType: int64
+		formatString: 0
+		lineageTag: e7939e4e-e9d6-4f94-9f2c-65d36991c1b8
+		summarizeBy: sum
+		sourceColumn: directorate_physicians_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_dentists_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f2cfd1c-fa40-466f-8c92-6973c574ff0b
+		summarizeBy: sum
+		sourceColumn: directorate_dentists_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_pharmacists_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b1dc6b2-9944-463d-8a04-c27f27cb0457
+		summarizeBy: sum
+		sourceColumn: directorate_pharmacists_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column directorate_nurses_total
+		dataType: int64
+		formatString: 0
+		lineageTag: b8c89728-6d3e-4a75-a11f-9a1fb6ceead5
+		summarizeBy: sum
+		sourceColumn: directorate_nurses_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_family_planning_mobile_clinics
+		dataType: int64
+		formatString: 0
+		lineageTag: 3097c9cb-ba55-4835-ab1f-23703be693d4
+		summarizeBy: sum
+		sourceColumn: phc_family_planning_mobile_clinics
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_family_planning_fixed_rural
+		dataType: int64
+		formatString: 0
+		lineageTag: 4aa28d8e-047a-4e6a-a709-85e585722170
+		summarizeBy: sum
+		sourceColumn: phc_family_planning_fixed_rural
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_family_planning_fixed_urban
+		dataType: int64
+		formatString: 0
+		lineageTag: 75d8d6ad-a287-4f73-8ced-7ce65fff2bbe
+		summarizeBy: sum
+		sourceColumn: phc_family_planning_fixed_urban
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_health_offices
+		dataType: int64
+		formatString: 0
+		lineageTag: e87a7e8a-b0ea-4064-8cdc-a75f171841ec
+		summarizeBy: sum
+		sourceColumn: phc_health_offices
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_primary_care_facilities_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 78ddd19c-a990-45b9-8f62-f236fe389ea8
+		summarizeBy: sum
+		sourceColumn: phc_primary_care_facilities_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_rural_family_medicine_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f446781-6428-4f15-bb92-6e5aef19b9fc
+		summarizeBy: sum
+		sourceColumn: phc_rural_family_medicine_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_urban_comprehensive_insurance_facilities
+		dataType: int64
+		formatString: 0
+		lineageTag: a7d0380f-6a23-422a-be30-c5b6d6dc46c0
+		summarizeBy: sum
+		sourceColumn: phc_urban_comprehensive_insurance_facilities
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_urban_family_medicine_centers
+		dataType: int64
+		formatString: 0
+		lineageTag: ad6522b0-b147-4d3d-b161-f711ce4de0e7
+		summarizeBy: sum
+		sourceColumn: phc_urban_family_medicine_centers
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_urban_centers
+		dataType: int64
+		formatString: 0
+		lineageTag: 12910f23-9192-4254-ae56-529c26002b34
+		summarizeBy: sum
+		sourceColumn: phc_urban_centers
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_child_care_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 18e6adfb-39b7-4539-8a6c-a1bf4facd59a
+		summarizeBy: sum
+		sourceColumn: phc_child_care_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column phc_comprehensive_urban_clinics
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d523c4b-b747-4aaf-ab78-a7a9dd8a3825
+		summarizeBy: sum
+		sourceColumn: phc_comprehensive_urban_clinics
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_reported_oxygen_cylinders
+		dataType: int64
+		formatString: 0
+		lineageTag: 932537b3-012d-4372-ba2a-312c919460ff
+		summarizeBy: sum
+		sourceColumn: private_reported_oxygen_cylinders
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_reported_incubators
+		dataType: int64
+		formatString: 0
+		lineageTag: c25ca9c4-246a-4f8b-afcc-beb6a4851d0c
+		summarizeBy: sum
+		sourceColumn: private_reported_incubators
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_reported_icu_beds
+		dataType: int64
+		formatString: 0
+		lineageTag: aef15895-4d68-45f6-a4f6-f74d3d91c688
+		summarizeBy: sum
+		sourceColumn: private_reported_icu_beds
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_reported_beds
+		dataType: int64
+		formatString: 0
+		lineageTag: a40e342a-6acc-4f10-958b-2f52b0564c8b
+		summarizeBy: sum
+		sourceColumn: private_reported_beds
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_reported_hospitals
+		dataType: int64
+		formatString: 0
+		lineageTag: e2dbff3b-0e54-4019-a4a7-97a39f1386ef
+		summarizeBy: sum
+		sourceColumn: private_reported_hospitals
+
+		annotation SummarizationSetBy = Automatic
+
+	column ambulance_vehicles
+		dataType: int64
+		formatString: 0
+		lineageTag: cb42ddfe-972d-4e8b-b335-9847a8b47c1a
+		summarizeBy: sum
+		sourceColumn: ambulance_vehicles
+
+		annotation SummarizationSetBy = Automatic
+
+	column ambulance_centers
+		dataType: int64
+		formatString: 0
+		lineageTag: a18832ed-1698-4671-876d-d39e3de20d9c
+		summarizeBy: sum
+		sourceColumn: ambulance_centers
+
+		annotation SummarizationSetBy = Automatic
+
+	column covered_hospitals_reported_sum
+		dataType: int64
+		formatString: 0
+		lineageTag: 13936318-92e9-4b47-ab5a-04edf7d66d14
+		summarizeBy: sum
+		sourceColumn: covered_hospitals_reported_sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column covered_beds_reported_sum
+		dataType: int64
+		formatString: 0
+		lineageTag: c86be0eb-8dcc-4136-a37d-6f2cb4873e85
+		summarizeBy: sum
+		sourceColumn: covered_beds_reported_sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_detail_response_caveat
+		dataType: string
+		lineageTag: cecbb70d-874f-40d6-be96-f0e07de5f745
+		summarizeBy: none
+		sourceColumn: private_detail_response_caveat
+
+		annotation SummarizationSetBy = Automatic
+
+	column staff_scope
+		dataType: string
+		lineageTag: 7f01abcb-1702-4aaf-a315-57b3a450817f
+		summarizeBy: none
+		sourceColumn: staff_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Health = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactHealth.csv"),[Delimiter=",", Columns=44, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"health_year", Int64.Type}, {"gov_dialysis_devices", Int64.Type}, {"gov_oxygen_cylinders", Int64.Type}, {"gov_incubators", Int64.Type}, {"gov_icu_beds", Int64.Type}, {"gov_beds", Int64.Type}, {"gov_hospitals", Int64.Type}, {"directorate_health_assistants_female", Int64.Type}, {"directorate_health_assistants_male", Int64.Type}, {"directorate_nurses_female", Int64.Type}, {"directorate_nurses_male", Int64.Type}, {"directorate_dentists_female", Int64.Type}, {"directorate_dentists_male", Int64.Type}, {"directorate_pharmacists_female", Int64.Type}, {"directorate_pharmacists_male", Int64.Type}, {"directorate_physicians_female", Int64.Type}, {"directorate_physicians_male", Int64.Type}, {"directorate_physicians_total", Int64.Type}, {"directorate_dentists_total", Int64.Type}, {"directorate_pharmacists_total", Int64.Type}, {"directorate_nurses_total", Int64.Type}, {"phc_family_planning_mobile_clinics", Int64.Type}, {"phc_family_planning_fixed_rural", Int64.Type}, {"phc_family_planning_fixed_urban", Int64.Type}, {"phc_health_offices", Int64.Type}, {"phc_primary_care_facilities_total", Int64.Type}, {"phc_rural_family_medicine_units", Int64.Type}, {"phc_urban_comprehensive_insurance_facilities", Int64.Type}, {"phc_urban_family_medicine_centers", Int64.Type}, {"phc_urban_centers", Int64.Type}, {"phc_child_care_units", Int64.Type}, {"phc_comprehensive_urban_clinics", Int64.Type}, {"private_reported_oxygen_cylinders", Int64.Type}, {"private_reported_incubators", Int64.Type}, {"private_reported_icu_beds", Int64.Type}, {"private_reported_beds", Int64.Type}, {"private_reported_hospitals", Int64.Type}, {"ambulance_vehicles", Int64.Type}, {"ambulance_centers", Int64.Type}, {"covered_hospitals_reported_sum", Int64.Type}, {"covered_beds_reported_sum", Int64.Type}, {"private_detail_response_caveat", type text}, {"staff_scope", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

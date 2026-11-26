@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "checks_passed": 53,
+  "checks": [
+    {
+      "check": "source_audit_952_cells",
+      "passed": true
+    },
+    {
+      "check": "source_null_cells_90",
+      "passed": true
+    },
+    {
+      "check": "missing_audit_cells_remain_null",
+      "passed": true
+    },
+    {
+      "check": "ambulance_resources_27_unique_geographies",
+      "passed": true
+    },
+    {
+      "check": "ambulance_resources_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "ambulance_resources_csv_matches_source_cells",
+      "passed": true
+    },
+    {
+      "check": "ambulance_resources_source_missing_count_preserved",
+      "passed": true
+    },
+    {
+      "check": "directorate_workforce_27_unique_geographies",
+      "passed": true
+    },
+    {
+      "check": "directorate_workforce_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "directorate_workforce_csv_matches_source_cells",
+      "passed": true
+    },
+    {
+      "check": "directorate_workforce_source_missing_count_preserved",
+      "passed": true
+    },
+    {
+      "check": "government_capacity_27_unique_geographies",
+      "passed": true
+    },
+    {
+      "check": "government_capacity_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "government_capacity_csv_matches_source_cells",
+      "passed": true
+    },
+    {
+      "check": "government_capacity_source_missing_count_preserved",
+      "passed": true
+    },
+    {
+      "check": "primary_care_27_unique_geographies",
+      "passed": true
+    },
+    {
+      "check": "primary_care_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "primary_care_csv_matches_source_cells",
+      "passed": true
+    },
+    {
+      "check": "primary_care_source_missing_count_preserved",
+      "passed": true
+    },
+    {
+      "check": "private_hospital_capacity_27_unique_geographies",
+      "passed": true
+    },
+    {
+      "check": "private_hospital_capacity_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "private_hospital_capacity_csv_matches_source_cells",
+      "passed": true
+    },
+    {
+      "check": "private_hospital_capacity_source_missing_count_preserved",
+      "passed": true
+    },
+    {
+      "check": "main_unique_27",
+      "passed": true
+    },
+    {
+      "check": "main_2024_health",
+      "passed": true
+    },
+    {
+      "check": "main_beds_sum",
+      "passed": true
+    },
+    {
+      "check": "main_hospitals_sum",
+      "passed": true
+    },
+    {
+      "check": "main_directorate_physicians_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "main_directorate_dentists_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "main_directorate_pharmacists_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "main_directorate_nurses_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "context_unique_27",
+      "passed": true
+    },
+    {
+      "check": "context_2024_health",
+      "passed": true
+    },
+    {
+      "check": "context_beds_sum",
+      "passed": true
+    },
+    {
+      "check": "context_hospitals_sum",
+      "passed": true
+    },
+    {
+      "check": "context_directorate_physicians_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "context_directorate_dentists_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "context_directorate_pharmacists_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "context_directorate_nurses_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "covered_hospital_national_1830",
+      "passed": true
+    },
+    {
+      "check": "covered_bed_national_120239",
+      "passed": true
+    },
+    {
+      "check": "directorate_physicians_88017",
+      "passed": true
+    },
+    {
+      "check": "ambulance_centers_1744",
+      "passed": true
+    },
+    {
+      "check": "ambulance_vehicles_3306",
+      "passed": true
+    },
+    {
+      "check": "26_labor_matches_only",
+      "passed": true
+    },
+    {
+      "check": "north_sinai_labor_null",
+      "passed": true
+    },
+    {
+      "check": "education_period_not_rewritten",
+      "passed": true
+    },
+    {
+      "check": "private_response_disclosed",
+      "passed": true
+    },
+    {
+      "check": "all_build_checks_passed",
+      "passed": true
+    },
+    {
+      "check": "sqlite_integrity",
+      "passed": true
+    },
+    {
+      "check": "sqlite_main_count",
+      "passed": true
+    },
+    {
+      "check": "sqlite_beds_sum",
+      "passed": true
+    },
+    {
+      "check": "sqlite_government_missing_preserved",
+      "passed": true
+    }
+  ]
+}

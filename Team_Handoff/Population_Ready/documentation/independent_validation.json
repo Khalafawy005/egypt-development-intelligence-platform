@@ -1,0 +1,570 @@
+{
+  "status": "passed",
+  "checks_passed": 141,
+  "checks": [
+    {
+      "check": "27_unique_governorates",
+      "passed": true
+    },
+    {
+      "check": "same_governorate_set",
+      "passed": true
+    },
+    {
+      "check": "national_population",
+      "passed": true
+    },
+    {
+      "check": "reference_date",
+      "passed": true
+    },
+    {
+      "check": "108_disjoint_cells",
+      "passed": true
+    },
+    {
+      "check": "long_totals_match",
+      "passed": true
+    },
+    {
+      "check": "audit252_unique",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_total",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_total",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_female",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_female",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_male",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_male",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_rural",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_rural",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_rural_female",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_rural_female",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_rural_male",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_rural_male",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_urban",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_urban",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_urban_female",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_urban_female",
+      "passed": true
+    },
+    {
+      "check": "source_audit_population_urban_male",
+      "passed": true
+    },
+    {
+      "check": "national_sum_population_urban_male",
+      "passed": true
+    },
+    {
+      "check": "sex_identity",
+      "passed": true
+    },
+    {
+      "check": "sex_identity_urban",
+      "passed": true
+    },
+    {
+      "check": "sex_identity_rural",
+      "passed": true
+    },
+    {
+      "check": "urban_rural_identity",
+      "passed": true
+    },
+    {
+      "check": "explicit_cairo_rural_zero",
+      "passed": true
+    },
+    {
+      "check": "master27",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_teachers_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_teachers_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_teachers_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_pupils_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_pupils_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_pupils_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_classes",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_education_units",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_academic_start_year",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_academic_end_year",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_pupils_per_teacher",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_pupils_per_class",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_female_pupils_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_female_teachers_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_technical_pupils_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_calendar_year",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_unemployment_rate_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_participation_rate_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_employment_to_population_pct",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_records_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_labor_data_available",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_health_year",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_dialysis_devices",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_oxygen_cylinders",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_incubators",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_icu_beds",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_beds",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_gov_hospitals",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_health_assistants_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_health_assistants_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_nurses_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_nurses_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_dentists_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_dentists_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_pharmacists_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_pharmacists_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_physicians_female",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_physicians_male",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_physicians_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_dentists_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_pharmacists_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_directorate_nurses_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_family_planning_mobile_clinics",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_family_planning_fixed_rural",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_family_planning_fixed_urban",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_health_offices",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_primary_care_facilities_total",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_rural_family_medicine_units",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_urban_comprehensive_insurance_facilities",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_urban_family_medicine_centers",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_urban_centers",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_child_care_units",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_phc_comprehensive_urban_clinics",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_private_reported_oxygen_cylinders",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_private_reported_incubators",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_private_reported_icu_beds",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_private_reported_beds",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_private_reported_hospitals",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_ambulance_vehicles",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_ambulance_centers",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_covered_hospitals_reported_sum",
+      "passed": true
+    },
+    {
+      "check": "prior_numeric_preserved_covered_beds_reported_sum",
+      "passed": true
+    },
+    {
+      "check": "north_sinai_labor_null",
+      "passed": true
+    },
+    {
+      "check": "academic_year_retained",
+      "passed": true
+    },
+    {
+      "check": "labor_denominator_not_population",
+      "passed": true
+    },
+    {
+      "check": "14_metrics",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_education_units_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_education_units_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_education_teachers_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_education_teachers_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_education_classes_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_education_classes_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_gov_hospitals_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_gov_hospitals_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_gov_beds_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_gov_beds_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_private_reported_hospitals_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_private_reported_hospitals_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_private_reported_beds_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_private_reported_beds_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_covered_hospitals_reported_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_covered_hospitals_reported_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_covered_beds_reported_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_covered_beds_reported_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_directorate_physicians_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_directorate_physicians_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_directorate_nurses_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_directorate_nurses_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_phc_facilities_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_phc_facilities_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_ambulance_centers_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_ambulance_centers_per_10k",
+      "passed": true
+    },
+    {
+      "check": "governorate_formula_ambulance_vehicles_per_10k",
+      "passed": true
+    },
+    {
+      "check": "national_ratio_of_sums_ambulance_vehicles_per_10k",
+      "passed": true
+    },
+    {
+      "check": "beds_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "staff_scope_preserved",
+      "passed": true
+    },
+    {
+      "check": "private_scope_preserved",
+      "passed": true
+    },
+    {
+      "check": "database_integrity",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_population_governorate_2024",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_population_by_residence_sex_2024",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_population_national_2024",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_development_governorate_master_2024",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_national_service_indicators_2024",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_indicator_catalog",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count_dim_governorate",
+      "passed": true
+    },
+    {
+      "check": "sqlite_population_sum",
+      "passed": true
+    }
+  ]
+}

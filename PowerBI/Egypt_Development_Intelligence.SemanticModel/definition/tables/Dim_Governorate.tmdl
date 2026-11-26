@@ -1,0 +1,58 @@
+table Dim_Governorate
+	lineageTag: a52bafde-121b-4a46-9f17-4d58de93a1ec
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a208d4b-4e40-4964-8eae-79be6c11d1ae
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_key
+		dataType: string
+		lineageTag: a5e911ab-91a1-4668-bc2e-973a5a00e475
+		summarizeBy: none
+		sourceColumn: region_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column governorate_name_ar
+		dataType: string
+		lineageTag: d01c54cc-d215-4a03-9cdc-b2da4b8a113e
+		summarizeBy: none
+		sourceColumn: governorate_name_ar
+
+		annotation SummarizationSetBy = Automatic
+
+	column governorate_name_en
+		dataType: string
+		lineageTag: 2a0c5db3-83b5-4893-bbfb-2dd2adda2813
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: governorate_name_en
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Governorate Geo' = Dim_Governorate[governorate_name_en] & ", Egypt"
+		lineageTag: 51412c76-3b3c-4a2f-a988-6f1be3f74ff7
+		dataCategory: StateOrProvince
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Governorate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimGovernorate.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"region_key", type text}, {"governorate_name_ar", type text}, {"governorate_name_en", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

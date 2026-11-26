@@ -1,0 +1,18 @@
+﻿indicator,value,unit
+population_total,106556174.0,persons
+education_units_per_10k,6.872525284175462,per10000 residents
+education_teachers_per_10k,98.99154224512603,per10000 residents
+education_classes_per_10k,58.93107611014637,per10000 residents
+gov_hospitals_per_10k,0.06353456346884226,per10000 residents
+gov_beds_per_10k,7.904281548247031,per10000 residents
+private_reported_hospitals_per_10k,0.10820583704516268,per10000 residents
+private_reported_beds_per_10k,3.379813543230259,per10000 residents
+covered_hospitals_reported_per_10k,0.17174040051400494,per10000 residents
+covered_beds_reported_per_10k,11.28409509147729,per10000 residents
+directorate_physicians_per_10k,8.260150181443263,per10000 residents
+directorate_nurses_per_10k,16.42833009375881,per10000 residents
+phc_facilities_per_10k,0.4885685929376556,per10000 residents
+ambulance_centers_per_10k,0.16366954016198065,per10000 residents
+ambulance_vehicles_per_10k,0.3102588874859565,per10000 residents
+labor_unemployment_rate_pct,6.5938881454463445,percent; supplied 26 governorates
+labor_participation_rate_pct,44.22454665479349,percent; supplied 26 governorates

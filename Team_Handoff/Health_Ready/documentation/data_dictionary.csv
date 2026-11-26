@@ -1,0 +1,201 @@
+﻿table,column,dtype,description_ar,missing_rule
+government_capacity,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF، يبدأ من1,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,source_table,int64,رقم الجدول المطبوع في النشرة,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,source_row_label,str,تسمية الصف كما استخرجت من النشرة,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,dialysis_devices,Int64,عدد أجهزة الغسيل الكلوي؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,incubators,Int64,عدد الحضانات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,icu_beds,Int64,عدد أسرة العناية المركزة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,beds,Int64,عدد الأسرة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,hospitals,Int64,عدد المستشفيات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+government_capacity,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF، يبدأ من1,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,source_table,int64,رقم الجدول المطبوع في النشرة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,source_row_label,str,تسمية الصف كما استخرجت من النشرة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,health_assistants_female,Int64,المعاونون الصحيون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,health_assistants_male,Int64,المعاونون الصحيون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,nurses_female,Int64,هيئة التمريض - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,nurses_male,Int64,هيئة التمريض - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,dentists_female,Int64,أطباء الأسنان - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,dentists_male,Int64,أطباء الأسنان - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,pharmacists_female,Int64,الصيادلة - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,pharmacists_male,Int64,الصيادلة - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,physicians_female,Int64,الأطباء البشريون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,physicians_male,Int64,الأطباء البشريون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,physicians_total,Int64,الأطباء البشريون - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,dentists_total,Int64,أطباء الأسنان - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,pharmacists_total,Int64,الصيادلة - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+directorate_workforce,nurses_total,Int64,هيئة التمريض - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF، يبدأ من1,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,source_table,int64,رقم الجدول المطبوع في النشرة,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,source_row_label,str,تسمية الصف كما استخرجت من النشرة,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,family_planning_mobile_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,family_planning_fixed_rural,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,family_planning_fixed_urban,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,health_offices,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,primary_care_facilities_total,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,rural_family_medicine_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,urban_comprehensive_insurance_facilities,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,urban_family_medicine_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,urban_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,child_care_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,comprehensive_urban_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+primary_care,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF، يبدأ من1,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,source_table,int64,رقم الجدول المطبوع في النشرة,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,source_row_label,str,تسمية الصف كما استخرجت من النشرة,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,incubators,Int64,عدد الحضانات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,icu_beds,Int64,عدد أسرة العناية المركزة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,beds,Int64,عدد الأسرة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,hospitals,Int64,عدد المستشفيات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+private_hospital_capacity,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF، يبدأ من1,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,source_table,int64,رقم الجدول المطبوع في النشرة,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,source_row_label,str,تسمية الصف كما استخرجت من النشرة,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,ambulance_vehicles,Int64,عدد مركبات الخدمة الإسعافية؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,ambulance_centers,Int64,عدد مراكز الإسعاف؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+ambulance_resources,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_dialysis_devices,Int64,عدد أجهزة الغسيل الكلوي؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_incubators,Int64,عدد الحضانات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_icu_beds,Int64,عدد أسرة العناية المركزة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_beds,Int64,عدد الأسرة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,gov_hospitals,Int64,عدد المستشفيات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_health_assistants_female,Int64,المعاونون الصحيون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_health_assistants_male,Int64,المعاونون الصحيون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_nurses_female,Int64,هيئة التمريض - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_nurses_male,Int64,هيئة التمريض - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_dentists_female,Int64,أطباء الأسنان - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_dentists_male,Int64,أطباء الأسنان - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_pharmacists_female,Int64,الصيادلة - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_pharmacists_male,Int64,الصيادلة - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_physicians_female,Int64,الأطباء البشريون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_physicians_male,Int64,الأطباء البشريون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_physicians_total,Int64,الأطباء البشريون - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_dentists_total,Int64,أطباء الأسنان - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_pharmacists_total,Int64,الصيادلة - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,directorate_nurses_total,Int64,هيئة التمريض - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_family_planning_mobile_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_family_planning_fixed_rural,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_family_planning_fixed_urban,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_health_offices,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_primary_care_facilities_total,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_rural_family_medicine_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_urban_comprehensive_insurance_facilities,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_urban_family_medicine_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_urban_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_child_care_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,phc_comprehensive_urban_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_reported_oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_reported_incubators,Int64,عدد الحضانات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_reported_icu_beds,Int64,عدد أسرة العناية المركزة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_reported_beds,Int64,عدد الأسرة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_reported_hospitals,Int64,عدد المستشفيات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,ambulance_vehicles,Int64,عدد مركبات الخدمة الإسعافية؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,ambulance_centers,Int64,عدد مراكز الإسعاف؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,covered_hospitals_reported_sum,Int64,المستشفيات الحكومية + الخاصة المستجيبة فقط؛ ليست جميع مستشفيات إطار الخاص,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,covered_beds_reported_sum,Int64,الأسرة الحكومية + الخاصة المستجيبة فقط حسب تغطية النشرة,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,private_detail_response_caveat,str,تنبيه تغطية القطاع الخاص:1153مستشفى مستجيبًا من إطار1529؛ لم نطبق أي تضخيم أو تعويض,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,staff_scope,str,نطاق أعداد العاملين هو مديريات الشؤون الصحية فقط,Dash means no data in source; keep null. Do not replace with zero.
+health_governorate_2024,per_capita_status,str,لم تحسب معدلات على السكان لغياب مقامات سكان المحافظات,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,teachers_total,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,teachers_female,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,teachers_male,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,pupils_total,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,pupils_female,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,pupils_male,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,classes,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,education_units,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,academic_year,str,عام التعليم الدراسي2023/2024، وليس السنة الميلادية2024 تمامًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,academic_start_year,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,academic_end_year,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,country_code,str,كود الدولة EGY,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,pupils_per_teacher,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,pupils_per_class,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,female_pupils_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,female_teachers_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,technical_pupils_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_calendar_year,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_population_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_labor_force_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_employed_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_unemployed_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_unemployment_rate_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_participation_rate_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_employment_to_population_pct,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_records_labor_force_15plus,float64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,labor_data_available,int64,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,period_alignment,str,ربط سياقي بين تعليم2023/24 وقوة عاملة وصحة2024؛ ليس تتبع أفراد,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,health_year,int64,سنة بيانات الصحة2024؛ إصدار النشرة يناير2026,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_dialysis_devices,Int64,عدد أجهزة الغسيل الكلوي؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_incubators,Int64,عدد الحضانات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_icu_beds,Int64,عدد أسرة العناية المركزة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_beds,Int64,عدد الأسرة؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,gov_hospitals,Int64,عدد المستشفيات؛ نطاق القطاع الحكومي كما في جدول2؛ لا تجمع الجهات الفرعية مرة ثانية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_health_assistants_female,Int64,المعاونون الصحيون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_health_assistants_male,Int64,المعاونون الصحيون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_nurses_female,Int64,هيئة التمريض - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_nurses_male,Int64,هيئة التمريض - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_dentists_female,Int64,أطباء الأسنان - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_dentists_male,Int64,أطباء الأسنان - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_pharmacists_female,Int64,الصيادلة - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_pharmacists_male,Int64,الصيادلة - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_physicians_female,Int64,الأطباء البشريون - إناث؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_physicians_male,Int64,الأطباء البشريون - ذكور؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_physicians_total,Int64,الأطباء البشريون - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_dentists_total,Int64,أطباء الأسنان - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_pharmacists_total,Int64,الصيادلة - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,directorate_nurses_total,Int64,هيئة التمريض - جملة؛ مديريات الشؤون الصحية فقط؛ لا يمثل إجمالي العاملين بكل قطاعات المحافظة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_family_planning_mobile_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_family_planning_fixed_rural,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_family_planning_fixed_urban,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_health_offices,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_primary_care_facilities_total,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_rural_family_medicine_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_urban_comprehensive_insurance_facilities,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_urban_family_medicine_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_urban_centers,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_child_care_units,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,phc_comprehensive_urban_clinics,Int64,مكاتب الصحة والرعاية الأولية؛ الإجمالي والأنواع الفرعية متداخلان، لا تجمعهما معًا,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_reported_oxygen_cylinders,Int64,عدد أسطوانات الأكسجين؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_reported_incubators,Int64,عدد الحضانات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_reported_icu_beds,Int64,عدد أسرة العناية المركزة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_reported_beds,Int64,عدد الأسرة؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_reported_hospitals,Int64,عدد المستشفيات؛ المستشفيات الخاصة المستجيبة للنشرة؛ التغطية1153 من إطار1529 وليست حصرًا مكتملا لكل الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,ambulance_vehicles,Int64,عدد مركبات الخدمة الإسعافية؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,ambulance_centers,Int64,عدد مراكز الإسعاف؛ حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,covered_hospitals_reported_sum,Int64,المستشفيات الحكومية + الخاصة المستجيبة فقط؛ ليست جميع مستشفيات إطار الخاص,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,covered_beds_reported_sum,Int64,الأسرة الحكومية + الخاصة المستجيبة فقط حسب تغطية النشرة,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,private_detail_response_caveat,str,تنبيه تغطية القطاع الخاص:1153مستشفى مستجيبًا من إطار1529؛ لم نطبق أي تضخيم أو تعويض,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,staff_scope,str,نطاق أعداد العاملين هو مديريات الشؤون الصحية فقط,Dash means no data in source; keep null. Do not replace with zero.
+development_governorate_context_2024,per_capita_status,str,لم تحسب معدلات على السكان لغياب مقامات سكان المحافظات,Dash means no data in source; keep null. Do not replace with zero.
+dim_governorate,governorate_id,int64,كود المحافظة الرقمي الموحد بالمشروع,Dash means no data in source; keep null. Do not replace with zero.
+dim_governorate,governorate_code,string,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+dim_governorate,region_key,str,مفتاح مشروع داخلي EGY- ثم كود المحافظة، وليس ISO,Dash means no data in source; keep null. Do not replace with zero.
+dim_governorate,governorate_name_en,str,حقل/مؤشر من الجداول الموثقة في README_AR.md؛ راجع نطاق الجدول والأسماء الإنجليزية,Dash means no data in source; keep null. Do not replace with zero.
+dim_governorate,governorate_name_ar,str,اسم المحافظة بالعربية,Dash means no data in source; keep null. Do not replace with zero.

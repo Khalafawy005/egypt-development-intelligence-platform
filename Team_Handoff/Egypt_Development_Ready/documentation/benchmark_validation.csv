@@ -1,0 +1,15 @@
+﻿metric,calculated,published,absolute_difference,tolerance,passed,source,interpretation
+labor_force_15plus,32040482.0338,32041000,517.966220289,1500,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+employed_15plus,29927768.4872,29928000,231.51278932,1500,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+unemployed_15plus,2112713.54657,2113000,286.453430966,1500,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+unemployment_rate_pct,6.59388814545,6.6,0.00611185455438,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+participation_rate_pct,44.2245466548,44.2,0.0245466547797,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+sex_1_unemployment_rate_pct,4.18454759523,4.2,0.0154524047706,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+sex_1_participation_rate_pct,70.3237651962,70.3,0.0237651962409,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+sex_2_unemployment_rate_pct,17.1358140974,17.1,0.0358140973568,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+sex_2_participation_rate_pct,16.8548003326,16.9,0.0451996673965,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+residence_1_unemployment_rate_pct,9.6050814022,9.6,0.00508140219618,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+residence_2_unemployment_rate_pct,4.23394321403,4.2,0.0339432140343,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+youth15_29_unemployment_rate_pct,14.921196295,14.9,0.0211962949863,0.051,1,press_arbic.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+q4_unemployment_rate_pct,6.43025704232,6.4,0.030257042322,0.051,1,https://www.capmas.gov.eg/Admin/News/PressRelease/20253484646_البطالة%20الربع%20الرابع%202024.pdf,Approximate benchmark agreement; not proof of design-based inference validity.
+q4_labor_force_15plus,33123544.4435,33124000,455.556540687,1500,1,https://www.capmas.gov.eg/Admin/News/PressRelease/20253484646_البطالة%20الربع%20الرابع%202024.pdf,Approximate benchmark agreement; not proof of design-based inference validity.

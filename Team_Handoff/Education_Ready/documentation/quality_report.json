@@ -1,0 +1,1039 @@
+{
+  "status": "passed",
+  "checks_passed": 199,
+  "checks": [
+    {
+      "check": "page32_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page32_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page33_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page34_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page37_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page38_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page39_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page40_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page41_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page47_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page43_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page44_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page45_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page46_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page103_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page104_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page105_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page106_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_gender_pupils",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_gender_teachers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_teachers_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_teachers_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_teachers_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_pupils_total_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_pupils_female_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_pupils_male_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_classes_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page108_education_units_national_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_teachers_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_teachers_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_teachers_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_pupils_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_pupils_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_pupils_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_classes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stage_reconciliation_education_units",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "independent_national_pupils_total",
+      "passed": true,
+      "detail": "Bulletin PDF pp.28-29, national summary tables"
+    },
+    {
+      "check": "independent_national_teachers_total",
+      "passed": true,
+      "detail": "Bulletin PDF pp.28-29, national summary tables"
+    },
+    {
+      "check": "independent_national_education_units",
+      "passed": true,
+      "detail": "Bulletin PDF pp.28-29, national summary tables"
+    },
+    {
+      "check": "27_governorates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81_system_governorate_rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "405_stage_governorate_rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique_stage_grain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_only2024",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "context_join_no_row_multiplication",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26_matched_governorates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "north_sinai_labor_missing_not_zero",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "table_rows": {
+    "education_governorate_totals": 27,
+    "education_governorate_systems": 81,
+    "education_governorate_stages": 405,
+    "education_national_summary": 3,
+    "education_national_stages": 15,
+    "education_national_total": 1,
+    "education_labor_context_2024": 27,
+    "dim_governorate": 27
+  },
+  "source_pdf": "C:\\Users\\Atef Khalaf\\Downloads\\data\\EDU\\Full Bulletin.pdf",
+  "source_sha256": "579eead46a2a9bf6279f764e09058ae893adbe604c4616db6c707945bd722b9c",
+  "source_pages": 147,
+  "selected_pages": [
+    32,
+    33,
+    34,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    103,
+    104,
+    105,
+    106,
+    108
+  ],
+  "academic_year": "2023/2024",
+  "dash_zero_cells": 60,
+  "dash_rule": "Dash interpreted as nil only in count columns; all row gender totals, national sums and stage sums reconciled.",
+  "scope": "18 core governorate tables only, not every table in bulletin; no individual records or university education.",
+  "labor_alignment": "Contextual comparison with calendar2024, not a causal or cohort link."
+}

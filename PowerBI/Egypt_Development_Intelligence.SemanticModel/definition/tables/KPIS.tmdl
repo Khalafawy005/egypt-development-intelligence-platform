@@ -1,0 +1,161 @@
+table KPIS
+	lineageTag: e0563c08-8228-420d-bbf6-89971c8b9a1a
+
+	measure 'Selected Governorate' = SELECTEDVALUE(Dim_Governorate[governorate_name_en], "All Egypt")
+		lineageTag: 66d56a25-f282-42ca-9e2d-be244e3a2852
+
+	measure 'KPI Unemployment Text' = IF(ISBLANK([Annual Unemployment Rate]), "Not available", FORMAT([Annual Unemployment Rate], "0.0%"))
+		lineageTag: 7abc8fe0-7e28-4fb9-a813-f61b3f1c24b4
+
+	measure 'KPI Teachers Text' = IF(ISBLANK([Teachers]), "Not available", FORMAT([Teachers], "#,0"))
+		lineageTag: ca5cd2a0-37b0-4c3d-a21a-02be9cb25e4c
+
+	measure 'KPI Pupils (M)' = DIVIDE([Pupils], 1000000)
+		formatString: 0.0
+		lineageTag: b0d55b10-cecb-4272-b76f-9922dd227315
+
+	measure 'KPI Population (M)' = DIVIDE([Population], 1000000)
+		formatString: 0.0
+		lineageTag: 1b6e4112-88bc-4b6c-8df9-b97a4d3fcf92
+
+	measure 'KPI Gov Beds Text' = IF(ISBLANK(SUM(Fact_Health[gov_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_beds]), "#,0"))
+		lineageTag: 9a7835d5-e32c-4a71-82a4-abecdc5c8c15
+
+	measure 'KPI Employed Text' = IF(ISBLANK(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000), "0.0"))
+		lineageTag: 4a5a83e4-9a13-4b73-a020-721db78c345e
+
+	measure 'Card Unemployment' = UNICHAR(8294) & FORMAT([Annual Unemployment Rate], "0.0%") & UNICHAR(8297) & "  |  مصر " & UNICHAR(8294) & FORMAT(CALCULATE([Annual Unemployment Rate], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0%") & UNICHAR(8297)
+		lineageTag: 646d6f04-8454-448a-9559-15ffd3f4cbbb
+
+	measure 'Card Pupils per Teacher' = IF(ISBLANK([Pupils per Teacher]), "Not available", FORMAT([Pupils per Teacher], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Pupils per Teacher], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+		lineageTag: 54b766c5-f1a2-4ae0-af4c-e483b90bdfe2
+
+	measure 'Card Pupils per Class' = IF(ISBLANK([Pupils per Class]), "Not available", FORMAT([Pupils per Class], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Pupils per Class], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+		lineageTag: e1f45007-8498-4645-b405-4275f11fa4a3
+
+	measure 'Card Pop Share' = IF(ISBLANK(DIVIDE([Population], CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)))), "Not available", FORMAT(DIVIDE([Population], CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates))), "0.0%"))
+		lineageTag: af878bf3-8d6a-4b42-95a9-79282859f2ee
+
+	measure 'Card Participation' = UNICHAR(8294) & FORMAT([Annual Participation Rate], "0.0%") & UNICHAR(8297) & "  |  مصر " & UNICHAR(8294) & FORMAT(CALCULATE([Annual Participation Rate], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0%") & UNICHAR(8297)
+		lineageTag: 547dc4f5-5a00-4dbc-a8b6-65863c40c5a0
+
+	measure 'Card Beds per 10k' = IF(ISBLANK([Government Beds per 10000]), "Not available", FORMAT([Government Beds per 10000], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Government Beds per 10000], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+		lineageTag: 8474a3de-ea82-44f3-9049-1f77e25dacbc
+
+	measure 'Card Largest Governorate' = VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) VAR AreaId = MAXX(TOPN(1, Scored, [__Pop], DESC, Dim_Governorate[governorate_id], ASC), Dim_Governorate[governorate_id]) RETURN CALCULATE(SELECTEDVALUE(Dim_Governorate[governorate_name_en]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)
+		lineageTag: e43b3176-3d70-4e2a-9687-9da25321bd62
+
+	measure 'Card Smallest Governorate' = VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) VAR AreaId = MAXX(TOPN(1, Scored, [__Pop], ASC, Dim_Governorate[governorate_id], ASC), Dim_Governorate[governorate_id]) RETURN CALCULATE(SELECTEDVALUE(Dim_Governorate[governorate_name_en]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)
+		lineageTag: b71724c5-de09-433a-9d99-1d511dab6b96
+
+	measure 'Card Top5 Share' = VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) RETURN FORMAT(DIVIDE(SUMX(TOPN(5, Scored, [__Pop], DESC), [__Pop]), CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates))), "0.0%")
+		lineageTag: ef20f63b-d745-4619-8ab2-58a6552ea3da
+
+	measure 'Card Selected Population' = IF(ISBLANK(DIVIDE([Population], 1000000)), "Not available", FORMAT(DIVIDE([Population], 1000000), "0.00"))
+		lineageTag: b1e9e6a9-a8de-45ca-9650-af5543fc0234
+
+	measure 'Card Selected Rank' = VAR SelectedId = SELECTEDVALUE(Dim_Governorate[governorate_id]) VAR SelectedPopulation = [Population] VAR AllAreas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) RETURN IF(ISBLANK(SelectedId), "Select one governorate", FORMAT(RANKX(AllAreas, VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId), SelectedPopulation, DESC, DENSE), "0") & " of " & FORMAT(COUNTROWS(AllAreas), "0"))
+		lineageTag: fc86fd53-2d5f-4379-b540-fd1323e001e4
+
+	measure 'Card Selected Share' = IF(ISBLANK(DIVIDE([Population], CALCULATE([Population], ALL(Dim_Governorate)))), "Not available", FORMAT(DIVIDE([Population], CALCULATE([Population], ALL(Dim_Governorate))), "0.0%"))
+		lineageTag: c41f9f1e-c4eb-4aab-9b0d-a55dee175a57
+
+	measure 'Urban Population' = SUM(Fact_Population[population_urban])
+		formatString: 0
+		lineageTag: 96dd6c63-49fd-4b7b-9fe3-2e9d12ecf715
+
+	measure 'Rural Population' = SUM(Fact_Population[population_rural])
+		formatString: 0
+		lineageTag: 83dab9ba-b7e9-42b4-ae74-f1c6119ab35b
+
+	measure 'Male Population' = SUM(Fact_Population[population_male])
+		formatString: 0
+		lineageTag: 200eae8d-3e33-4c9f-b92a-19114923160e
+
+	measure 'Female Population' = SUM(Fact_Population[population_female])
+		formatString: 0
+		lineageTag: 17448b47-4e8d-4ec9-a6ed-b81edb3742ae
+
+	measure 'Urban Share' = IF(ISBLANK(DIVIDE([Urban Population], [Urban Population] + [Rural Population])), "Not available", FORMAT(DIVIDE([Urban Population], [Urban Population] + [Rural Population]), "0.0%"))
+		lineageTag: e08c8c17-5956-412a-b8e8-9b32c44f081d
+
+	measure 'Rural Share' = IF(ISBLANK(DIVIDE([Rural Population], [Urban Population] + [Rural Population])), "Not available", FORMAT(DIVIDE([Rural Population], [Urban Population] + [Rural Population]), "0.0%"))
+		lineageTag: 4f25d54d-82b7-4808-a8f5-e36fcd07c759
+
+	measure 'Male Share' = IF(ISBLANK(DIVIDE([Male Population], [Male Population] + [Female Population])), "Not available", FORMAT(DIVIDE([Male Population], [Male Population] + [Female Population]), "0.0%"))
+		lineageTag: 540fbb12-3a61-4715-9267-afad50d45989
+
+	measure 'Female Share' = IF(ISBLANK(DIVIDE([Female Population], [Male Population] + [Female Population])), "Not available", FORMAT(DIVIDE([Female Population], [Male Population] + [Female Population]), "0.0%"))
+		lineageTag: 661c43cc-7b49-4ee7-a600-d19888014121
+
+	measure 'Edu Pupils Text' = IF(ISBLANK(DIVIDE([Pupils], 1000000)), "Not available", FORMAT(DIVIDE([Pupils], 1000000), "0.00"))
+		lineageTag: 645a3455-d751-4ebd-9304-e49277bf27c2
+
+	measure 'Edu Teachers Text' = IF(ISBLANK([Teachers]), "Not available", FORMAT([Teachers], "#,0"))
+		lineageTag: 2618d79d-1f7e-4208-b7aa-5e96a85c77d3
+
+	measure 'Edu Pupils per Teacher Text' = IF(ISBLANK([Pupils per Teacher]), "Not available", FORMAT([Pupils per Teacher], "0.0"))
+		lineageTag: aa07f344-186e-464a-9bbf-12142efe6ab7
+
+	measure 'Edu Pupils per Class Text' = IF(ISBLANK([Pupils per Class]), "Not available", FORMAT([Pupils per Class], "0.0"))
+		lineageTag: d5442dd2-a396-442e-a9b8-af3488e5a624
+
+	measure 'Edu Female Pupils Share Text' = IF(ISBLANK([Female Pupils Share]), "Not available", FORMAT([Female Pupils Share], "0.0%"))
+		lineageTag: 7289f53b-4a6f-4723-b37f-97662ac050cd
+
+	measure 'Edu Teachers per 10k Text' = IF(ISBLANK([Teachers per 10000]), "Not available", FORMAT([Teachers per 10000], "0.0"))
+		lineageTag: fd289123-38e6-4dc9-9abc-bcd221edccb6
+
+	measure 'Health Gov Beds Text' = IF(ISBLANK(SUM(Fact_Health[gov_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_beds]), "#,0"))
+		lineageTag: bcf99182-bb09-41e8-99d0-c794582fd93b
+
+	measure 'Health Gov Hospitals Text' = IF(ISBLANK(SUM(Fact_Health[gov_hospitals])), "Not available", FORMAT(SUM(Fact_Health[gov_hospitals]), "#,0"))
+		lineageTag: 57d8a5e3-b95f-4fbb-bffd-beff78245102
+
+	measure 'Health ICU Beds Text' = IF(ISBLANK(SUM(Fact_Health[gov_icu_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_icu_beds]), "#,0"))
+		lineageTag: 4e7a5f4b-5fac-4b1a-ad9d-ab39c6646d12
+
+	measure 'Health Ambulance Text' = IF(ISBLANK([Ambulance Vehicles per 10000]), "Not available", FORMAT([Ambulance Vehicles per 10000], "0.00"))
+		lineageTag: b4e99376-5644-4fdf-bd5e-e7676ff9504d
+
+	measure 'Health Primary Care Text' = IF(ISBLANK([Primary Care Facilities per 10000]), "Not available", FORMAT([Primary Care Facilities per 10000], "0.00"))
+		lineageTag: c11ca410-55b0-472f-93f1-94798a3eb420
+
+	measure 'Health Beds per 10k Text' = IF(ISBLANK([Government Beds per 10000]), "Not available", FORMAT([Government Beds per 10000], "0.0"))
+		lineageTag: 8776491d-55f4-46a5-8d4b-25fff7b4d67c
+
+	measure 'Labor Force Text' = IF(ISBLANK(DIVIDE([Annual Labor Force], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force], 1000000), "0.00"))
+		lineageTag: fba51295-cb8f-4b0f-abe2-3aa223dffcfe
+
+	measure 'Labor Unemployed Text' = IF(ISBLANK(DIVIDE([Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Unemployed], 1000000), "0.00"))
+		lineageTag: 87451924-d711-4073-b662-5a3554c06bf3
+
+	measure 'Labor Unemployment Text' = IF(ISBLANK([Annual Unemployment Rate]), "Not available", FORMAT([Annual Unemployment Rate], "0.0%"))
+		lineageTag: b556834d-b790-49e1-9cb6-24e6a8ddc635
+
+	measure 'Labor Participation Text' = IF(ISBLANK([Annual Participation Rate]), "Not available", FORMAT([Annual Participation Rate], "0.0%"))
+		lineageTag: f5299766-a9aa-475d-aa8c-af0093155cc9
+
+	measure 'Labor Employment Ratio Text' = IF(ISBLANK([Annual Employment to Population]), "Not available", FORMAT([Annual Employment to Population], "0.0%"))
+		lineageTag: 05273664-a617-43fc-8994-bbdd5d020b21
+
+	measure 'Labor Employed Text' = IF(ISBLANK(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000), "0.00"))
+		lineageTag: a6c6f5eb-b9f4-4775-b69c-e99f06beba23
+
+	column Column
+		formatString: 0
+		lineageTag: f9c424fe-6389-40d1-a004-90f47c889a53
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition KPIS = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 3626195dfbdf4466adabc1e8b4d9fa63
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

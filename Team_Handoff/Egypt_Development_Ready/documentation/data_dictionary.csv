@@ -1,0 +1,467 @@
+﻿table,column,dtype,source_variable,description_ar,missing_rule
+labor_force_clean,observation_id,int32,,معرف تسلسلي لسجل العينة فقط؛ ليس معرف شخص ثابت عبر الزمن,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,country_code,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,governorate_code,string,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,region_key,string,,مفتاح مشروع داخلي: EGY- ثم كود المحافظة من رقمين؛ ليس ISO,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,residence_code,Int32,UR_CODE,حضر /ريف,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,residence,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,age,Int32,AGE,     كم عمر (الفرد ) بالسنوات الكاملة ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,age_group_code,Int32,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,age_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,education_code,Int32,EDU_CODE,     (المؤهلات الدراسية ) ماهو أخر  مؤهل دراسي حصلت علية ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,education_level_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,education_group_code,Int32,,تجميع تحليلي من EDU_CODE؛ انظر codebook.csv؛ ليس تصنيفًا دوليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,education_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,enrollment_code,Int32,EDUCATION_JOIN_CODE,موقف الالتحاق بالتعليم,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,marital_code,Int32,MARITAL_CODE,     ما هى الحالة الزواجية  ( للفرد ) ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,employment_status_code,Int32,EMP_CODE,كود حالة الفرد,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,employment_status,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_age_15plus,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_youth_15_29,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_employed_15plus,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_unemployed_15plus,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_labor_force_15plus,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_outside_labor_force_15plus,int8,,العمر 15+ وحالة المصدر 3 أو 4؛ يدخل في مقام المشاركة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,weight_annual,float64,ORIGINAL,وزن ORIGINAL لحساب متوسطات وتقديرات السنة المجمعة؛ لا يستخدم منفردًا لربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,weight_quarter,float64,ORIGINAL_QUARTER,وزن ORIGINAL_QUARTER لحساب تقديرات الربع؛ مجموع أربعة أرباع ليس عدد سكان سنويًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,weight_normalized_source,float64,NORMAL,NORMAL كما ورد؛ محفوظ للتتبع وليس وزن تقدير السكان المستخدم,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,is_q4_module_period,int8,,مؤشر مشتق 0/1؛ راجع معادلته في scripts/build_dataset.py,Null preserved; never assume a missing response means No. See field_coverage.csv.
+labor_force_clean,education_applicable_age6plus,int8,,أهلية أسئلة الالتحاق بالتعليم للأعمار 6+؛ الحالة التعليمية الرسمية في الاستمارة للأعمار 10+، والكود 1 للأقل سنًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,observation_id,int32,,معرف تسلسلي لسجل العينة فقط؛ ليس معرف شخص ثابت عبر الزمن,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,employment_type_code,Int32,LABOR_FORCE_CODE,     ما طبيعة العلاقة التي تربطك بعملك الرئيسي ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,sector_code,Int32,SECTOR_CODE_1,     ما نوع القطاع الذي يتبعه عملك  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,main_hours_week,Int32,HOUR_NO,     ما عدد الساعات الفعلية التي عملتها في الأسبوع الماضي ( العمل الرئيسي ) ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,social_insurance_code,Int32,INSURANCE_CODE,     هل ( الفرد ) مشترك بالتأمينات الإجتماعية من هذا العمل ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,job_health_insurance_code,Int32,INSURANCE_HEALTH_CODE,     هل ( الفرد ) مشترك في أي تأمين صحي ( حكومي أو خاص ) من هذا العمل ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,paid_leave_code,Int32,VACATIONS_CODE,     هل ( الفرد ) يحصل على اجازات مدفوعة الأجر أو بدل أجازات ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,paid_sick_leave_code,Int32,VACATIONS_ILLNESS_CODE,     هل ( الفرد ) يحصل على اجازات مرضية مدفوعة الأجر أو بدل أجازات  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,end_service_compensation_code,Int32,INDEMNITY_CODE,     هل ( الفرد ) سيحصل على تعويض / مكافأة نهاية الخدمة ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,job_nature_code,Int32,WORK_NATURE_CODE,     ما مدى استقـــرارك في عملك الرئيسي ( الأساسي ) ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,contract_code,Int32,CONTRACT_CODE,     هل يوجد عقد عمل أو تعيين  ؟ و ما هي نوعية العقد؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,pay_period_code,Int32,EXCHANGE_PERIOD_CODE,     أكواد فترة الصرف ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,reported_earnings_egp,float64,SALARY,     ما هو  العائد من  الأجر / الربح من عملك حسب فترة الصرف ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,second_job_code,Int32,WORK_SECOND_CODE,     هل قام أو زاول ( الفرد)  أي عمل أخر ( العمل الثانوي ) خلال أسبوع البحث بغرض التسويق  أو المقايضة أو البيع أو العمل بغرض الحصول على أجر بجانب عملك الأساسي ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,second_hours_week,Int32,SECOND_HOUR_NO,     ما عدد ساعات العمل الثانوي التي عملها ( الفرد ) فعلاً في أسبوع البحث ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,second_pay_period_code,Int32,EXCH_PERIOD_SCND_CD,     أكواد فترة الصرف  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,second_reported_earnings_egp,float64,NET_SALARY_SECOND,     ما هو صافى العائد من  الأجر/ الربح من عملك الثانوى حسب فترة الصرف  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,employment_type,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,sector,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,occupation_code_source,string,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,activity_code_source_unverified,string,,ACT_TARMEZ_CODE محفوظ كنص؛ وصف المصدر ملتبس بين نشاط رئيسي وثانوي؛ لا يفك ترميزه تخمينًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,earnings_needs_review,int8,,1 لقيم مرشحة للترميز الخاص أو الخطأ؛ تصنيف احترازي وليس إثباتًا أن القيمة مفقودة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,second_earnings_needs_review,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,monthly_reported_earnings_egp,float64,,الأجر أو الربح المبلغ عنه إذا كانت فترة الصرف شهرًا فقط وبعد استبعاد القيم النمطية المعلّمة للمراجعة؛ ليس تحويلًا لليومي أو الأسبوعي,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,monthly_earnings_eligible_15plus,int8,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,total_hours_week_derived,Int32,,ساعات العمل الرئيسي + ساعات الثانوي؛ الثانوي صفر فقط عند التصريح بعدم وجود عمل ثانوي,Null preserved; never assume a missing response means No. See field_coverage.csv.
+job_details,hours_out_of_range,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+unemployment_details,observation_id,int32,,معرف تسلسلي لسجل العينة فقط؛ ليس معرف شخص ثابت عبر الزمن,Null preserved; never assume a missing response means No. See field_coverage.csv.
+unemployment_details,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+unemployment_details,previously_worked_code,Int32,EVER_WORK_CODE_1,     هل سبق (للفرد)  العمل؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+unemployment_details,reported_unemployment_months,Int32,STOP_WORK_MONTH,     ما هي مدة  تعطلك الأخيرة المتصلة  بالشهور  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+unemployment_details,duration_needs_review,int8,,1 إذا كانت مدة التعطل 99 شهرًا؛ القيمة محفوظة وتحتاج توثيقًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,observation_id,int32,,معرف تسلسلي لسجل العينة فقط؛ ليس معرف شخص ثابت عبر الزمن,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,training_past12months_code,Int32,TRAINING_COURSE_CODE,     هل التحق الفرد بدورة تدريبية  ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,smoking_code,Int32,CURRENTLY_SMOKING_CODE,     هل تقوم حاليا بتدخين اي نوع من انوا التبغ (سجائر أو الشيشة ........ الخ) بشكل,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,difficulty_gate_code_unverified,Int32,DIFFICULTIES,DIFFICULTIES كما ورد؛ معنى الأكواد غير موثق في الاستمارة المرفقة، لا يفسر آليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,vision_difficulty_code,Int32,SIGHT_CODE,     هل يعانى الفرد من  الرؤية ( حتى لو كان مرتديا نظارة ) ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,hearing_difficulty_code,Int32,HEARING_CODE,     هل يعانى الفرد من  السمع ( حتى لو كان يستخدم وسيلة مساعدة ) ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,memory_difficulty_code,Int32,MEMORY_CODE,     هل يعانى الفرد من التذكر و التركيز ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,walking_difficulty_code,Int32,WALKING_CODE,المشى او صعود السلالم,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,selfcare_difficulty_code,Int32,SELFCARE_CODE,رعايه نفسيه الاستحمام والملبس,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,communication_difficulty_code,Int32,UNDERSTANDING_CODE,التواصل مع الاخرين فهمه للغير وفهم الغير له,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,source_total_hours_week_q4,Int32,HOUR_SECOND_NO,إجمالي ساعات حسب حقل المصدر في الربع الرابع؛ محفوظ للمقارنة ولا يستبدل الإجمالي المشتق,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,source_total_hours_alt_week_q4,Int32,ADD_HOUR_NO,حقل إجمالي ساعات إضافي من المصدر في الربع الرابع؛ محفوظ للتتبع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,training_age10plus_eligible,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,smoking_age15plus_eligible,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,difficulty_age6plus_eligible,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+q4_modules,difficulty_any_domain_recorded,int8,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,governorate_id,int64,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,governorate_code,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,region_key,str,,مفتاح مشروع داخلي: EGY- ثم كود المحافظة من رقمين؛ ليس ISO,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,governorate_name_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_governorate,has_source_records,int64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_period,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_period,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_period,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_period,quarter_label,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_period,quarter_start,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_age_group,age_group_code,int64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_age_group,age_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_sex,sex_code,int64,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_sex,label_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_sex,label_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_residence,residence_code,int64,UR_CODE,حضر /ريف,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_residence,label_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_residence,label_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education,education_code,int64,EDU_CODE,     (المؤهلات الدراسية ) ماهو أخر  مؤهل دراسي حصلت علية ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education,label_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education,label_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education_group,education_group_code,int64,,تجميع تحليلي من EDU_CODE؛ انظر codebook.csv؛ ليس تصنيفًا دوليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education_group,label_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_education_group,label_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_employment_status,employment_status_code,int64,EMP_CODE,كود حالة الفرد,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_employment_status,label_en,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dim_employment_status,label_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+national_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_annual,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_quarterly,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_annual,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+sex_quarterly,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,residence_code,Int32,UR_CODE,حضر /ريف,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_annual,residence,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,residence_code,Int32,UR_CODE,حضر /ريف,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+residence_quarterly,residence,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,education_code,Int32,EDU_CODE,     (المؤهلات الدراسية ) ماهو أخر  مؤهل دراسي حصلت علية ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_annual,education_level_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,education_code,Int32,EDU_CODE,     (المؤهلات الدراسية ) ماهو أخر  مؤهل دراسي حصلت علية ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_quarterly,education_level_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,age_group_code,Int32,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_annual,age_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,age_group_code,Int32,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+age_quarterly,age_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,education_group_code,Int32,,تجميع تحليلي من EDU_CODE؛ انظر codebook.csv؛ ليس تصنيفًا دوليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_annual,education_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,education_group_code,Int32,,تجميع تحليلي من EDU_CODE؛ انظر codebook.csv؛ ليس تصنيفًا دوليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+education_sex_quarterly,education_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,records_unemployed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_annual,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,records_unemployed_15plus,int8,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+governorate_sex_quarterly,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,period_key,Int32,,مفتاح الربط الزمني: السنة × 10 + الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,year,Int32,CURRENT_YEAR,     السنة الحالية,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,quarter,Int32,QUARTER,رقم الربع,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,governorate_id,Int32,GOV_CODE,كود المحافظه,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,sex_code,Int32,GENDER_CODE,     ما هو النوع ؟,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,residence_code,Int32,UR_CODE,حضر /ريف,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,education_group_code,Int32,,تجميع تحليلي من EDU_CODE؛ انظر codebook.csv؛ ليس تصنيفًا دوليًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,age_group_code,Int32,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,records_all_ages,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,records_age15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,records_employed_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,records_unemployed_15plus,int8,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,records_labor_force_15plus,int64,,عدد سجلات العينة غير الموزون؛ ليس عدد سكان,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,population_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,employed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,unemployed_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,outside_labor_force_15plus,float64,,تقدير موزون للأعمار 15 فأكثر؛ السنوي ORIGINAL والربع ORIGINAL_QUARTER,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,population_all_ages_survey_estimate,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,unemployment_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,participation_rate_pct,float64,,نسبة مئوية موزونة 0 إلى 100؛ لا تجمع النسب أو تأخذ متوسطها غير الموزون,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,employment_to_population_pct,float64,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,low_labor_force_sample_flag,int8,,حجم عينة قوة العمل أقل من 30؛ إشارة استكشافية للمراجعة وليست معيار دقة رسميًا,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,kish_effective_n_labor_force,float64,,حجم عينة فعال من تفاوت الأوزان فقط؛ لا يعالج العنقدة أو الطبقات ولا يعطي فواصل ثقة,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,governorate_name_ar,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,sex,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,residence,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,education_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.
+dashboard_cube_quarterly,age_group,str,,بعد/حقل مشتق موثق في README_AR.md أو codebook.csv أو كود البناء,Null preserved; never assume a missing response means No. See field_coverage.csv.

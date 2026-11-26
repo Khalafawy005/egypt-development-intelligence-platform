@@ -1,0 +1,14 @@
+# Keep original survey records and private team registration details outside GitHub.
+raw/
+private/
+*.sav
+*.pkl
+*.abf
+*.sqlite
+__pycache__/
+*.pyc
+.venv/
+**/.pbi/
+Team_Handoff/sources.json
+Team_Handoff/Egypt_Development_Ready/data/
+Team_Registration*

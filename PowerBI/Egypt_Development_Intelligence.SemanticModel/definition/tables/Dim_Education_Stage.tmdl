@@ -1,0 +1,79 @@
+table Dim_Education_Stage
+	lineageTag: fb97600b-ddfe-4042-86c3-ea9cd27cc627
+
+	column stage_key
+		dataType: string
+		lineageTag: 29c6fb16-730f-4c2f-99f3-8703c35ebe61
+		summarizeBy: none
+		sourceColumn: stage_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_system
+		dataType: string
+		lineageTag: 849c5815-bb02-409b-97b2-c0fa08a37f09
+		summarizeBy: none
+		sourceColumn: education_system
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_system_ar
+		dataType: string
+		lineageTag: 48767a87-82c6-4ace-92f1-71ac65eadadc
+		summarizeBy: none
+		sourceColumn: education_system_ar
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_stage
+		dataType: string
+		lineageTag: 506f96d9-a73a-46dc-a198-221146366537
+		summarizeBy: none
+		sourceColumn: education_stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_stage_ar
+		dataType: string
+		lineageTag: 5a050ab0-4ab1-4d9f-a995-2ac7156ec90e
+		summarizeBy: none
+		sourceColumn: education_stage_ar
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_stage_label
+		dataType: string
+		lineageTag: 0f9fb729-0048-5df7-869f-2fdab8e0d6c1
+		summarizeBy: none
+		sourceColumn: education_stage_label
+
+	column education_system_label
+		dataType: string
+		lineageTag: a716fb15-999e-526f-a9c5-e1150a109b83
+		summarizeBy: none
+		sourceColumn: education_system_label
+
+	column education_stage_system_label
+		dataType: string
+		lineageTag: 772c0bce-9b3e-5f6b-9628-05ac374e3cba
+		summarizeBy: none
+		sourceColumn: education_stage_system_label
+
+	partition Dim_Education_Stage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimEducationStage.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"stage_key", type text}, {"education_system", type text}, {"education_system_ar", type text}, {"education_stage", type text}, {"education_stage_ar", type text}}),
+				    #"Added stage label" = Table.AddColumn(#"Changed Type1", "education_stage_label", each Record.FieldOrDefault([agricultural_secondary="Agricultural secondary", commercial_secondary="Commercial secondary", community="Community education", general_secondary="General secondary", hotel_secondary="Hotel secondary", industrial_secondary="Industrial secondary", pre_primary="Pre-primary", preparatory="Preparatory", primary="Primary", qiraat="Qira'at", secondary="Secondary", special_education="Special education"], [education_stage], [education_stage]), type text),
+				    #"Added system label" = Table.AddColumn(#"Added stage label", "education_system_label", each Record.FieldOrDefault([azhar="Al-Azhar", moe_nontechnical="Ministry of Education (non-technical)", moe_technical="Ministry of Education (technical)"], [education_system], [education_system]), type text),
+				    #"Added stage and system label" = Table.AddColumn(#"Added system label", "education_stage_system_label", each if [education_system] = "azhar" then "Al-Azhar | " & [education_stage_label] else [education_stage_label], type text)
+				in
+				    #"Added stage and system label"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,33 @@
+// Import data/development_governorate_master_2024.csv with this table name.
+// Create each measure separately. Format labor rates as Percentage.
+// Other rates are numeric per10000 residents. Do not SUM the precomputed rate columns.
+
+Population = SUM('development_governorate_master_2024'[population_total])
+
+Covered Reported Beds per 10000 =
+DIVIDE(SUM('development_governorate_master_2024'[covered_beds_reported_sum]), [Population]) * 10000
+
+Government Beds per 10000 =
+DIVIDE(SUM('development_governorate_master_2024'[gov_beds]), [Population]) * 10000
+
+Directorate Physicians per 10000 =
+DIVIDE(SUM('development_governorate_master_2024'[directorate_physicians_total]), [Population]) * 10000
+
+Primary Care Facilities per 10000 =
+DIVIDE(SUM('development_governorate_master_2024'[phc_primary_care_facilities_total]), [Population]) * 10000
+
+Education Teachers per 10000 =
+DIVIDE(SUM('development_governorate_master_2024'[teachers_total]), [Population]) * 10000
+
+Pupils per Teacher =
+DIVIDE(SUM('development_governorate_master_2024'[pupils_total]), SUM('development_governorate_master_2024'[teachers_total]))
+
+Labor Unemployment Rate =
+DIVIDE(SUM('development_governorate_master_2024'[labor_unemployed_15plus]), SUM('development_governorate_master_2024'[labor_labor_force_15plus]))
+
+Labor Participation Rate =
+DIVIDE(SUM('development_governorate_master_2024'[labor_labor_force_15plus]), SUM('development_governorate_master_2024'[labor_population_15plus]))
+
+// Labor measures return BLANK for North Sinai (no supplied survey data).
+// Directorate physicians exclude other physician affiliations.
+// Covered beds combine government and responding private, not the entire hospital universe.

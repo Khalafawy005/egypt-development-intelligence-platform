@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "checks_passed": 53,
+  "checks": [
+    {
+      "check": "27_unique_governorates",
+      "passed": true
+    },
+    {
+      "check": "81_system_rows",
+      "passed": true
+    },
+    {
+      "check": "405_stage_rows",
+      "passed": true
+    },
+    {
+      "check": "source_cell_audit_complete",
+      "passed": true
+    },
+    {
+      "check": "totals_pupils_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "totals_teachers_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "totals_class_density",
+      "passed": true
+    },
+    {
+      "check": "totals_teacher_ratio",
+      "passed": true
+    },
+    {
+      "check": "totals_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "systems_pupils_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "systems_teachers_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "systems_class_density",
+      "passed": true
+    },
+    {
+      "check": "systems_teacher_ratio",
+      "passed": true
+    },
+    {
+      "check": "systems_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "stages_pupils_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "stages_teachers_gender_sum",
+      "passed": true
+    },
+    {
+      "check": "stages_class_density",
+      "passed": true
+    },
+    {
+      "check": "stages_teacher_ratio",
+      "passed": true
+    },
+    {
+      "check": "stages_nonnegative_counts",
+      "passed": true
+    },
+    {
+      "check": "teachers_total_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_total_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_total_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_female_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_female_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_female_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_male_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_male_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "teachers_male_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_total_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_total_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_total_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_female_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_female_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_female_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_male_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_male_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "pupils_male_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "classes_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "classes_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "classes_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "education_units_national_reconcile",
+      "passed": true
+    },
+    {
+      "check": "education_units_system_reconcile",
+      "passed": true
+    },
+    {
+      "check": "education_units_stage_reconcile",
+      "passed": true
+    },
+    {
+      "check": "csv_matches_pdf_cell_audit_81",
+      "passed": true
+    },
+    {
+      "check": "csv_matches_pdf_cell_audit_405",
+      "passed": true
+    },
+    {
+      "check": "27_context_rows_no_join_explosion",
+      "passed": true
+    },
+    {
+      "check": "26_context_labor_matches",
+      "passed": true
+    },
+    {
+      "check": "north_sinai_is_missing_not_zero",
+      "passed": true
+    },
+    {
+      "check": "academic_period_preserved",
+      "passed": true
+    },
+    {
+      "check": "labor_period_preserved",
+      "passed": true
+    },
+    {
+      "check": "sqlite_integrity",
+      "passed": true
+    },
+    {
+      "check": "sqlite_rows",
+      "passed": true
+    },
+    {
+      "check": "sqlite_national_total",
+      "passed": true
+    }
+  ]
+}

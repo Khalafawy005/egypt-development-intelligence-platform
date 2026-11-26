@@ -1,0 +1,56 @@
+// Create each measure separately in Power BI, using the table names in data/.
+// Percentage measures return0-1; set Format=Percentage. Other ratios are decimal numbers.
+Population = SUM(FactPopulation[population_total])
+
+Pupils = SUM(FactEducation[pupils_total])
+
+Teachers = SUM(FactEducation[teachers_total])
+
+Pupils per Teacher = DIVIDE([Pupils], [Teachers])
+
+Pupils per Class = DIVIDE([Pupils], SUM(FactEducation[classes]))
+
+Female Pupils Share = DIVIDE(SUM(FactEducation[pupils_female]), [Pupils])
+
+Teachers per 10000 = DIVIDE([Teachers], [Population]) * 10000
+
+Covered Reported Beds = SUM(FactHealth[covered_beds_reported_sum])
+
+Covered Reported Beds per 10000 = DIVIDE([Covered Reported Beds], [Population]) * 10000
+
+Government Beds per 10000 = DIVIDE(SUM(FactHealth[gov_beds]), [Population]) * 10000
+
+Directorate Physicians per 10000 = DIVIDE(SUM(FactHealth[directorate_physicians_total]), [Population]) * 10000
+
+Primary Care Facilities per 10000 = DIVIDE(SUM(FactHealth[phc_primary_care_facilities_total]), [Population]) * 10000
+
+Ambulance Vehicles per 10000 = DIVIDE(SUM(FactHealth[ambulance_vehicles]), [Population]) * 10000
+
+Annual Labor Force = SUM(FactLaborAnnual[labor_force_15plus])
+
+Annual Unemployed = SUM(FactLaborAnnual[unemployed_15plus])
+
+Annual Unemployment Rate = DIVIDE([Annual Unemployed], [Annual Labor Force])
+
+Annual Participation Rate = DIVIDE([Annual Labor Force], SUM(FactLaborAnnual[population_15plus]))
+
+Annual Employment to Population = DIVIDE(SUM(FactLaborAnnual[employed_15plus]), SUM(FactLaborAnnual[population_15plus]))
+
+Labor Governorates Available = DISTINCTCOUNT(FactLaborAnnual[governorate_id])
+
+// Optional: stage filters intentionally affect only this table and its measures.
+Stage Pupils = SUM(FactEducationStage[pupils_total])
+
+Stage Pupils per Teacher = DIVIDE([Stage Pupils], SUM(FactEducationStage[teachers_total]))
+
+// Optional: only show quarter stock counts for one quarter at a time.
+Quarter Labor Force =
+IF(HASONEVALUE(DimQuarter[period_key]), SUM(FactLaborQuarter[labor_force_15plus]), BLANK())
+
+Quarter Unemployment Rate =
+IF(HASONEVALUE(DimQuarter[period_key]),
+DIVIDE(SUM(FactLaborQuarter[unemployed_15plus]), SUM(FactLaborQuarter[labor_force_15plus])), BLANK())
+
+Quarter Participation Rate =
+IF(HASONEVALUE(DimQuarter[period_key]),
+DIVIDE(SUM(FactLaborQuarter[labor_force_15plus]), SUM(FactLaborQuarter[population_15plus])), BLANK())

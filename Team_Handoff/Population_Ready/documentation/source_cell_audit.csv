@@ -1,0 +1,253 @@
+﻿source_pdf_page,governorate_id,source_row_label,field,source_text,value
+1,1,القاهرة,population_total,10338508,10338508
+1,1,القاهرة,population_female,5013005,5013005
+1,1,القاهرة,population_male,5325503,5325503
+1,1,القاهرة,population_rural,0,0
+1,1,القاهرة,population_rural_female,0,0
+1,1,القاهرة,population_rural_male,0,0
+1,1,القاهرة,population_urban,10338508,10338508
+1,1,القاهرة,population_urban_female,5013005,5013005
+1,1,القاهرة,population_urban_male,5325503,5325503
+1,2,اإلسكندرية,population_total,5593569,5593569
+1,2,اإلسكندرية,population_female,2735779,2735779
+1,2,اإلسكندرية,population_male,2857790,2857790
+1,2,اإلسكندرية,population_rural,111890,111890
+1,2,اإلسكندرية,population_rural_female,54802,54802
+1,2,اإلسكندرية,population_rural_male,57088,57088
+1,2,اإلسكندرية,population_urban,5481679,5481679
+1,2,اإلسكندرية,population_urban_female,2680977,2680977
+1,2,اإلسكندرية,population_urban_male,2800702,2800702
+1,3,بور سعيد,population_total,795912,795912
+1,3,بور سعيد,population_female,387906,387906
+1,3,بور سعيد,population_male,408006,408006
+1,3,بور سعيد,population_rural,0,0
+1,3,بور سعيد,population_rural_female,0,0
+1,3,بور سعيد,population_rural_male,0,0
+1,3,بور سعيد,population_urban,795912,795912
+1,3,بور سعيد,population_urban_female,387906,387906
+1,3,بور سعيد,population_urban_male,408006,408006
+1,4,السويس,population_total,800691,800691
+1,4,السويس,population_female,391376,391376
+1,4,السويس,population_male,409315,409315
+1,4,السويس,population_rural,0,0
+1,4,السويس,population_rural_female,0,0
+1,4,السويس,population_rural_male,0,0
+1,4,السويس,population_urban,800691,800691
+1,4,السويس,population_urban_female,391376,391376
+1,4,السويس,population_urban_male,409315,409315
+1,11,دمياط,population_total,1632468,1632468
+1,11,دمياط,population_female,796244,796244
+1,11,دمياط,population_male,836224,836224
+1,11,دمياط,population_rural,971027,971027
+1,11,دمياط,population_rural_female,473863,473863
+1,11,دمياط,population_rural_male,497164,497164
+1,11,دمياط,population_urban,661441,661441
+1,11,دمياط,population_urban_female,322381,322381
+1,11,دمياط,population_urban_male,339060,339060
+1,12,الدقهلية,population_total,7117955,7117955
+1,12,الدقهلية,population_female,3502289,3502289
+1,12,الدقهلية,population_male,3615666,3615666
+1,12,الدقهلية,population_rural,4973041,4973041
+1,12,الدقهلية,population_rural_female,2440184,2440184
+1,12,الدقهلية,population_rural_male,2532857,2532857
+1,12,الدقهلية,population_urban,2144914,2144914
+1,12,الدقهلية,population_urban_female,1062105,1062105
+1,12,الدقهلية,population_urban_male,1082809,1082809
+1,13,الشرقية,population_total,8007934,8007934
+1,13,الشرقية,population_female,3894502,3894502
+1,13,الشرقية,population_male,4113432,4113432
+1,13,الشرقية,population_rural,5864432,5864432
+1,13,الشرقية,population_rural_female,2840804,2840804
+1,13,الشرقية,population_rural_male,3023628,3023628
+1,13,الشرقية,population_urban,2143502,2143502
+1,13,الشرقية,population_urban_female,1053698,1053698
+1,13,الشرقية,population_urban_male,1089804,1089804
+1,14,القليوبية,population_total,6206308,6206308
+1,14,القليوبية,population_female,3011476,3011476
+1,14,القليوبية,population_male,3194832,3194832
+1,14,القليوبية,population_rural,3537144,3537144
+1,14,القليوبية,population_rural_female,1713428,1713428
+1,14,القليوبية,population_rural_male,1823716,1823716
+1,14,القليوبية,population_urban,2669164,2669164
+1,14,القليوبية,population_urban_female,1298048,1298048
+1,14,القليوبية,population_urban_male,1371116,1371116
+1,15,كفر الشيخ,population_total,3761518,3761518
+1,15,كفر الشيخ,population_female,1836804,1836804
+1,15,كفر الشيخ,population_male,1924714,1924714
+1,15,كفر الشيخ,population_rural,2851486,2851486
+1,15,كفر الشيخ,population_rural_female,1386441,1386441
+1,15,كفر الشيخ,population_rural_male,1465045,1465045
+1,15,كفر الشيخ,population_urban,910032,910032
+1,15,كفر الشيخ,population_urban_female,450363,450363
+1,15,كفر الشيخ,population_urban_male,459669,459669
+1,16,الغربية,population_total,5492912,5492912
+1,16,الغربية,population_female,2690072,2690072
+1,16,الغربية,population_male,2802840,2802840
+1,16,الغربية,population_rural,3814087,3814087
+1,16,الغربية,population_rural_female,1860022,1860022
+1,16,الغربية,population_rural_male,1954065,1954065
+1,16,الغربية,population_urban,1678825,1678825
+1,16,الغربية,population_urban_female,830050,830050
+1,16,الغربية,population_urban_male,848775,848775
+1,17,املنوفية,population_total,4793640,4793640
+1,17,املنوفية,population_female,2328875,2328875
+1,17,املنوفية,population_male,2464765,2464765
+1,17,املنوفية,population_rural,3745227,3745227
+1,17,املنوفية,population_rural_female,1810422,1810422
+1,17,املنوفية,population_rural_male,1934805,1934805
+1,17,املنوفية,population_urban,1048413,1048413
+1,17,املنوفية,population_urban_female,518453,518453
+1,17,املنوفية,population_urban_male,529960,529960
+1,18,البحرية,population_total,6970866,6970866
+1,18,البحرية,population_female,3382199,3382199
+1,18,البحرية,population_male,3588667,3588667
+1,18,البحرية,population_rural,5525481,5525481
+1,18,البحرية,population_rural_female,2673022,2673022
+1,18,البحرية,population_rural_male,2852459,2852459
+1,18,البحرية,population_urban,1445385,1445385
+1,18,البحرية,population_urban_female,709177,709177
+1,18,البحرية,population_urban_male,736208,736208
+1,19,اإلمساعيلية,population_total,1472907,1472907
+1,19,اإلمساعيلية,population_female,715800,715800
+1,19,اإلمساعيلية,population_male,757107,757107
+1,19,اإلمساعيلية,population_rural,781021,781021
+1,19,اإلمساعيلية,population_rural_female,376328,376328
+1,19,اإلمساعيلية,population_rural_male,404693,404693
+1,19,اإلمساعيلية,population_urban,691886,691886
+1,19,اإلمساعيلية,population_urban_female,339472,339472
+1,19,اإلمساعيلية,population_urban_male,352414,352414
+1,21,اجليزة,population_total,9634563,9634563
+1,21,اجليزة,population_female,4655904,4655904
+1,21,اجليزة,population_male,4978659,4978659
+1,21,اجليزة,population_rural,3894644,3894644
+1,21,اجليزة,population_rural_female,1875711,1875711
+1,21,اجليزة,population_rural_male,2018933,2018933
+1,21,اجليزة,population_urban,5739919,5739919
+1,21,اجليزة,population_urban_female,2780193,2780193
+1,21,اجليزة,population_urban_male,2959726,2959726
+1,22,بنى سويف,population_total,3653029,3653029
+1,22,بنى سويف,population_female,1773006,1773006
+1,22,بنى سويف,population_male,1880023,1880023
+1,22,بنى سويف,population_rural,2729002,2729002
+1,22,بنى سويف,population_rural_female,1319240,1319240
+1,22,بنى سويف,population_rural_male,1409762,1409762
+1,22,بنى سويف,population_urban,924027,924027
+1,22,بنى سويف,population_urban_female,453766,453766
+1,22,بنى سويف,population_urban_male,470261,470261
+1,23,الفيـــوم,population_total,4147360,4147360
+1,23,الفيـــوم,population_female,1991967,1991967
+1,23,الفيـــوم,population_male,2155393,2155393
+1,23,الفيـــوم,population_rural,3205257,3205257
+1,23,الفيـــوم,population_rural_female,1531144,1531144
+1,23,الفيـــوم,population_rural_male,1674113,1674113
+1,23,الفيـــوم,population_urban,942103,942103
+1,23,الفيـــوم,population_urban_female,460823,460823
+1,23,الفيـــوم,population_urban_male,481280,481280
+1,24,املنيــا,population_total,6452807,6452807
+1,24,املنيــا,population_female,3131535,3131535
+1,24,املنيــا,population_male,3321272,3321272
+1,24,املنيــا,population_rural,5223086,5223086
+1,24,املنيــا,population_rural_female,2526555,2526555
+1,24,املنيــا,population_rural_male,2696531,2696531
+1,24,املنيــا,population_urban,1229721,1229721
+1,24,املنيــا,population_urban_female,604980,604980
+1,24,املنيــا,population_urban_male,624741,624741
+1,25,أسيوط,population_total,5158015,5158015
+1,25,أسيوط,population_female,2497652,2497652
+1,25,أسيوط,population_male,2660363,2660363
+1,25,أسيوط,population_rural,3739063,3739063
+1,25,أسيوط,population_rural_female,1802228,1802228
+1,25,أسيوط,population_rural_male,1936835,1936835
+1,25,أسيوط,population_urban,1418952,1418952
+1,25,أسيوط,population_urban_female,695424,695424
+1,25,أسيوط,population_urban_male,723528,723528
+1,26,سوهاج,population_total,5834314,5834314
+1,26,سوهاج,population_female,2821193,2821193
+1,26,سوهاج,population_male,3013121,3013121
+1,26,سوهاج,population_rural,4585746,4585746
+1,26,سوهاج,population_rural_female,2210878,2210878
+1,26,سوهاج,population_rural_male,2374868,2374868
+1,26,سوهاج,population_urban,1248568,1248568
+1,26,سوهاج,population_urban_female,610315,610315
+1,26,سوهاج,population_urban_male,638253,638253
+1,27,قنــا,population_total,3704483,3704483
+1,27,قنــا,population_female,1805199,1805199
+1,27,قنــا,population_male,1899284,1899284
+1,27,قنــا,population_rural,3024807,3024807
+1,27,قنــا,population_rural_female,1472522,1472522
+1,27,قنــا,population_rural_male,1552285,1552285
+1,27,قنــا,population_urban,679676,679676
+1,27,قنــا,population_urban_female,332677,332677
+1,27,قنــا,population_urban_male,346999,346999
+1,28,أسوان,population_total,1681130,1681130
+1,28,أسوان,population_female,828372,828372
+1,28,أسوان,population_male,852758,852758
+1,28,أسوان,population_rural,906873,906873
+1,28,أسوان,population_rural_female,445218,445218
+1,28,أسوان,population_rural_male,461655,461655
+1,28,أسوان,population_urban,774257,774257
+1,28,أسوان,population_urban_female,383154,383154
+1,28,أسوان,population_urban_male,391103,391103
+1,29,األقصــر,population_total,1423279,1423279
+1,29,األقصــر,population_female,690884,690884
+1,29,األقصــر,population_male,732395,732395
+1,29,األقصــر,population_rural,815028,815028
+1,29,األقصــر,population_rural_female,392178,392178
+1,29,األقصــر,population_rural_male,422850,422850
+1,29,األقصــر,population_urban,608251,608251
+1,29,األقصــر,population_urban_female,298706,298706
+1,29,األقصــر,population_urban_male,309545,309545
+1,31,البحر األمحــر,population_total,409968,409968
+1,31,البحر األمحــر,population_female,197998,197998
+1,31,البحر األمحــر,population_male,211970,211970
+1,31,البحر األمحــر,population_rural,12742,12742
+1,31,البحر األمحــر,population_rural_female,6179,6179
+1,31,البحر األمحــر,population_rural_male,6563,6563
+1,31,البحر األمحــر,population_urban,397226,397226
+1,31,البحر األمحــر,population_urban_female,191819,191819
+1,31,البحر األمحــر,population_urban_male,205407,205407
+1,32,الوادى اجلديد,population_total,270835,270835
+1,32,الوادى اجلديد,population_female,132192,132192
+1,32,الوادى اجلديد,population_male,138643,138643
+1,32,الوادى اجلديد,population_rural,133412,133412
+1,32,الوادى اجلديد,population_rural_female,64677,64677
+1,32,الوادى اجلديد,population_rural_male,68735,68735
+1,32,الوادى اجلديد,population_urban,137423,137423
+1,32,الوادى اجلديد,population_urban_female,67515,67515
+1,32,الوادى اجلديد,population_urban_male,69908,69908
+1,33,مطــروح,population_total,566280,566280
+1,33,مطــروح,population_female,272546,272546
+1,33,مطــروح,population_male,293734,293734
+1,33,مطــروح,population_rural,191623,191623
+1,33,مطــروح,population_rural_female,91354,91354
+1,33,مطــروح,population_rural_male,100269,100269
+1,33,مطــروح,population_urban,374657,374657
+1,33,مطــروح,population_urban_female,181192,181192
+1,33,مطــروح,population_urban_male,193465,193465
+1,34,مشال سينــاء,population_total,516264,516264
+1,34,مشال سينــاء,population_female,253479,253479
+1,34,مشال سينــاء,population_male,262785,262785
+1,34,مشال سينــاء,population_rural,201560,201560
+1,34,مشال سينــاء,population_rural_female,97828,97828
+1,34,مشال سينــاء,population_rural_male,103732,103732
+1,34,مشال سينــاء,population_urban,314704,314704
+1,34,مشال سينــاء,population_urban_female,155651,155651
+1,34,مشال سينــاء,population_urban_male,159053,159053
+1,35,جنوب سينــاء,population_total,118659,118659
+1,35,جنوب سينــاء,population_female,58171,58171
+1,35,جنوب سينــاء,population_male,60488,60488
+1,35,جنوب سينــاء,population_rural,51849,51849
+1,35,جنوب سينــاء,population_rural_female,24449,24449
+1,35,جنوب سينــاء,population_rural_male,27400,27400
+1,35,جنوب سينــاء,population_urban,66810,66810
+1,35,جنوب سينــاء,population_urban_female,33722,33722
+1,35,جنوب سينــاء,population_urban_male,33088,33088
+1,0,إمجاىل اجلمهورية,population_total,106556174,106556174
+1,0,إمجاىل اجلمهورية,population_female,51796425,51796425
+1,0,إمجاىل اجلمهورية,population_male,54759749,54759749
+1,0,إمجاىل اجلمهورية,population_rural,60889528,60889528
+1,0,إمجاىل اجلمهورية,population_rural_female,29489477,29489477
+1,0,إمجاىل اجلمهورية,population_rural_male,31400051,31400051
+1,0,إمجاىل اجلمهورية,population_urban,45666646,45666646
+1,0,إمجاىل اجلمهورية,population_urban_female,22306948,22306948
+1,0,إمجاىل اجلمهورية,population_urban_male,23359698,23359698

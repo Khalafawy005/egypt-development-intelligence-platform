@@ -1,0 +1,19 @@
+Egypt Development Intelligence Platform — model handoff
+
+Open the supplied PBIX to use the installed model and 69 measures. The PBIP and its Report/SemanticModel folders are the editable source. The DAX and Power Query files here are readable references exported from the saved PBIX, not an instruction to rebuild the model.
+
+Grain:
+Fact_Population: 27 governorates; 1 July 2024.
+Fact_Education: 27 governorates; school year 2023/24.
+Fact_Education_Stage: 405 governorate x supplied system/stage records; school year 2023/24.
+Fact_Health: 27 governorates; 2024, distinct sector/response coverage in source notes.
+Fact_Labor_Annual: 26 supplied governorates; annual weighted estimates for age 15+.
+Fact_Labor_Quarter: 104 governorate-quarter records; four quarters of 2024.
+
+Eight fact-to-dimension relationships are active M:1 with single-direction filtering. The retained coordinate lookup has the original 1:1 relationship to Dim_Governorate; the final report does not depend on an online map. Do not add direct fact-to-fact joins.
+
+governorate_id is the shared numeric key. Annual and quarterly labor facts remain separate; do not sum quarterly stock estimates into an annual total. Preserve decimals in estimates and weights. Ratios divide summed numerators by summed denominators. Source _pct columns use 0–100; the installed ratio measures use 0–1 where appropriate.
+
+The 12 report definitions are six content pages in two appearances. They share one semantic model. Maintain both copies when editing a domain layout, preserve same-appearance navigation, and use the synced Governorate slicer for persistent selections. The final CSVs are unchanged by appearance switching.
+
+For refresh on another machine, update DataFolder once to the extracted data directory. Consult START_HERE_AR.txt for the operational steps, coverage notes and reconciled totals.

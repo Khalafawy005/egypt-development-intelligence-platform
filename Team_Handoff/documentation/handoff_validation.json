@@ -1,0 +1,274 @@
+{
+  "status": "passed",
+  "checks_passed": 66,
+  "checks": [
+    {
+      "check": "dim_unique_FactPopulation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactPopulation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactEducation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactEducation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactHealth_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactHealth_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactLaborAnnual_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactLaborAnnual_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactEducationStage_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactEducationStage_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactLaborQuarter_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactLaborQuarter_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactEducationStage_stage_key",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactEducationStage_stage_key",
+      "passed": true
+    },
+    {
+      "check": "dim_unique_FactLaborQuarter_period_key",
+      "passed": true
+    },
+    {
+      "check": "join_preserves_rows_FactLaborQuarter_period_key",
+      "passed": true
+    },
+    {
+      "check": "only_one_governorate_dimension",
+      "passed": true
+    },
+    {
+      "check": "population_not_survey_estimate",
+      "passed": true
+    },
+    {
+      "check": "health_preserved_gov_beds",
+      "passed": true
+    },
+    {
+      "check": "health_preserved_private_reported_beds",
+      "passed": true
+    },
+    {
+      "check": "health_preserved_covered_beds_reported_sum",
+      "passed": true
+    },
+    {
+      "check": "health_preserved_directorate_physicians_total",
+      "passed": true
+    },
+    {
+      "check": "missing_health_cells_retained",
+      "passed": true
+    },
+    {
+      "check": "labor_annual_total",
+      "passed": true
+    },
+    {
+      "check": "quarter_needs_single_selection",
+      "passed": true
+    },
+    {
+      "check": "db_rows_DimEducationStage",
+      "passed": true
+    },
+    {
+      "check": "db_rows_DimGovernorate",
+      "passed": true
+    },
+    {
+      "check": "db_rows_DimQuarter",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactEducation",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactEducationStage",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactHealth",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactLaborAnnual",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactLaborQuarter",
+      "passed": true
+    },
+    {
+      "check": "db_rows_FactPopulation",
+      "passed": true
+    },
+    {
+      "check": "sql_population",
+      "passed": true
+    },
+    {
+      "check": "sql_beds_rate",
+      "passed": true
+    },
+    {
+      "check": "sql_unemployment",
+      "passed": true
+    },
+    {
+      "check": "sql_education_ratio",
+      "passed": true
+    },
+    {
+      "check": "sql_context_unique",
+      "passed": true
+    },
+    {
+      "check": "north_sinai_not_zero",
+      "passed": true
+    },
+    {
+      "check": "sql_export_integrity",
+      "passed": true
+    },
+    {
+      "check": "sql_export_population",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_all_observations_retained",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_unique_observation_id",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_observed_governorates_26",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_annual_weights_positive",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_quarter_weight_four_times_annual",
+      "passed": true
+    },
+    {
+      "check": "Egypt_Development_Ready_no_added_north_sinai",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_27_unique_governorates",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_pupils_national",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_teachers_national",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_stage_grain405",
+      "passed": true
+    },
+    {
+      "check": "Education_Ready_academic_year_preserved",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_27_unique_governorates",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_government_hospitals",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_responding_private_hospitals",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_covered_beds",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_directorates_only_physicians",
+      "passed": true
+    },
+    {
+      "check": "Health_Ready_bed_components",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_27_unique_governorates",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_national_population",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_gender_identity",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_residence_identity",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_reference_july_not_january",
+      "passed": true
+    },
+    {
+      "check": "Population_Ready_disjoint108_cells",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Power BI Desktop M/DAX templates supplied, not executed in Desktop.",
+    "Original raw files unchanged; delivered snapshot cleaned earlier and revalidated."
+  ]
+}

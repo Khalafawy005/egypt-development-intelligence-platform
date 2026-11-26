@@ -1,0 +1,17 @@
+﻿education_code,label_en,label_ar
+1,Below reporting age,أقل من سن الإبلاغ عن الحالة التعليمية
+2,Illiterate,أمي
+3,Literacy certificate,شهادة محو أمية
+4,Reads and writes,يقرأ ويكتب
+5,Reads only,يقرأ فقط
+6,Writes only,يكتب فقط
+7,Primary,ابتدائي
+8,Preparatory,إعدادي
+9,General secondary,ثانوية عامة
+10,Al-Azhar secondary,ثانوية أزهرية
+11,International secondary,ثانوي دولي
+12,Technical secondary,ثانوي فني
+13,Post-secondary below university,فوق المتوسط وأقل من الجامعي
+14,University,مؤهل جامعي
+15,Postgraduate,مؤهل فوق جامعي
+16,Other education,تعليم آخر

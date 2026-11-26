@@ -1,0 +1,195 @@
+{
+  "status": "passed",
+  "checks_passed": 44,
+  "checks": [
+    {
+      "check": "unique_grain_DimGovernorate",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_DimGovernorate",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactPopulation",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactPopulation",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactEducation",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactEducation",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactHealth",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactHealth",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactLaborAnnual",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactLaborAnnual",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_DimEducationStage",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_DimEducationStage",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactEducationStage",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactEducationStage",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_DimQuarter",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_DimQuarter",
+      "passed": true
+    },
+    {
+      "check": "unique_grain_FactLaborQuarter",
+      "passed": true
+    },
+    {
+      "check": "keys_complete_FactLaborQuarter",
+      "passed": true
+    },
+    {
+      "check": "fk_FactPopulation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactEducation_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactHealth_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactLaborAnnual_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactEducationStage_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactLaborQuarter_governorate_id",
+      "passed": true
+    },
+    {
+      "check": "fk_FactEducationStage_stage_key",
+      "passed": true
+    },
+    {
+      "check": "fk_FactLaborQuarter_period_key",
+      "passed": true
+    },
+    {
+      "check": "all27_population",
+      "passed": true
+    },
+    {
+      "check": "all27_education",
+      "passed": true
+    },
+    {
+      "check": "all27_health",
+      "passed": true
+    },
+    {
+      "check": "labor26_not27",
+      "passed": true
+    },
+    {
+      "check": "population_national",
+      "passed": true
+    },
+    {
+      "check": "education_national",
+      "passed": true
+    },
+    {
+      "check": "covered_beds_national",
+      "passed": true
+    },
+    {
+      "check": "education_stage405",
+      "passed": true
+    },
+    {
+      "check": "quarter104",
+      "passed": true
+    },
+    {
+      "check": "quarter_weights_not_annual",
+      "passed": true
+    },
+    {
+      "check": "unemployment_preserved",
+      "passed": true
+    },
+    {
+      "check": "stage_totals_teachers_total",
+      "passed": true
+    },
+    {
+      "check": "stage_totals_pupils_total",
+      "passed": true
+    },
+    {
+      "check": "stage_totals_classes",
+      "passed": true
+    },
+    {
+      "check": "stage_totals_education_units",
+      "passed": true
+    },
+    {
+      "check": "sql_integrity",
+      "passed": true
+    },
+    {
+      "check": "sql_context27",
+      "passed": true
+    },
+    {
+      "check": "sql_null_north_sinai",
+      "passed": true
+    }
+  ],
+  "rows": {
+    "DimGovernorate": 27,
+    "FactPopulation": 27,
+    "FactEducation": 27,
+    "FactHealth": 27,
+    "FactLaborAnnual": 26,
+    "DimEducationStage": 15,
+    "FactEducationStage": 405,
+    "DimQuarter": 4,
+    "FactLaborQuarter": 104
+  },
+  "powerbi_desktop_executed": false,
+  "note": "Tables, SQL and arithmetic validated. Relationships, DAX and M templates require application in Power BI Desktop."
+}

@@ -1,0 +1,3 @@
+﻿year,sex_code,records_all_ages,records_age15plus,records_employed_15plus,records_unemployed_15plus,records_labor_force_15plus,population_15plus,employed_15plus,unemployed_15plus,labor_force_15plus,outside_labor_force_15plus,population_all_ages_survey_estimate,unemployment_rate_pct,participation_rate_pct,employment_to_population_pct,low_labor_force_sample_flag,kish_effective_n_labor_force,sex
+2024,1,148476,98772,65149,2667,67816,37085543.4289,24988622.5419,1091327.94076,26079950.4827,11005592.9462,54646936.8226,4.18454759523,70.3237651962,67.3810337708,0,64952.7782079,Male
+2024,2,148248,100980,13526,2753,16279,35363999.7714,4939145.94528,1021385.60581,5960531.55109,29403468.2203,51655084.077,17.1358140974,16.8548003326,13.9665930811,0,15593.1918172,Female

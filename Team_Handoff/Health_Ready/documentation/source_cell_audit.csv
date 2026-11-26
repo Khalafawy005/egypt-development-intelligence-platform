@@ -1,0 +1,953 @@
+﻿dataset,source_pdf_page,source_table,governorate_id,source_row_label,field,source_text,normalized_text,value,is_source_no_data,x0,top
+government_capacity,30,2,0,Total,dialysis_devices,8084,8084,8084,0,165.358,220.475
+government_capacity,30,2,0,Total,oxygen_cylinders,30819,30819,30819,0,223.558,220.475
+government_capacity,30,2,0,Total,incubators,2708,2708,2708,0,290.999,220.475
+government_capacity,30,2,0,Total,icu_beds,4655,4655,4655,0,350.759,220.475
+government_capacity,30,2,0,Total,beds,84225,84225,84225,0,394.8,220.475
+government_capacity,30,2,0,Total,hospitals,677,677,677,0,442.56,220.475
+government_capacity,30,2,1,Cairo,dialysis_devices,427,427,427,0,167.518,243.515
+government_capacity,30,2,1,Cairo,oxygen_cylinders,2424,2424,2424,0,225.718,243.515
+government_capacity,30,2,1,Cairo,incubators,68,68,68,0,295.199,243.515
+government_capacity,30,2,1,Cairo,icu_beds,339,339,339,0,352.919,243.515
+government_capacity,30,2,1,Cairo,beds,17984,17984,17984,0,394.8,243.515
+government_capacity,30,2,1,Cairo,hospitals,105,105,105,0,442.56,243.515
+government_capacity,30,2,2,Alexandria,dialysis_devices,339,339,339,0,167.518,262.715
+government_capacity,30,2,2,Alexandria,oxygen_cylinders,1558,1558,1558,0,225.719,262.715
+government_capacity,30,2,2,Alexandria,incubators,170,170,170,0,293.039,262.715
+government_capacity,30,2,2,Alexandria,icu_beds,295,295,295,0,352.919,262.715
+government_capacity,30,2,2,Alexandria,beds,7431,7431,7431,0,396.839,262.715
+government_capacity,30,2,2,Alexandria,hospitals,37,37,37,0,444.72,262.715
+government_capacity,30,2,3,Port Said,dialysis_devices,-,-,,1,172.558,281.915
+government_capacity,30,2,3,Port Said,oxygen_cylinders,155,155,155,0,227.759,281.915
+government_capacity,30,2,3,Port Said,incubators,-,-,,1,298.079,281.915
+government_capacity,30,2,3,Port Said,icu_beds,27,27,27,0,354.959,281.915
+government_capacity,30,2,3,Port Said,beds,173,173,173,0,399,281.915
+government_capacity,30,2,3,Port Said,hospitals,6,6,6,0,446.76,281.915
+government_capacity,30,2,4,Suez,dialysis_devices,122,122,122,0,167.519,301.115
+government_capacity,30,2,4,Suez,oxygen_cylinders,91,91,91,0,229.919,301.115
+government_capacity,30,2,4,Suez,incubators,-,-,,1,298.079,301.115
+government_capacity,30,2,4,Suez,icu_beds,-,-,,1,357.959,301.115
+government_capacity,30,2,4,Suez,beds,277,277,277,0,399,301.115
+government_capacity,30,2,4,Suez,hospitals,9,9,9,0,446.76,301.115
+government_capacity,30,2,19,Ismailia,dialysis_devices,51,51,51,0,169.559,320.315
+government_capacity,30,2,19,Ismailia,oxygen_cylinders,241,241,241,0,227.759,320.315
+government_capacity,30,2,19,Ismailia,incubators,-,-,,1,298.08,320.315
+government_capacity,30,2,19,Ismailia,icu_beds,26,26,26,0,354.96,320.315
+government_capacity,30,2,19,Ismailia,beds,1116,1116,1116,0,397.2,320.315
+government_capacity,30,2,19,Ismailia,hospitals,14,14,14,0,444.72,320.315
+government_capacity,30,2,11,Damietta,dialysis_devices,276,276,276,0,167.518,339.515
+government_capacity,30,2,11,Damietta,oxygen_cylinders,1334,1334,1334,0,225.719,339.515
+government_capacity,30,2,11,Damietta,incubators,10,10,10,0,295.199,339.515
+government_capacity,30,2,11,Damietta,icu_beds,150,150,150,0,352.919,339.515
+government_capacity,30,2,11,Damietta,beds,2230,2230,2230,0,396.839,339.515
+government_capacity,30,2,11,Damietta,hospitals,23,23,23,0,444.72,339.515
+government_capacity,30,2,12,Dakahlia,dialysis_devices,777,777,777,0,167.518,358.715
+government_capacity,30,2,12,Dakahlia,oxygen_cylinders,3131,3131,3131,0,225.719,358.715
+government_capacity,30,2,12,Dakahlia,incubators,285,285,285,0,293.039,358.715
+government_capacity,30,2,12,Dakahlia,icu_beds,343,343,343,0,352.919,358.715
+government_capacity,30,2,12,Dakahlia,beds,6445,6445,6445,0,396.839,358.715
+government_capacity,30,2,12,Dakahlia,hospitals,45,45,45,0,444.72,358.715
+government_capacity,30,2,13,Alsharqia,dialysis_devices,891,891,891,0,167.518,377.915
+government_capacity,30,2,13,Alsharqia,oxygen_cylinders,739,739,739,0,227.759,377.915
+government_capacity,30,2,13,Alsharqia,incubators,336,336,336,0,293.039,377.915
+government_capacity,30,2,13,Alsharqia,icu_beds,461,461,461,0,352.919,377.915
+government_capacity,30,2,13,Alsharqia,beds,5603,5603,5603,0,396.839,377.915
+government_capacity,30,2,13,Alsharqia,hospitals,40,40,40,0,444.72,377.915
+government_capacity,30,2,14,Kaliobeya,dialysis_devices,163,163,163,0,167.518,397.115
+government_capacity,30,2,14,Kaliobeya,oxygen_cylinders,1213,1213,1213,0,225.719,397.115
+government_capacity,30,2,14,Kaliobeya,incubators,52,52,52,0,295.199,397.115
+government_capacity,30,2,14,Kaliobeya,icu_beds,205,205,205,0,352.919,397.115
+government_capacity,30,2,14,Kaliobeya,beds,4949,4949,4949,0,396.839,397.115
+government_capacity,30,2,14,Kaliobeya,hospitals,29,29,29,0,444.72,397.115
+government_capacity,30,2,15,Kafr El Sheikh,dialysis_devices,366,366,366,0,167.518,416.315
+government_capacity,30,2,15,Kafr El Sheikh,oxygen_cylinders,1878,1878,1878,0,225.719,416.315
+government_capacity,30,2,15,Kafr El Sheikh,incubators,175,175,175,0,293.039,416.315
+government_capacity,30,2,15,Kafr El Sheikh,icu_beds,250,250,250,0,352.919,416.315
+government_capacity,30,2,15,Kafr El Sheikh,beds,2025,2025,2025,0,396.839,416.315
+government_capacity,30,2,15,Kafr El Sheikh,hospitals,30,30,30,0,444.72,416.315
+government_capacity,30,2,16,Algharbia,dialysis_devices,532,532,532,0,167.518,435.515
+government_capacity,30,2,16,Algharbia,oxygen_cylinders,793,793,793,0,227.759,435.515
+government_capacity,30,2,16,Algharbia,incubators,193,193,193,0,293.039,435.515
+government_capacity,30,2,16,Algharbia,icu_beds,480,480,480,0,352.919,435.515
+government_capacity,30,2,16,Algharbia,beds,4961,4961,4961,0,396.839,435.515
+government_capacity,30,2,16,Algharbia,hospitals,37,37,37,0,444.72,435.515
+government_capacity,30,2,17,Monoufia,dialysis_devices,406,406,406,0,167.518,454.715
+government_capacity,30,2,17,Monoufia,oxygen_cylinders,3120,3120,3120,0,225.719,454.715
+government_capacity,30,2,17,Monoufia,incubators,125,125,125,0,293.039,454.715
+government_capacity,30,2,17,Monoufia,icu_beds,364,364,364,0,352.919,454.715
+government_capacity,30,2,17,Monoufia,beds,3100,3100,3100,0,396.839,454.715
+government_capacity,30,2,17,Monoufia,hospitals,32,32,32,0,444.72,454.715
+government_capacity,30,2,18,Albuhayra,dialysis_devices,618,618,618,0,167.518,473.915
+government_capacity,30,2,18,Albuhayra,oxygen_cylinders,2308,2308,2308,0,225.719,473.915
+government_capacity,30,2,18,Albuhayra,incubators,228,228,228,0,293.039,473.915
+government_capacity,30,2,18,Albuhayra,icu_beds,387,387,387,0,352.919,473.915
+government_capacity,30,2,18,Albuhayra,beds,3324,3324,3324,0,396.839,473.915
+government_capacity,30,2,18,Albuhayra,hospitals,30,30,30,0,444.72,473.915
+government_capacity,30,2,21,Giza,dialysis_devices,513,513,513,0,167.518,493.115
+government_capacity,30,2,21,Giza,oxygen_cylinders,2564,2564,2564,0,225.719,493.115
+government_capacity,30,2,21,Giza,incubators,186,186,186,0,293.039,493.115
+government_capacity,30,2,21,Giza,icu_beds,315,315,315,0,352.919,493.115
+government_capacity,30,2,21,Giza,beds,3448,3448,3448,0,396.839,493.115
+government_capacity,30,2,21,Giza,hospitals,38,38,38,0,444.72,493.115
+government_capacity,30,2,22,Bani Sweif,dialysis_devices,222,222,222,0,167.517,512.315
+government_capacity,30,2,22,Bani Sweif,oxygen_cylinders,656,656,656,0,227.757,512.315
+government_capacity,30,2,22,Bani Sweif,incubators,72,72,72,0,295.198,512.315
+government_capacity,30,2,22,Bani Sweif,icu_beds,85,85,85,0,354.959,512.315
+government_capacity,30,2,22,Bani Sweif,beds,1943,1943,1943,0,396.839,512.315
+government_capacity,30,2,22,Bani Sweif,hospitals,13,13,13,0,444.72,512.315
+government_capacity,30,2,23,Fayoum,dialysis_devices,407,407,407,0,167.518,531.515
+government_capacity,30,2,23,Fayoum,oxygen_cylinders,832,832,832,0,227.759,531.515
+government_capacity,30,2,23,Fayoum,incubators,106,106,106,0,293.039,531.515
+government_capacity,30,2,23,Fayoum,icu_beds,157,157,157,0,352.919,531.515
+government_capacity,30,2,23,Fayoum,beds,1938,1938,1938,0,396.839,531.515
+government_capacity,30,2,23,Fayoum,hospitals,13,13,13,0,444.72,531.515
+government_capacity,30,2,24,Menia,dialysis_devices,359,359,359,0,167.518,550.715
+government_capacity,30,2,24,Menia,oxygen_cylinders,1148,1148,1148,0,225.839,550.715
+government_capacity,30,2,24,Menia,incubators,165,165,165,0,293.039,550.715
+government_capacity,30,2,24,Menia,icu_beds,117,117,117,0,353.039,550.715
+government_capacity,30,2,24,Menia,beds,2951,2951,2951,0,396.839,550.715
+government_capacity,30,2,24,Menia,hospitals,40,40,40,0,444.72,550.715
+government_capacity,30,2,25,Asyut,dialysis_devices,406,406,406,0,167.518,569.915
+government_capacity,30,2,25,Asyut,oxygen_cylinders,1376,1376,1376,0,225.718,569.915
+government_capacity,30,2,25,Asyut,incubators,134,134,134,0,293.038,569.915
+government_capacity,30,2,25,Asyut,icu_beds,94,94,94,0,354.959,569.915
+government_capacity,30,2,25,Asyut,beds,6205,6205,6205,0,396.839,569.915
+government_capacity,30,2,25,Asyut,hospitals,34,34,34,0,444.72,569.915
+government_capacity,30,2,26,Sohag,dialysis_devices,440,440,440,0,167.518,589.115
+government_capacity,30,2,26,Sohag,oxygen_cylinders,1791,1791,1791,0,225.719,589.115
+government_capacity,30,2,26,Sohag,incubators,174,174,174,0,293.039,589.115
+government_capacity,30,2,26,Sohag,icu_beds,128,128,128,0,352.919,589.115
+government_capacity,30,2,26,Sohag,beds,2994,2994,2994,0,396.839,589.115
+government_capacity,30,2,26,Sohag,hospitals,28,28,28,0,444.72,589.115
+government_capacity,30,2,27,Qena,dialysis_devices,286,286,286,0,167.518,608.315
+government_capacity,30,2,27,Qena,oxygen_cylinders,1396,1396,1396,0,225.719,608.315
+government_capacity,30,2,27,Qena,incubators,61,61,61,0,295.199,608.315
+government_capacity,30,2,27,Qena,icu_beds,130,130,130,0,352.919,608.315
+government_capacity,30,2,27,Qena,beds,1909,1909,1909,0,396.839,608.315
+government_capacity,30,2,27,Qena,hospitals,19,19,19,0,444.72,608.315
+government_capacity,30,2,28,Aswan,dialysis_devices,118,118,118,0,167.639,627.515
+government_capacity,30,2,28,Aswan,oxygen_cylinders,23,23,23,0,229.919,627.515
+government_capacity,30,2,28,Aswan,incubators,42,42,42,0,295.199,627.515
+government_capacity,30,2,28,Aswan,icu_beds,38,38,38,0,354.96,627.515
+government_capacity,30,2,28,Aswan,beds,816,816,816,0,399,627.515
+government_capacity,30,2,28,Aswan,hospitals,13,13,13,0,444.72,627.515
+government_capacity,30,2,31,Red Sea,dialysis_devices,93,93,93,0,169.558,646.715
+government_capacity,30,2,31,Red Sea,oxygen_cylinders,447,447,447,0,227.758,646.715
+government_capacity,30,2,31,Red Sea,incubators,18,18,18,0,295.199,646.715
+government_capacity,30,2,31,Red Sea,icu_beds,39,39,39,0,354.959,646.715
+government_capacity,30,2,31,Red Sea,beds,493,493,493,0,399,646.715
+government_capacity,30,2,31,Red Sea,hospitals,8,8,8,0,446.76,646.715
+government_capacity,30,2,32,Elwady El Geded,dialysis_devices,36,36,36,0,169.558,665.915
+government_capacity,30,2,32,Elwady El Geded,oxygen_cylinders,686,686,686,0,227.758,665.915
+government_capacity,30,2,32,Elwady El Geded,incubators,15,15,15,0,295.199,665.915
+government_capacity,30,2,32,Elwady El Geded,icu_beds,27,27,27,0,354.959,665.915
+government_capacity,30,2,32,Elwady El Geded,beds,396,396,396,0,399,665.915
+government_capacity,30,2,32,Elwady El Geded,hospitals,7,7,7,0,446.76,665.915
+government_capacity,30,2,33,Matrouh,dialysis_devices,73,73,73,0,169.558,685.115
+government_capacity,30,2,33,Matrouh,oxygen_cylinders,446,446,446,0,227.758,685.115
+government_capacity,30,2,33,Matrouh,incubators,87,87,87,0,295.199,685.115
+government_capacity,30,2,33,Matrouh,icu_beds,89,89,89,0,354.96,685.115
+government_capacity,30,2,33,Matrouh,beds,912,912,912,0,399,685.115
+government_capacity,30,2,33,Matrouh,hospitals,15,15,15,0,444.72,685.115
+government_capacity,30,2,34,North Sinai,dialysis_devices,134,134,134,0,167.519,704.315
+government_capacity,30,2,34,North Sinai,oxygen_cylinders,64,64,64,0,229.919,704.315
+government_capacity,30,2,34,North Sinai,incubators,-,-,,1,298.079,704.315
+government_capacity,30,2,34,North Sinai,icu_beds,84,84,84,0,354.959,704.315
+government_capacity,30,2,34,North Sinai,beds,490,490,490,0,399,704.315
+government_capacity,30,2,34,North Sinai,hospitals,5,5,5,0,446.76,704.315
+government_capacity,30,2,35,South of Sinaa,dialysis_devices,9,9,9,0,171.719,723.515
+government_capacity,30,2,35,South of Sinaa,oxygen_cylinders,109,109,109,0,227.759,723.515
+government_capacity,30,2,35,South of Sinaa,incubators,6,6,6,0,297.24,723.515
+government_capacity,30,2,35,South of Sinaa,icu_beds,7,7,7,0,357.12,723.515
+government_capacity,30,2,35,South of Sinaa,beds,53,53,53,0,401.04,723.515
+government_capacity,30,2,35,South of Sinaa,hospitals,5,5,5,0,446.76,723.515
+government_capacity,30,2,29,Luxour,dialysis_devices,20,20,20,0,169.558,742.715
+government_capacity,30,2,29,Luxour,oxygen_cylinders,296,296,296,0,227.759,742.715
+government_capacity,30,2,29,Luxour,incubators,-,-,,1,298.079,742.715
+government_capacity,30,2,29,Luxour,icu_beds,18,18,18,0,354.959,742.715
+government_capacity,30,2,29,Luxour,beds,59,59,59,0,401.04,742.715
+government_capacity,30,2,29,Luxour,hospitals,2,2,2,0,446.76,742.715
+directorate_workforce,49,19,0,Total,health_assistants_female,108,108,108,0,130.197,215.7
+directorate_workforce,49,19,0,Total,health_assistants_male,11307,11307,11307,0,164.037,215.7
+directorate_workforce,49,19,0,Total,nurses_female,155638,155638,155638,0,199.558,215.7
+directorate_workforce,49,19,0,Total,nurses_male,19416,19416,19416,0,239.638,215.7
+directorate_workforce,49,19,0,Total,dentists_female,20238,20238,20238,0,277.558,215.7
+directorate_workforce,49,19,0,Total,dentists_male,18807,18807,18807,0,315.479,215.7
+directorate_workforce,49,19,0,Total,pharmacists_female,53089,53089,53089,0,353.399,215.7
+directorate_workforce,49,19,0,Total,pharmacists_male,22687,22687,22687,0,391.319,215.7
+directorate_workforce,49,19,0,Total,physicians_female,47466,47466,47466,0,429.24,215.7
+directorate_workforce,49,19,0,Total,physicians_male,40551,40551,40551,0,467.16,215.7
+directorate_workforce,49,19,1,Cairo,health_assistants_female,-,-,,1,135.48,236.454
+directorate_workforce,49,19,1,Cairo,health_assistants_male,760,760,760,0,168.72,236.454
+directorate_workforce,49,19,1,Cairo,nurses_female,10379,10379,10379,0,202.68,236.454
+directorate_workforce,49,19,1,Cairo,nurses_male,263,263,263,0,244.56,236.454
+directorate_workforce,49,19,1,Cairo,dentists_female,2213,2213,2213,0,280.44,236.454
+directorate_workforce,49,19,1,Cairo,dentists_male,1906,1906,1906,0,318.36,236.454
+directorate_workforce,49,19,1,Cairo,pharmacists_female,3535,3535,3535,0,356.28,236.454
+directorate_workforce,49,19,1,Cairo,pharmacists_male,848,848,848,0,396.24,236.454
+directorate_workforce,49,19,1,Cairo,physicians_female,8244,8244,8244,0,432.12,236.454
+directorate_workforce,49,19,1,Cairo,physicians_male,3472,3472,3472,0,470.04,236.454
+directorate_workforce,49,19,2,Alexandria,health_assistants_female,-,-,,1,135.48,256.974
+directorate_workforce,49,19,2,Alexandria,health_assistants_male,284,284,284,0,168.72,256.974
+directorate_workforce,49,19,2,Alexandria,nurses_female,6390,6390,6390,0,204.6,256.974
+directorate_workforce,49,19,2,Alexandria,nurses_male,338,338,338,0,244.56,256.974
+directorate_workforce,49,19,2,Alexandria,dentists_female,1879,1879,1879,0,280.44,256.974
+directorate_workforce,49,19,2,Alexandria,dentists_male,943,943,943,0,320.4,256.974
+directorate_workforce,49,19,2,Alexandria,pharmacists_female,4563,4563,4563,0,356.28,256.974
+directorate_workforce,49,19,2,Alexandria,pharmacists_male,652,652,652,0,396.24,256.974
+directorate_workforce,49,19,2,Alexandria,physicians_female,2249,2249,2249,0,432.12,256.974
+directorate_workforce,49,19,2,Alexandria,physicians_male,1187,1187,1187,0,470.28,256.974
+directorate_workforce,49,19,3,Port Said,health_assistants_female,2,2,2,0,134.76,277.494
+directorate_workforce,49,19,3,Port Said,health_assistants_male,65,65,65,0,170.64,277.494
+directorate_workforce,49,19,3,Port Said,nurses_female,356,356,356,0,206.64,277.494
+directorate_workforce,49,19,3,Port Said,nurses_male,20,20,20,0,246.48,277.494
+directorate_workforce,49,19,3,Port Said,dentists_female,58,58,58,0,284.4,277.494
+directorate_workforce,49,19,3,Port Said,dentists_male,55,55,55,0,322.32,277.494
+directorate_workforce,49,19,3,Port Said,pharmacists_female,268,268,268,0,358.32,277.494
+directorate_workforce,49,19,3,Port Said,pharmacists_male,57,57,57,0,398.16,277.494
+directorate_workforce,49,19,3,Port Said,physicians_female,42,42,42,0,436.08,277.494
+directorate_workforce,49,19,3,Port Said,physicians_male,40,40,40,0,474,277.494
+directorate_workforce,49,19,4,Suez,health_assistants_female,-,-,,1,135.48,298.014
+directorate_workforce,49,19,4,Suez,health_assistants_male,54,54,54,0,170.64,298.014
+directorate_workforce,49,19,4,Suez,nurses_female,353,353,353,0,206.64,298.014
+directorate_workforce,49,19,4,Suez,nurses_male,106,106,106,0,244.56,298.014
+directorate_workforce,49,19,4,Suez,dentists_female,69,69,69,0,284.4,298.014
+directorate_workforce,49,19,4,Suez,dentists_male,38,38,38,0,322.32,298.014
+directorate_workforce,49,19,4,Suez,pharmacists_female,133,133,133,0,358.32,298.014
+directorate_workforce,49,19,4,Suez,pharmacists_male,54,54,54,0,398.16,298.014
+directorate_workforce,49,19,4,Suez,physicians_female,147,147,147,0,434.16,298.014
+directorate_workforce,49,19,4,Suez,physicians_male,124,124,124,0,472.08,298.014
+directorate_workforce,49,19,19,Ismailia,health_assistants_female,19,19,19,0,132.719,318.534
+directorate_workforce,49,19,19,Ismailia,health_assistants_male,138,138,138,0,168.72,318.534
+directorate_workforce,49,19,19,Ismailia,nurses_female,801,801,801,0,206.64,318.534
+directorate_workforce,49,19,19,Ismailia,nurses_male,79,79,79,0,246.48,318.534
+directorate_workforce,49,19,19,Ismailia,dentists_female,104,104,104,0,282.48,318.534
+directorate_workforce,49,19,19,Ismailia,dentists_male,77,77,77,0,322.32,318.534
+directorate_workforce,49,19,19,Ismailia,pharmacists_female,327,327,327,0,358.32,318.534
+directorate_workforce,49,19,19,Ismailia,pharmacists_male,181,181,181,0,396.24,318.534
+directorate_workforce,49,19,19,Ismailia,physicians_female,104,104,104,0,434.16,318.534
+directorate_workforce,49,19,19,Ismailia,physicians_male,126,126,126,0,472.08,318.534
+directorate_workforce,49,19,11,Damietta,health_assistants_female,6,6,6,0,134.76,344.694
+directorate_workforce,49,19,11,Damietta,health_assistants_male,218,218,218,0,168.72,339.054
+directorate_workforce,49,19,11,Damietta,nurses_female,4758,4758,4758,0,204.6,344.694
+directorate_workforce,49,19,11,Damietta,nurses_male,274,274,274,0,244.56,339.054
+directorate_workforce,49,19,11,Damietta,dentists_female,657,657,657,0,282.48,344.694
+directorate_workforce,49,19,11,Damietta,dentists_male,507,507,507,0,320.4,339.054
+directorate_workforce,49,19,11,Damietta,pharmacists_female,1390,1390,1390,0,356.28,344.694
+directorate_workforce,49,19,11,Damietta,pharmacists_male,260,260,260,0,396.24,339.054
+directorate_workforce,49,19,11,Damietta,physicians_female,854,854,854,0,434.16,344.694
+directorate_workforce,49,19,11,Damietta,physicians_male,764,764,764,0,472.08,339.054
+directorate_workforce,49,19,12,Dakahlia,health_assistants_female,12,12,12,0,132.72,365.214
+directorate_workforce,49,19,12,Dakahlia,health_assistants_male,1388,1388,1388,0,166.68,359.574
+directorate_workforce,49,19,12,Dakahlia,nurses_female,12544,12544,12544,0,202.68,365.214
+directorate_workforce,49,19,12,Dakahlia,nurses_male,627,627,627,0,244.56,359.574
+directorate_workforce,49,19,12,Dakahlia,dentists_female,2418,2418,2418,0,280.44,365.214
+directorate_workforce,49,19,12,Dakahlia,dentists_male,1793,1793,1793,0,318.36,359.574
+directorate_workforce,49,19,12,Dakahlia,pharmacists_female,6396,6396,6396,0,356.28,365.214
+directorate_workforce,49,19,12,Dakahlia,pharmacists_male,1397,1397,1397,0,394.2,359.574
+directorate_workforce,49,19,12,Dakahlia,physicians_female,6918,6918,6918,0,432.12,365.214
+directorate_workforce,49,19,12,Dakahlia,physicians_male,6786,6786,6786,0,470.04,359.574
+directorate_workforce,49,19,13,Alsharqia,health_assistants_female,-,-,,1,135.48,380.094
+directorate_workforce,49,19,13,Alsharqia,health_assistants_male,878,878,878,0,168.72,380.094
+directorate_workforce,49,19,13,Alsharqia,nurses_female,16898,16898,16898,0,202.68,380.094
+directorate_workforce,49,19,13,Alsharqia,nurses_male,4504,4504,4504,0,242.52,380.094
+directorate_workforce,49,19,13,Alsharqia,dentists_female,1888,1888,1888,0,280.44,380.094
+directorate_workforce,49,19,13,Alsharqia,dentists_male,1309,1309,1309,0,318.36,380.094
+directorate_workforce,49,19,13,Alsharqia,pharmacists_female,6143,6143,6143,0,356.28,380.094
+directorate_workforce,49,19,13,Alsharqia,pharmacists_male,3121,3121,3121,0,394.2,380.094
+directorate_workforce,49,19,13,Alsharqia,physicians_female,5667,5667,5667,0,432.12,380.094
+directorate_workforce,49,19,13,Alsharqia,physicians_male,3871,3871,3871,0,470.04,380.094
+directorate_workforce,49,19,14,Kaliobeya,health_assistants_female,-,-,,1,135.48,400.614
+directorate_workforce,49,19,14,Kaliobeya,health_assistants_male,477,477,477,0,168.72,400.614
+directorate_workforce,49,19,14,Kaliobeya,nurses_female,7257,7257,7257,0,204.6,400.614
+directorate_workforce,49,19,14,Kaliobeya,nurses_male,19,19,19,0,246.48,400.614
+directorate_workforce,49,19,14,Kaliobeya,dentists_female,701,701,701,0,282.48,400.614
+directorate_workforce,49,19,14,Kaliobeya,dentists_male,940,940,940,0,320.4,400.614
+directorate_workforce,49,19,14,Kaliobeya,pharmacists_female,1735,1735,1735,0,356.28,400.614
+directorate_workforce,49,19,14,Kaliobeya,pharmacists_male,1330,1330,1330,0,394.2,400.614
+directorate_workforce,49,19,14,Kaliobeya,physicians_female,1200,1200,1200,0,432.12,400.614
+directorate_workforce,49,19,14,Kaliobeya,physicians_male,1418,1418,1418,0,470.04,400.614
+directorate_workforce,49,19,15,Kafr El Sheikh,health_assistants_female,-,-,,1,135.48,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,health_assistants_male,415,415,415,0,168.72,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,nurses_female,7467,7467,7467,0,204.6,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,nurses_male,443,443,443,0,244.56,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,dentists_female,1050,1050,1050,0,280.44,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,dentists_male,1272,1272,1272,0,318.36,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,pharmacists_female,2853,2853,2853,0,356.28,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,pharmacists_male,1117,1117,1117,0,394.56,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,physicians_female,1465,1465,1465,0,432.12,421.134
+directorate_workforce,49,19,15,Kafr El Sheikh,physicians_male,1712,1712,1712,0,470.04,421.134
+directorate_workforce,49,19,16,Algharbia,health_assistants_female,41,41,41,0,132.72,441.654
+directorate_workforce,49,19,16,Algharbia,health_assistants_male,853,853,853,0,168.72,441.654
+directorate_workforce,49,19,16,Algharbia,nurses_female,15392,15392,15392,0,202.681,441.654
+directorate_workforce,49,19,16,Algharbia,nurses_male,847,847,847,0,244.56,441.654
+directorate_workforce,49,19,16,Algharbia,dentists_female,2117,2117,2117,0,280.68,441.654
+directorate_workforce,49,19,16,Algharbia,dentists_male,1659,1659,1659,0,318.36,441.654
+directorate_workforce,49,19,16,Algharbia,pharmacists_female,6877,6877,6877,0,356.28,441.654
+directorate_workforce,49,19,16,Algharbia,pharmacists_male,2121,2121,2121,0,394.2,441.654
+directorate_workforce,49,19,16,Algharbia,physicians_female,4038,4038,4038,0,432.12,441.654
+directorate_workforce,49,19,16,Algharbia,physicians_male,2719,2719,2719,0,470.04,441.654
+directorate_workforce,49,19,17,Monoufia,health_assistants_female,-,-,,1,135.481,462.174
+directorate_workforce,49,19,17,Monoufia,health_assistants_male,929,929,929,0,168.72,462.174
+directorate_workforce,49,19,17,Monoufia,nurses_female,10789,10789,10789,0,202.681,462.174
+directorate_workforce,49,19,17,Monoufia,nurses_male,750,750,750,0,244.56,462.174
+directorate_workforce,49,19,17,Monoufia,dentists_female,866,866,866,0,282.481,462.174
+directorate_workforce,49,19,17,Monoufia,dentists_male,1125,1125,1125,0,318.6,462.174
+directorate_workforce,49,19,17,Monoufia,pharmacists_female,2753,2753,2753,0,356.28,462.174
+directorate_workforce,49,19,17,Monoufia,pharmacists_male,2728,2728,2728,0,394.2,462.174
+directorate_workforce,49,19,17,Monoufia,physicians_female,5505,5505,5505,0,432.12,462.174
+directorate_workforce,49,19,17,Monoufia,physicians_male,5804,5804,5804,0,470.04,462.174
+directorate_workforce,49,19,18,Albuhayra,health_assistants_female,1,1,1,0,134.76,488.334
+directorate_workforce,49,19,18,Albuhayra,health_assistants_male,878,878,878,0,168.72,482.694
+directorate_workforce,49,19,18,Albuhayra,nurses_female,16998,16998,16998,0,202.68,488.334
+directorate_workforce,49,19,18,Albuhayra,nurses_male,1050,1050,1050,0,242.52,482.694
+directorate_workforce,49,19,18,Albuhayra,dentists_female,642,642,642,0,282.48,488.334
+directorate_workforce,49,19,18,Albuhayra,dentists_male,687,687,687,0,320.4,482.694
+directorate_workforce,49,19,18,Albuhayra,pharmacists_female,3031,3031,3031,0,356.28,488.334
+directorate_workforce,49,19,18,Albuhayra,pharmacists_male,898,898,898,0,396.24,482.694
+directorate_workforce,49,19,18,Albuhayra,physicians_female,2295,2295,2295,0,432.12,488.334
+directorate_workforce,49,19,18,Albuhayra,physicians_male,2992,2992,2992,0,470.04,482.694
+directorate_workforce,49,19,21,Giza,health_assistants_female,12,12,12,0,132.721,508.854
+directorate_workforce,49,19,21,Giza,health_assistants_male,511,511,511,0,168.841,503.214
+directorate_workforce,49,19,21,Giza,nurses_female,6540,6540,6540,0,204.6,508.854
+directorate_workforce,49,19,21,Giza,nurses_male,636,636,636,0,244.56,503.214
+directorate_workforce,49,19,21,Giza,dentists_female,1613,1613,1613,0,280.441,508.854
+directorate_workforce,49,19,21,Giza,dentists_male,1114,1114,1114,0,318.72,503.214
+directorate_workforce,49,19,21,Giza,pharmacists_female,2733,2733,2733,0,356.28,508.854
+directorate_workforce,49,19,21,Giza,pharmacists_male,615,615,615,0,396.24,503.214
+directorate_workforce,49,19,21,Giza,physicians_female,1745,1745,1745,0,432.12,508.854
+directorate_workforce,49,19,21,Giza,physicians_male,1302,1302,1302,0,470.04,503.214
+directorate_workforce,49,19,22,Bani Sweif,health_assistants_female,-,-,,1,135.481,523.733
+directorate_workforce,49,19,22,Bani Sweif,health_assistants_male,325,325,325,0,168.72,523.733
+directorate_workforce,49,19,22,Bani Sweif,nurses_female,5860,5860,5860,0,204.6,523.733
+directorate_workforce,49,19,22,Bani Sweif,nurses_male,1804,1804,1804,0,242.52,523.733
+directorate_workforce,49,19,22,Bani Sweif,dentists_female,547,547,547,0,282.481,523.733
+directorate_workforce,49,19,22,Bani Sweif,dentists_male,452,452,452,0,320.401,523.733
+directorate_workforce,49,19,22,Bani Sweif,pharmacists_female,1128,1128,1128,0,356.52,523.733
+directorate_workforce,49,19,22,Bani Sweif,pharmacists_male,390,390,390,0,396.24,523.733
+directorate_workforce,49,19,22,Bani Sweif,physicians_female,607,607,607,0,434.16,523.733
+directorate_workforce,49,19,22,Bani Sweif,physicians_male,567,567,567,0,472.08,523.733
+directorate_workforce,49,19,23,Fayoum,health_assistants_female,-,-,,1,135.48,544.254
+directorate_workforce,49,19,23,Fayoum,health_assistants_male,255,255,255,0,168.72,544.254
+directorate_workforce,49,19,23,Fayoum,nurses_female,3961,3961,3961,0,204.6,544.254
+directorate_workforce,49,19,23,Fayoum,nurses_male,280,280,280,0,244.56,544.254
+directorate_workforce,49,19,23,Fayoum,dentists_female,375,375,375,0,282.48,544.254
+directorate_workforce,49,19,23,Fayoum,dentists_male,347,347,347,0,320.4,544.254
+directorate_workforce,49,19,23,Fayoum,pharmacists_female,940,940,940,0,358.32,544.254
+directorate_workforce,49,19,23,Fayoum,pharmacists_male,370,370,370,0,396.24,544.254
+directorate_workforce,49,19,23,Fayoum,physicians_female,761,761,761,0,434.16,544.254
+directorate_workforce,49,19,23,Fayoum,physicians_male,712,712,712,0,472.08,544.254
+directorate_workforce,49,19,24,Menia,health_assistants_female,-,-,,1,135.481,564.773
+directorate_workforce,49,19,24,Menia,health_assistants_male,669,669,669,0,168.72,564.773
+directorate_workforce,49,19,24,Menia,nurses_female,3858,3858,3858,0,204.6,564.773
+directorate_workforce,49,19,24,Menia,nurses_male,1015,1015,1015,0,242.52,564.773
+directorate_workforce,49,19,24,Menia,dentists_female,785,785,785,0,282.481,564.773
+directorate_workforce,49,19,24,Menia,dentists_male,905,905,905,0,320.401,564.773
+directorate_workforce,49,19,24,Menia,pharmacists_female,2006,2006,2006,0,356.281,564.773
+directorate_workforce,49,19,24,Menia,pharmacists_male,1079,1079,1079,0,394.201,564.773
+directorate_workforce,49,19,24,Menia,physicians_female,1187,1187,1187,0,432.36,564.773
+directorate_workforce,49,19,24,Menia,physicians_male,1053,1053,1053,0,470.04,564.773
+directorate_workforce,49,19,25,Asyut,health_assistants_female,-,-,,1,135.48,585.294
+directorate_workforce,49,19,25,Asyut,health_assistants_male,1095,1095,1095,0,166.68,585.294
+directorate_workforce,49,19,25,Asyut,nurses_female,8694,8694,8694,0,204.6,585.294
+directorate_workforce,49,19,25,Asyut,nurses_male,2865,2865,2865,0,242.52,585.294
+directorate_workforce,49,19,25,Asyut,dentists_female,602,602,602,0,282.48,585.294
+directorate_workforce,49,19,25,Asyut,dentists_male,849,849,849,0,320.4,585.294
+directorate_workforce,49,19,25,Asyut,pharmacists_female,1366,1366,1366,0,356.28,585.294
+directorate_workforce,49,19,25,Asyut,pharmacists_male,2916,2916,2916,0,394.2,585.294
+directorate_workforce,49,19,25,Asyut,physicians_female,1590,1590,1590,0,432.12,585.294
+directorate_workforce,49,19,25,Asyut,physicians_male,2366,2366,2366,0,470.04,585.294
+directorate_workforce,49,19,26,Sohag,health_assistants_female,-,-,,1,135.481,605.814
+directorate_workforce,49,19,26,Sohag,health_assistants_male,3,3,3,0,172.68,605.814
+directorate_workforce,49,19,26,Sohag,nurses_female,6030,6030,6030,0,204.6,605.814
+directorate_workforce,49,19,26,Sohag,nurses_male,616,616,616,0,244.56,605.814
+directorate_workforce,49,19,26,Sohag,dentists_female,532,532,532,0,282.481,605.814
+directorate_workforce,49,19,26,Sohag,dentists_male,1155,1155,1155,0,318.6,605.814
+directorate_workforce,49,19,26,Sohag,pharmacists_female,2219,2219,2219,0,356.28,605.814
+directorate_workforce,49,19,26,Sohag,pharmacists_male,1037,1037,1037,0,394.2,605.814
+directorate_workforce,49,19,26,Sohag,physicians_female,1348,1348,1348,0,432.12,605.814
+directorate_workforce,49,19,26,Sohag,physicians_male,1397,1397,1397,0,470.04,605.814
+directorate_workforce,49,19,27,Qena,health_assistants_female,-,-,,1,135.48,631.974
+directorate_workforce,49,19,27,Qena,health_assistants_male,297,297,297,0,168.72,626.334
+directorate_workforce,49,19,27,Qena,nurses_female,2896,2896,2896,0,204.6,631.974
+directorate_workforce,49,19,27,Qena,nurses_male,307,307,307,0,244.56,626.334
+directorate_workforce,49,19,27,Qena,dentists_female,239,239,239,0,282.48,631.974
+directorate_workforce,49,19,27,Qena,dentists_male,404,404,404,0,320.4,626.334
+directorate_workforce,49,19,27,Qena,pharmacists_female,1238,1238,1238,0,356.28,631.974
+directorate_workforce,49,19,27,Qena,pharmacists_male,582,582,582,0,396.24,626.334
+directorate_workforce,49,19,27,Qena,physicians_female,644,644,644,0,434.16,631.974
+directorate_workforce,49,19,27,Qena,physicians_male,760,760,760,0,472.08,626.334
+directorate_workforce,49,19,28,Aswan,health_assistants_female,1,1,1,0,134.76,652.494
+directorate_workforce,49,19,28,Aswan,health_assistants_male,-,-,,1,173.4,646.854
+directorate_workforce,49,19,28,Aswan,nurses_female,1492,1492,1492,0,204.6,652.494
+directorate_workforce,49,19,28,Aswan,nurses_male,333,333,333,0,244.56,646.854
+directorate_workforce,49,19,28,Aswan,dentists_female,37,37,37,0,284.4,652.494
+directorate_workforce,49,19,28,Aswan,dentists_male,82,82,82,0,322.32,646.854
+directorate_workforce,49,19,28,Aswan,pharmacists_female,150,150,150,0,358.32,652.494
+directorate_workforce,49,19,28,Aswan,pharmacists_male,111,111,111,0,396.6,646.854
+directorate_workforce,49,19,28,Aswan,physicians_female,121,121,121,0,434.16,652.494
+directorate_workforce,49,19,28,Aswan,physicians_male,107,107,107,0,472.08,646.854
+directorate_workforce,49,19,33,Matrouh,health_assistants_female,1,1,1,0,134.76,667.374
+directorate_workforce,49,19,33,Matrouh,health_assistants_male,157,157,157,0,168.72,667.374
+directorate_workforce,49,19,33,Matrouh,nurses_female,1599,1599,1599,0,204.6,667.374
+directorate_workforce,49,19,33,Matrouh,nurses_male,262,262,262,0,244.56,667.374
+directorate_workforce,49,19,33,Matrouh,dentists_female,285,285,285,0,282.48,667.374
+directorate_workforce,49,19,33,Matrouh,dentists_male,405,405,405,0,320.4,667.374
+directorate_workforce,49,19,33,Matrouh,pharmacists_female,326,326,326,0,358.32,667.374
+directorate_workforce,49,19,33,Matrouh,pharmacists_male,282,282,282,0,396.24,667.374
+directorate_workforce,49,19,33,Matrouh,physicians_female,146,146,146,0,434.16,667.374
+directorate_workforce,49,19,33,Matrouh,physicians_male,279,279,279,0,472.08,667.374
+directorate_workforce,49,19,32,Elwady El Geded,health_assistants_female,-,-,,1,135.481,687.894
+directorate_workforce,49,19,32,Elwady El Geded,health_assistants_male,84,84,84,0,170.64,687.894
+directorate_workforce,49,19,32,Elwady El Geded,nurses_female,1440,1440,1440,0,204.6,687.894
+directorate_workforce,49,19,32,Elwady El Geded,nurses_male,715,715,715,0,244.56,687.894
+directorate_workforce,49,19,32,Elwady El Geded,dentists_female,70,70,70,0,284.4,687.894
+directorate_workforce,49,19,32,Elwady El Geded,dentists_male,92,92,92,0,322.32,687.894
+directorate_workforce,49,19,32,Elwady El Geded,pharmacists_female,118,118,118,0,358.44,687.894
+directorate_workforce,49,19,32,Elwady El Geded,pharmacists_male,80,80,80,0,398.16,687.894
+directorate_workforce,49,19,32,Elwady El Geded,physicians_female,109,109,109,0,434.16,687.894
+directorate_workforce,49,19,32,Elwady El Geded,physicians_male,145,145,145,0,472.08,687.894
+directorate_workforce,49,19,31,Red Sea,health_assistants_female,-,-,,1,135.48,708.414
+directorate_workforce,49,19,31,Red Sea,health_assistants_male,102,102,102,0,168.72,708.414
+directorate_workforce,49,19,31,Red Sea,nurses_female,866,866,866,0,206.64,708.414
+directorate_workforce,49,19,31,Red Sea,nurses_male,294,294,294,0,244.56,708.414
+directorate_workforce,49,19,31,Red Sea,dentists_female,159,159,159,0,282.48,708.414
+directorate_workforce,49,19,31,Red Sea,dentists_male,190,190,190,0,320.4,708.414
+directorate_workforce,49,19,31,Red Sea,pharmacists_female,413,413,413,0,358.32,708.414
+directorate_workforce,49,19,31,Red Sea,pharmacists_male,169,169,169,0,396.24,708.414
+directorate_workforce,49,19,31,Red Sea,physicians_female,176,176,176,0,434.16,708.414
+directorate_workforce,49,19,31,Red Sea,physicians_male,317,317,317,0,472.08,708.414
+directorate_workforce,49,19,34,North Sinai,health_assistants_female,1,1,1,0,134.76,728.934
+directorate_workforce,49,19,34,North Sinai,health_assistants_male,296,296,296,0,168.72,728.934
+directorate_workforce,49,19,34,North Sinai,nurses_female,1710,1710,1710,0,204.6,728.934
+directorate_workforce,49,19,34,North Sinai,nurses_male,806,806,806,0,244.56,728.934
+directorate_workforce,49,19,34,North Sinai,dentists_female,323,323,323,0,282.48,728.934
+directorate_workforce,49,19,34,North Sinai,dentists_male,491,491,491,0,320.4,728.934
+directorate_workforce,49,19,34,North Sinai,pharmacists_female,403,403,403,0,358.32,728.934
+directorate_workforce,49,19,34,North Sinai,pharmacists_male,247,247,247,0,396.24,728.934
+directorate_workforce,49,19,34,North Sinai,physicians_female,133,133,133,0,434.16,728.934
+directorate_workforce,49,19,34,North Sinai,physicians_male,221,221,221,0,472.08,728.934
+directorate_workforce,49,19,35,South of Sinaa,health_assistants_female,12,12,12,0,132.719,749.454
+directorate_workforce,49,19,35,South of Sinaa,health_assistants_male,84,84,84,0,170.64,749.454
+directorate_workforce,49,19,35,South of Sinaa,nurses_female,138,138,138,0,206.64,749.454
+directorate_workforce,49,19,35,South of Sinaa,nurses_male,123,123,123,0,244.56,749.454
+directorate_workforce,49,19,35,South of Sinaa,dentists_female,4,4,4,0,286.44,749.454
+directorate_workforce,49,19,35,South of Sinaa,dentists_male,5,5,5,0,324.36,749.454
+directorate_workforce,49,19,35,South of Sinaa,pharmacists_female,14,14,14,0,360.24,749.454
+directorate_workforce,49,19,35,South of Sinaa,pharmacists_male,27,27,27,0,398.16,749.454
+directorate_workforce,49,19,35,South of Sinaa,physicians_female,30,30,30,0,436.08,749.454
+directorate_workforce,49,19,35,South of Sinaa,physicians_male,124,124,124,0,472.08,749.454
+directorate_workforce,49,19,29,Luxour,health_assistants_female,-,-,,1,135.48,775.133
+directorate_workforce,49,19,29,Luxour,health_assistants_male,92,92,92,0,170.64,769.974
+directorate_workforce,49,19,29,Luxour,nurses_female,172,172,172,0,206.64,775.133
+directorate_workforce,49,19,29,Luxour,nurses_male,40,40,40,0,246.48,769.974
+directorate_workforce,49,19,29,Luxour,dentists_female,5,5,5,0,286.44,775.133
+directorate_workforce,49,19,29,Luxour,dentists_male,5,5,5,0,324.36,769.974
+directorate_workforce,49,19,29,Luxour,pharmacists_female,31,31,31,0,360.24,775.133
+directorate_workforce,49,19,29,Luxour,pharmacists_male,18,18,18,0,398.16,769.974
+directorate_workforce,49,19,29,Luxour,physicians_female,141,141,141,0,434.16,775.133
+directorate_workforce,49,19,29,Luxour,physicians_male,186,186,186,0,472.08,769.974
+primary_care,64,27,0,Total,family_planning_mobile_clinics,419,419,419,0,106.678,291.034
+primary_care,64,27,0,Total,family_planning_fixed_rural,4063,4063,4063,0,139.318,291.034
+primary_care,64,27,0,Total,family_planning_fixed_urban,1173,1173,1173,0,175.078,291.034
+primary_care,64,27,0,Total,health_offices,326,326,326,0,212.518,291.034
+primary_care,64,27,0,Total,primary_care_facilities_total,5206,5206,5206,0,243.959,291.034
+primary_care,64,27,0,Total,rural_family_medicine_units,4221,4221,4221,0,291.119,291.034
+primary_care,64,27,0,Total,urban_comprehensive_insurance_facilities,127,127,127,0,342.719,291.034
+primary_care,64,27,0,Total,urban_family_medicine_centers,600,600,600,0,379.559,291.034
+primary_care,64,27,0,Total,urban_centers,46,46,46,0,416.04,291.034
+primary_care,64,27,0,Total,child_care_units,137,137,137,0,445.68,291.034
+primary_care,64,27,0,Total,comprehensive_urban_clinics,75,75,75,0,494.52,291.034
+primary_care,64,27,1,Cairo,family_planning_mobile_clinics,31,31,31,0,108.719,312.875
+primary_care,64,27,1,Cairo,family_planning_fixed_rural,-,-,,1,146.52,312.875
+primary_care,64,27,1,Cairo,family_planning_fixed_urban,189,189,189,0,177,312.875
+primary_care,64,27,1,Cairo,health_offices,66,66,66,0,214.56,312.875
+primary_care,64,27,1,Cairo,primary_care_facilities_total,157,157,157,0,246,312.875
+primary_care,64,27,1,Cairo,rural_family_medicine_units,-,-,,1,298.32,312.875
+primary_care,64,27,1,Cairo,urban_comprehensive_insurance_facilities,-,-,,1,347.76,312.875
+primary_care,64,27,1,Cairo,urban_family_medicine_centers,121,121,121,0,379.56,312.875
+primary_care,64,27,1,Cairo,urban_centers,-,-,,1,418.92,312.875
+primary_care,64,27,1,Cairo,child_care_units,21,21,21,0,447.84,312.875
+primary_care,64,27,1,Cairo,comprehensive_urban_clinics,15,15,15,0,494.52,312.875
+primary_care,64,27,2,Alexandria,family_planning_mobile_clinics,8,8,8,0,110.879,330.755
+primary_care,64,27,2,Alexandria,family_planning_fixed_rural,10,10,10,0,143.519,330.755
+primary_care,64,27,2,Alexandria,family_planning_fixed_urban,123,123,123,0,176.999,330.755
+primary_care,64,27,2,Alexandria,health_offices,27,27,27,0,214.559,330.755
+primary_care,64,27,2,Alexandria,primary_care_facilities_total,118,118,118,0,246.239,330.755
+primary_care,64,27,2,Alexandria,rural_family_medicine_units,14,14,14,0,295.319,330.755
+primary_care,64,27,2,Alexandria,urban_comprehensive_insurance_facilities,-,-,,1,347.759,330.755
+primary_care,64,27,2,Alexandria,urban_family_medicine_centers,94,94,94,0,381.72,330.755
+primary_care,64,27,2,Alexandria,urban_centers,2,2,2,0,418.08,330.755
+primary_care,64,27,2,Alexandria,child_care_units,5,5,5,0,449.88,330.755
+primary_care,64,27,2,Alexandria,comprehensive_urban_clinics,3,3,3,0,496.68,330.755
+primary_care,64,27,3,Port Said,family_planning_mobile_clinics,8,8,8,0,110.878,348.635
+primary_care,64,27,3,Port Said,family_planning_fixed_rural,-,-,,1,146.518,348.635
+primary_care,64,27,3,Port Said,family_planning_fixed_urban,38,38,38,0,179.038,348.635
+primary_care,64,27,3,Port Said,health_offices,1,1,1,0,216.719,348.635
+primary_care,64,27,3,Port Said,primary_care_facilities_total,44,44,44,0,248.159,348.635
+primary_care,64,27,3,Port Said,rural_family_medicine_units,-,-,,1,298.319,348.635
+primary_care,64,27,3,Port Said,urban_comprehensive_insurance_facilities,38,38,38,0,344.88,348.635
+primary_care,64,27,3,Port Said,urban_family_medicine_centers,5,5,5,0,383.76,348.635
+primary_care,64,27,3,Port Said,urban_centers,1,1,1,0,418.08,348.635
+primary_care,64,27,3,Port Said,child_care_units,-,-,,1,450.72,348.635
+primary_care,64,27,3,Port Said,comprehensive_urban_clinics,-,-,,1,497.52,348.635
+primary_care,64,27,4,Suez,family_planning_mobile_clinics,16,16,16,0,108.718,366.515
+primary_care,64,27,4,Suez,family_planning_fixed_rural,-,-,,1,146.519,366.515
+primary_care,64,27,4,Suez,family_planning_fixed_urban,32,32,32,0,179.039,366.515
+primary_care,64,27,4,Suez,health_offices,5,5,5,0,216.719,366.515
+primary_care,64,27,4,Suez,primary_care_facilities_total,30,30,30,0,248.159,366.515
+primary_care,64,27,4,Suez,rural_family_medicine_units,-,-,,1,298.319,366.515
+primary_care,64,27,4,Suez,urban_comprehensive_insurance_facilities,25,25,25,0,344.88,366.515
+primary_care,64,27,4,Suez,urban_family_medicine_centers,5,5,5,0,383.76,366.515
+primary_care,64,27,4,Suez,urban_centers,-,-,,1,418.92,366.515
+primary_care,64,27,4,Suez,child_care_units,-,-,,1,450.72,366.515
+primary_care,64,27,4,Suez,comprehensive_urban_clinics,-,-,,1,497.52,366.515
+primary_care,64,27,19,Ismailia,family_planning_mobile_clinics,8,8,8,0,110.877,384.395
+primary_care,64,27,19,Ismailia,family_planning_fixed_rural,49,49,49,0,143.517,384.395
+primary_care,64,27,19,Ismailia,family_planning_fixed_urban,16,16,16,0,179.037,384.395
+primary_care,64,27,19,Ismailia,health_offices,5,5,5,0,216.718,384.395
+primary_care,64,27,19,Ismailia,primary_care_facilities_total,68,68,68,0,248.158,384.395
+primary_care,64,27,19,Ismailia,rural_family_medicine_units,49,49,49,0,295.318,384.395
+primary_care,64,27,19,Ismailia,urban_comprehensive_insurance_facilities,17,17,17,0,344.879,384.395
+primary_care,64,27,19,Ismailia,urban_family_medicine_centers,1,1,1,0,383.759,384.395
+primary_care,64,27,19,Ismailia,urban_centers,-,-,,1,418.919,384.395
+primary_care,64,27,19,Ismailia,child_care_units,1,1,1,0,449.879,384.395
+primary_care,64,27,19,Ismailia,comprehensive_urban_clinics,-,-,,1,497.52,384.395
+primary_care,64,27,11,Damietta,family_planning_mobile_clinics,3,3,3,0,110.878,402.275
+primary_care,64,27,11,Damietta,family_planning_fixed_rural,27,27,27,0,143.519,402.275
+primary_care,64,27,11,Damietta,family_planning_fixed_urban,15,15,15,0,179.039,402.275
+primary_care,64,27,11,Damietta,health_offices,2,2,2,0,216.719,402.275
+primary_care,64,27,11,Damietta,primary_care_facilities_total,98,98,98,0,248.159,402.275
+primary_care,64,27,11,Damietta,rural_family_medicine_units,78,78,78,0,295.319,402.275
+primary_care,64,27,11,Damietta,urban_comprehensive_insurance_facilities,-,-,,1,347.759,402.275
+primary_care,64,27,11,Damietta,urban_family_medicine_centers,20,20,20,0,381.72,402.275
+primary_care,64,27,11,Damietta,urban_centers,-,-,,1,418.92,402.275
+primary_care,64,27,11,Damietta,child_care_units,-,-,,1,450.72,402.275
+primary_care,64,27,11,Damietta,comprehensive_urban_clinics,-,-,,1,497.52,402.275
+primary_care,64,27,12,Dakahlia,family_planning_mobile_clinics,35,35,35,0,108.72,420.155
+primary_care,64,27,12,Dakahlia,family_planning_fixed_rural,411,411,411,0,141.599,420.155
+primary_care,64,27,12,Dakahlia,family_planning_fixed_urban,61,61,61,0,179.039,420.155
+primary_care,64,27,12,Dakahlia,health_offices,30,30,30,0,214.559,420.155
+primary_care,64,27,12,Dakahlia,primary_care_facilities_total,464,464,464,0,246,420.155
+primary_care,64,27,12,Dakahlia,rural_family_medicine_units,417,417,417,0,293.279,420.155
+primary_care,64,27,12,Dakahlia,urban_comprehensive_insurance_facilities,-,-,,1,347.76,420.155
+primary_care,64,27,12,Dakahlia,urban_family_medicine_centers,16,16,16,0,381.72,420.155
+primary_care,64,27,12,Dakahlia,urban_centers,2,2,2,0,418.08,420.155
+primary_care,64,27,12,Dakahlia,child_care_units,16,16,16,0,447.84,420.155
+primary_care,64,27,12,Dakahlia,comprehensive_urban_clinics,13,13,13,0,494.52,420.155
+primary_care,64,27,13,Alsharqia,family_planning_mobile_clinics,26,26,26,0,108.719,438.035
+primary_care,64,27,13,Alsharqia,family_planning_fixed_rural,399,399,399,0,141.479,438.035
+primary_care,64,27,13,Alsharqia,family_planning_fixed_urban,59,59,59,0,179.039,438.035
+primary_care,64,27,13,Alsharqia,health_offices,11,11,11,0,214.8,438.035
+primary_care,64,27,13,Alsharqia,primary_care_facilities_total,455,455,455,0,245.999,438.035
+primary_care,64,27,13,Alsharqia,rural_family_medicine_units,383,383,383,0,293.279,438.035
+primary_care,64,27,13,Alsharqia,urban_comprehensive_insurance_facilities,-,-,,1,347.759,438.035
+primary_care,64,27,13,Alsharqia,urban_family_medicine_centers,34,34,34,0,381.72,438.035
+primary_care,64,27,13,Alsharqia,urban_centers,17,17,17,0,416.04,438.035
+primary_care,64,27,13,Alsharqia,child_care_units,8,8,8,0,449.88,438.035
+primary_care,64,27,13,Alsharqia,comprehensive_urban_clinics,13,13,13,0,494.52,438.035
+primary_care,64,27,14,Kaliobeya,family_planning_mobile_clinics,17,17,17,0,108.718,455.915
+primary_care,64,27,14,Kaliobeya,family_planning_fixed_rural,149,149,149,0,141.478,455.915
+primary_care,64,27,14,Kaliobeya,family_planning_fixed_urban,46,46,46,0,179.039,455.915
+primary_care,64,27,14,Kaliobeya,health_offices,11,11,11,0,214.799,455.915
+primary_care,64,27,14,Kaliobeya,primary_care_facilities_total,188,188,188,0,245.999,455.915
+primary_care,64,27,14,Kaliobeya,rural_family_medicine_units,151,151,151,0,293.278,455.915
+primary_care,64,27,14,Kaliobeya,urban_comprehensive_insurance_facilities,-,-,,1,347.759,455.915
+primary_care,64,27,14,Kaliobeya,urban_family_medicine_centers,35,35,35,0,381.719,455.915
+primary_care,64,27,14,Kaliobeya,urban_centers,-,-,,1,418.919,455.915
+primary_care,64,27,14,Kaliobeya,child_care_units,-,-,,1,450.719,455.915
+primary_care,64,27,14,Kaliobeya,comprehensive_urban_clinics,2,2,2,0,496.68,455.915
+primary_care,64,27,15,Kafr El Sheikh,family_planning_mobile_clinics,21,21,21,0,108.719,473.795
+primary_care,64,27,15,Kafr El Sheikh,family_planning_fixed_rural,248,248,248,0,141.479,473.795
+primary_care,64,27,15,Kafr El Sheikh,family_planning_fixed_urban,35,35,35,0,179.039,473.795
+primary_care,64,27,15,Kafr El Sheikh,health_offices,8,8,8,0,216.719,473.795
+primary_care,64,27,15,Kafr El Sheikh,primary_care_facilities_total,284,284,284,0,245.999,473.795
+primary_care,64,27,15,Kafr El Sheikh,rural_family_medicine_units,256,256,256,0,293.279,473.795
+primary_care,64,27,15,Kafr El Sheikh,urban_comprehensive_insurance_facilities,-,-,,1,347.759,473.795
+primary_care,64,27,15,Kafr El Sheikh,urban_family_medicine_centers,23,23,23,0,381.719,473.795
+primary_care,64,27,15,Kafr El Sheikh,urban_centers,-,-,,1,418.92,473.795
+primary_care,64,27,15,Kafr El Sheikh,child_care_units,4,4,4,0,449.88,473.795
+primary_care,64,27,15,Kafr El Sheikh,comprehensive_urban_clinics,1,1,1,0,496.68,473.795
+primary_care,64,27,16,Algharbia,family_planning_mobile_clinics,15,15,15,0,108.719,491.675
+primary_care,64,27,16,Algharbia,family_planning_fixed_rural,239,239,239,0,141.479,491.675
+primary_care,64,27,16,Algharbia,family_planning_fixed_urban,39,39,39,0,179.039,491.675
+primary_care,64,27,16,Algharbia,health_offices,20,20,20,0,214.559,491.675
+primary_care,64,27,16,Algharbia,primary_care_facilities_total,263,263,263,0,245.999,491.675
+primary_care,64,27,16,Algharbia,rural_family_medicine_units,238,238,238,0,293.279,491.675
+primary_care,64,27,16,Algharbia,urban_comprehensive_insurance_facilities,-,-,,1,347.759,491.675
+primary_care,64,27,16,Algharbia,urban_family_medicine_centers,1,1,1,0,383.76,491.675
+primary_care,64,27,16,Algharbia,urban_centers,10,10,10,0,416.04,491.675
+primary_care,64,27,16,Algharbia,child_care_units,14,14,14,0,447.84,491.675
+primary_care,64,27,16,Algharbia,comprehensive_urban_clinics,-,-,,1,497.52,491.675
+primary_care,64,27,17,Monoufia,family_planning_mobile_clinics,23,23,23,0,108.718,509.555
+primary_care,64,27,17,Monoufia,family_planning_fixed_rural,225,225,225,0,141.478,509.555
+primary_care,64,27,17,Monoufia,family_planning_fixed_urban,34,34,34,0,179.038,509.555
+primary_care,64,27,17,Monoufia,health_offices,7,7,7,0,216.719,509.555
+primary_care,64,27,17,Monoufia,primary_care_facilities_total,255,255,255,0,245.999,509.555
+primary_care,64,27,17,Monoufia,rural_family_medicine_units,228,228,228,0,293.278,509.555
+primary_care,64,27,17,Monoufia,urban_comprehensive_insurance_facilities,-,-,,1,347.758,509.555
+primary_care,64,27,17,Monoufia,urban_family_medicine_centers,18,18,18,0,381.719,509.555
+primary_care,64,27,17,Monoufia,urban_centers,-,-,,1,418.919,509.555
+primary_care,64,27,17,Monoufia,child_care_units,7,7,7,0,449.88,509.555
+primary_care,64,27,17,Monoufia,comprehensive_urban_clinics,2,2,2,0,496.68,509.555
+primary_care,64,27,18,Albuhayra,family_planning_mobile_clinics,29,29,29,0,108.719,527.435
+primary_care,64,27,18,Albuhayra,family_planning_fixed_rural,376,376,376,0,141.479,527.435
+primary_care,64,27,18,Albuhayra,family_planning_fixed_urban,64,64,64,0,179.04,527.435
+primary_care,64,27,18,Albuhayra,health_offices,21,21,21,0,214.559,527.435
+primary_care,64,27,18,Albuhayra,primary_care_facilities_total,431,431,431,0,246,527.435
+primary_care,64,27,18,Albuhayra,rural_family_medicine_units,387,387,387,0,293.279,527.435
+primary_care,64,27,18,Albuhayra,urban_comprehensive_insurance_facilities,-,-,,1,347.76,527.435
+primary_care,64,27,18,Albuhayra,urban_family_medicine_centers,17,17,17,0,381.72,527.435
+primary_care,64,27,18,Albuhayra,urban_centers,2,2,2,0,418.08,527.435
+primary_care,64,27,18,Albuhayra,child_care_units,15,15,15,0,447.84,527.435
+primary_care,64,27,18,Albuhayra,comprehensive_urban_clinics,10,10,10,0,494.52,527.435
+primary_care,64,27,21,Giza,family_planning_mobile_clinics,21,21,21,0,108.718,545.315
+primary_care,64,27,21,Giza,family_planning_fixed_rural,149,149,149,0,141.479,545.315
+primary_care,64,27,21,Giza,family_planning_fixed_urban,88,88,88,0,179.039,545.315
+primary_care,64,27,21,Giza,health_offices,29,29,29,0,214.559,545.315
+primary_care,64,27,21,Giza,primary_care_facilities_total,211,211,211,0,246.239,545.315
+primary_care,64,27,21,Giza,rural_family_medicine_units,147,147,147,0,293.279,545.315
+primary_care,64,27,21,Giza,urban_comprehensive_insurance_facilities,-,-,,1,347.759,545.315
+primary_care,64,27,21,Giza,urban_family_medicine_centers,54,54,54,0,381.719,545.315
+primary_care,64,27,21,Giza,urban_centers,-,-,,1,418.92,545.315
+primary_care,64,27,21,Giza,child_care_units,9,9,9,0,449.88,545.315
+primary_care,64,27,21,Giza,comprehensive_urban_clinics,1,1,1,0,496.68,545.315
+primary_care,64,27,22,Bani Sweif,family_planning_mobile_clinics,24,24,24,0,108.718,563.195
+primary_care,64,27,22,Bani Sweif,family_planning_fixed_rural,178,178,178,0,141.478,563.195
+primary_care,64,27,22,Bani Sweif,family_planning_fixed_urban,29,29,29,0,179.038,563.195
+primary_care,64,27,22,Bani Sweif,health_offices,9,9,9,0,216.718,563.195
+primary_care,64,27,22,Bani Sweif,primary_care_facilities_total,196,196,196,0,245.998,563.195
+primary_care,64,27,22,Bani Sweif,rural_family_medicine_units,182,182,182,0,293.278,563.195
+primary_care,64,27,22,Bani Sweif,urban_comprehensive_insurance_facilities,-,-,,1,347.758,563.195
+primary_care,64,27,22,Bani Sweif,urban_family_medicine_centers,7,7,7,0,383.759,563.195
+primary_care,64,27,22,Bani Sweif,urban_centers,-,-,,1,418.919,563.195
+primary_care,64,27,22,Bani Sweif,child_care_units,7,7,7,0,449.879,563.195
+primary_care,64,27,22,Bani Sweif,comprehensive_urban_clinics,-,-,,1,497.52,563.195
+primary_care,64,27,23,Fayoum,family_planning_mobile_clinics,7,7,7,0,110.878,581.075
+primary_care,64,27,23,Fayoum,family_planning_fixed_rural,154,154,154,0,141.478,581.075
+primary_care,64,27,23,Fayoum,family_planning_fixed_urban,18,18,18,0,179.038,581.075
+primary_care,64,27,23,Fayoum,health_offices,2,2,2,0,216.719,581.075
+primary_care,64,27,23,Fayoum,primary_care_facilities_total,173,173,173,0,245.998,581.075
+primary_care,64,27,23,Fayoum,rural_family_medicine_units,158,158,158,0,293.278,581.075
+primary_care,64,27,23,Fayoum,urban_comprehensive_insurance_facilities,-,-,,1,347.758,581.075
+primary_care,64,27,23,Fayoum,urban_family_medicine_centers,11,11,11,0,381.839,581.075
+primary_care,64,27,23,Fayoum,urban_centers,-,-,,1,418.919,581.075
+primary_care,64,27,23,Fayoum,child_care_units,2,2,2,0,449.879,581.075
+primary_care,64,27,23,Fayoum,comprehensive_urban_clinics,2,2,2,0,496.679,581.075
+primary_care,64,27,24,Menia,family_planning_mobile_clinics,25,25,25,0,108.718,598.955
+primary_care,64,27,24,Menia,family_planning_fixed_rural,330,330,330,0,141.478,598.955
+primary_care,64,27,24,Menia,family_planning_fixed_urban,29,29,29,0,179.038,598.955
+primary_care,64,27,24,Menia,health_offices,14,14,14,0,214.558,598.955
+primary_care,64,27,24,Menia,primary_care_facilities_total,363,363,363,0,245.998,598.955
+primary_care,64,27,24,Menia,rural_family_medicine_units,335,335,335,0,293.278,598.955
+primary_care,64,27,24,Menia,urban_comprehensive_insurance_facilities,-,-,,1,347.758,598.955
+primary_care,64,27,24,Menia,urban_family_medicine_centers,19,19,19,0,381.719,598.955
+primary_care,64,27,24,Menia,urban_centers,-,-,,1,418.919,598.955
+primary_care,64,27,24,Menia,child_care_units,7,7,7,0,449.879,598.955
+primary_care,64,27,24,Menia,comprehensive_urban_clinics,2,2,2,0,496.679,598.955
+primary_care,64,27,25,Asyut,family_planning_mobile_clinics,-,-,,1,111.72,616.835
+primary_care,64,27,25,Asyut,family_planning_fixed_rural,199,199,199,0,141.479,616.835
+primary_care,64,27,25,Asyut,family_planning_fixed_urban,44,44,44,0,179.04,616.835
+primary_care,64,27,25,Asyut,health_offices,10,10,10,0,214.559,616.835
+primary_care,64,27,25,Asyut,primary_care_facilities_total,230,230,230,0,246,616.835
+primary_care,64,27,25,Asyut,rural_family_medicine_units,201,201,201,0,293.28,616.835
+primary_care,64,27,25,Asyut,urban_comprehensive_insurance_facilities,-,-,,1,347.76,616.835
+primary_care,64,27,25,Asyut,urban_family_medicine_centers,17,17,17,0,381.72,616.835
+primary_care,64,27,25,Asyut,urban_centers,1,1,1,0,418.08,616.835
+primary_care,64,27,25,Asyut,child_care_units,7,7,7,0,449.88,616.835
+primary_care,64,27,25,Asyut,comprehensive_urban_clinics,4,4,4,0,496.68,616.835
+primary_care,64,27,26,Sohag,family_planning_mobile_clinics,18,18,18,0,108.719,634.715
+primary_care,64,27,26,Sohag,family_planning_fixed_rural,318,318,318,0,141.48,634.715
+primary_care,64,27,26,Sohag,family_planning_fixed_urban,27,27,27,0,179.04,634.715
+primary_care,64,27,26,Sohag,health_offices,11,11,11,0,214.8,634.715
+primary_care,64,27,26,Sohag,primary_care_facilities_total,342,342,342,0,246,634.715
+primary_care,64,27,26,Sohag,rural_family_medicine_units,323,323,323,0,293.28,634.715
+primary_care,64,27,26,Sohag,urban_comprehensive_insurance_facilities,-,-,,1,347.76,634.715
+primary_care,64,27,26,Sohag,urban_family_medicine_centers,7,7,7,0,383.76,634.715
+primary_care,64,27,26,Sohag,urban_centers,5,5,5,0,418.08,634.715
+primary_care,64,27,26,Sohag,child_care_units,5,5,5,0,449.88,634.715
+primary_care,64,27,26,Sohag,comprehensive_urban_clinics,2,2,2,0,496.68,634.715
+primary_care,64,27,27,Qena,family_planning_mobile_clinics,14,14,14,0,108.718,652.595
+primary_care,64,27,27,Qena,family_planning_fixed_rural,204,204,204,0,141.479,652.595
+primary_care,64,27,27,Qena,family_planning_fixed_urban,30,30,30,0,179.039,652.595
+primary_care,64,27,27,Qena,health_offices,9,9,9,0,216.719,652.595
+primary_care,64,27,27,Qena,primary_care_facilities_total,237,237,237,0,245.999,652.595
+primary_care,64,27,27,Qena,rural_family_medicine_units,217,217,217,0,293.279,652.595
+primary_care,64,27,27,Qena,urban_comprehensive_insurance_facilities,-,-,,1,347.759,652.595
+primary_care,64,27,27,Qena,urban_family_medicine_centers,20,20,20,0,381.719,652.595
+primary_care,64,27,27,Qena,urban_centers,-,-,,1,418.92,652.595
+primary_care,64,27,27,Qena,child_care_units,-,-,,1,450.72,652.595
+primary_care,64,27,27,Qena,comprehensive_urban_clinics,-,-,,1,497.52,652.595
+primary_care,64,27,28,Aswan,family_planning_mobile_clinics,20,20,20,0,108.719,670.475
+primary_care,64,27,28,Aswan,family_planning_fixed_rural,176,176,176,0,141.48,670.475
+primary_care,64,27,28,Aswan,family_planning_fixed_urban,43,43,43,0,179.04,670.475
+primary_care,64,27,28,Aswan,health_offices,4,4,4,0,216.72,670.475
+primary_care,64,27,28,Aswan,primary_care_facilities_total,222,222,222,0,246,670.475
+primary_care,64,27,28,Aswan,rural_family_medicine_units,179,179,179,0,293.28,670.475
+primary_care,64,27,28,Aswan,urban_comprehensive_insurance_facilities,21,21,21,0,344.88,670.475
+primary_care,64,27,28,Aswan,urban_family_medicine_centers,18,18,18,0,381.72,670.475
+primary_care,64,27,28,Aswan,urban_centers,1,1,1,0,418.08,670.475
+primary_care,64,27,28,Aswan,child_care_units,2,2,2,0,449.88,670.475
+primary_care,64,27,28,Aswan,comprehensive_urban_clinics,1,1,1,0,496.68,670.475
+primary_care,64,27,33,Matrouh,family_planning_mobile_clinics,27,27,27,0,108.719,688.355
+primary_care,64,27,33,Matrouh,family_planning_fixed_rural,31,31,31,0,143.518,688.355
+primary_care,64,27,33,Matrouh,family_planning_fixed_urban,20,20,20,0,179.038,688.355
+primary_care,64,27,33,Matrouh,health_offices,1,1,1,0,216.718,688.355
+primary_care,64,27,33,Matrouh,primary_care_facilities_total,55,55,55,0,248.159,688.355
+primary_care,64,27,33,Matrouh,rural_family_medicine_units,38,38,38,0,295.319,688.355
+primary_care,64,27,33,Matrouh,urban_comprehensive_insurance_facilities,-,-,,1,347.759,688.355
+primary_care,64,27,33,Matrouh,urban_family_medicine_centers,14,14,14,0,381.719,688.355
+primary_care,64,27,33,Matrouh,urban_centers,2,2,2,0,418.08,688.355
+primary_care,64,27,33,Matrouh,child_care_units,1,1,1,0,449.879,688.355
+primary_care,64,27,33,Matrouh,comprehensive_urban_clinics,-,-,,1,497.52,688.355
+primary_care,64,27,32,Elwady El Geded,family_planning_mobile_clinics,-,-,,1,111.718,706.235
+primary_care,64,27,32,Elwady El Geded,family_planning_fixed_rural,44,44,44,0,143.518,706.235
+primary_care,64,27,32,Elwady El Geded,family_planning_fixed_urban,13,13,13,0,179.038,706.235
+primary_care,64,27,32,Elwady El Geded,health_offices,2,2,2,0,216.718,706.235
+primary_care,64,27,32,Elwady El Geded,primary_care_facilities_total,59,59,59,0,248.158,706.235
+primary_care,64,27,32,Elwady El Geded,rural_family_medicine_units,50,50,50,0,295.319,706.235
+primary_care,64,27,32,Elwady El Geded,urban_comprehensive_insurance_facilities,-,-,,1,347.759,706.235
+primary_care,64,27,32,Elwady El Geded,urban_family_medicine_centers,2,2,2,0,383.759,706.235
+primary_care,64,27,32,Elwady El Geded,urban_centers,2,2,2,0,418.079,706.235
+primary_care,64,27,32,Elwady El Geded,child_care_units,1,1,1,0,449.879,706.235
+primary_care,64,27,32,Elwady El Geded,comprehensive_urban_clinics,4,4,4,0,496.679,706.235
+primary_care,64,27,31,Red Sea,family_planning_mobile_clinics,7,7,7,0,110.878,724.115
+primary_care,64,27,31,Red Sea,family_planning_fixed_rural,2,2,2,0,145.678,724.115
+primary_care,64,27,31,Red Sea,family_planning_fixed_urban,16,16,16,0,179.038,724.115
+primary_care,64,27,31,Red Sea,health_offices,3,3,3,0,216.718,724.115
+primary_care,64,27,31,Red Sea,primary_care_facilities_total,30,30,30,0,248.159,724.115
+primary_care,64,27,31,Red Sea,rural_family_medicine_units,13,13,13,0,295.319,724.115
+primary_care,64,27,31,Red Sea,urban_comprehensive_insurance_facilities,-,-,,1,347.759,724.115
+primary_care,64,27,31,Red Sea,urban_family_medicine_centers,12,12,12,0,381.719,724.115
+primary_care,64,27,31,Red Sea,urban_centers,1,1,1,0,418.079,724.115
+primary_care,64,27,31,Red Sea,child_care_units,4,4,4,0,449.879,724.115
+primary_care,64,27,31,Red Sea,comprehensive_urban_clinics,-,-,,1,497.52,724.115
+primary_care,64,27,34,North Sinai,family_planning_mobile_clinics,-,-,,1,111.718,741.995
+primary_care,64,27,34,North Sinai,family_planning_fixed_rural,52,52,52,0,143.518,741.995
+primary_care,64,27,34,North Sinai,family_planning_fixed_urban,16,16,16,0,179.038,741.995
+primary_care,64,27,34,North Sinai,health_offices,1,1,1,0,216.718,741.995
+primary_care,64,27,34,North Sinai,primary_care_facilities_total,86,86,86,0,248.158,741.995
+primary_care,64,27,34,North Sinai,rural_family_medicine_units,68,68,68,0,295.319,741.995
+primary_care,64,27,34,North Sinai,urban_comprehensive_insurance_facilities,-,-,,1,347.759,741.995
+primary_care,64,27,34,North Sinai,urban_family_medicine_centers,17,17,17,0,381.719,741.995
+primary_care,64,27,34,North Sinai,urban_centers,-,-,,1,418.919,741.995
+primary_care,64,27,34,North Sinai,child_care_units,1,1,1,0,449.88,741.995
+primary_care,64,27,34,North Sinai,comprehensive_urban_clinics,-,-,,1,497.52,741.995
+primary_care,64,27,35,South of Sinaa,family_planning_mobile_clinics,16,16,16,0,108.719,759.875
+primary_care,64,27,35,South of Sinaa,family_planning_fixed_rural,14,14,14,0,143.518,759.875
+primary_care,64,27,35,South of Sinaa,family_planning_fixed_urban,14,14,14,0,179.038,759.875
+primary_care,64,27,35,South of Sinaa,health_offices,11,11,11,0,214.798,759.875
+primary_care,64,27,35,South of Sinaa,primary_care_facilities_total,36,36,36,0,248.159,759.875
+primary_care,64,27,35,South of Sinaa,rural_family_medicine_units,28,28,28,0,295.319,759.875
+primary_care,64,27,35,South of Sinaa,urban_comprehensive_insurance_facilities,5,5,5,0,346.92,759.875
+primary_care,64,27,35,South of Sinaa,urban_family_medicine_centers,3,3,3,0,383.76,759.875
+primary_care,64,27,35,South of Sinaa,urban_centers,-,-,,1,418.92,759.875
+primary_care,64,27,35,South of Sinaa,child_care_units,-,-,,1,450.72,759.875
+primary_care,64,27,35,South of Sinaa,comprehensive_urban_clinics,-,-,,1,497.52,759.875
+primary_care,64,27,29,Luxour,family_planning_mobile_clinics,-,-,,1,111.718,776.195
+primary_care,64,27,29,Luxour,family_planning_fixed_rural,79,79,79,0,143.518,776.195
+primary_care,64,27,29,Luxour,family_planning_fixed_urban,35,35,35,0,179.038,776.195
+primary_care,64,27,29,Luxour,health_offices,6,6,6,0,216.718,776.195
+primary_care,64,27,29,Luxour,primary_care_facilities_total,111,111,111,0,246.359,776.195
+primary_care,64,27,29,Luxour,rural_family_medicine_units,81,81,81,0,295.319,776.195
+primary_care,64,27,29,Luxour,urban_comprehensive_insurance_facilities,21,21,21,0,344.879,776.195
+primary_care,64,27,29,Luxour,urban_family_medicine_centers,9,9,9,0,383.759,776.195
+primary_care,64,27,29,Luxour,urban_centers,-,-,,1,418.92,776.195
+primary_care,64,27,29,Luxour,child_care_units,-,-,,1,450.72,776.195
+primary_care,64,27,29,Luxour,comprehensive_urban_clinics,-,-,,1,497.52,776.195
+private_hospital_capacity,100,32,0,Total,oxygen_cylinders,25348,25348,25348,0,183.352,123.737
+private_hospital_capacity,100,32,0,Total,incubators,3443,3443,3443,0,285.232,127.193
+private_hospital_capacity,100,32,0,Total,icu_beds,5636,5636,5636,0,406.552,127.193
+private_hospital_capacity,100,32,0,Total,beds,36014,36014,36014,0,501.664,127.193
+private_hospital_capacity,100,32,0,Total,hospitals,1153,1153,1153,0,598.936,127.193
+private_hospital_capacity,100,32,1,Cairo,oxygen_cylinders,5446,5446,5446,0,186.16,145.985
+private_hospital_capacity,100,32,1,Cairo,incubators,887,887,887,0,287.968,148.361
+private_hospital_capacity,100,32,1,Cairo,icu_beds,1240,1240,1240,0,406.552,148.361
+private_hospital_capacity,100,32,1,Cairo,beds,8655,8655,8655,0,504.472,148.361
+private_hospital_capacity,100,32,1,Cairo,hospitals,266,266,266,0,601.672,148.361
+private_hospital_capacity,100,32,2,Alexandria,oxygen_cylinders,2696,2696,2696,0,186.16,166.001
+private_hospital_capacity,100,32,2,Alexandria,incubators,404,404,404,0,287.968,168.377
+private_hospital_capacity,100,32,2,Alexandria,icu_beds,942,942,942,0,409.288,168.377
+private_hospital_capacity,100,32,2,Alexandria,beds,4365,4365,4365,0,504.472,168.377
+private_hospital_capacity,100,32,2,Alexandria,hospitals,100,100,100,0,601.672,168.377
+private_hospital_capacity,100,32,3,Port Said,oxygen_cylinders,150,150,150,0,188.896,186.017
+private_hospital_capacity,100,32,3,Port Said,incubators,22,22,22,0,290.776,188.393
+private_hospital_capacity,100,32,3,Port Said,icu_beds,79,79,79,0,412.096,188.393
+private_hospital_capacity,100,32,3,Port Said,beds,384,384,384,0,507.208,188.393
+private_hospital_capacity,100,32,3,Port Said,hospitals,13,13,13,0,604.48,188.393
+private_hospital_capacity,100,32,4,Suez,oxygen_cylinders,180,180,180,0,188.896,206.033
+private_hospital_capacity,100,32,4,Suez,incubators,44,44,44,0,290.776,208.409
+private_hospital_capacity,100,32,4,Suez,icu_beds,45,45,45,0,412.096,208.409
+private_hospital_capacity,100,32,4,Suez,beds,375,375,375,0,507.208,208.409
+private_hospital_capacity,100,32,4,Suez,hospitals,12,12,12,0,604.48,208.409
+private_hospital_capacity,100,32,11,Damietta,oxygen_cylinders,103,103,103,0,188.896,225.977
+private_hospital_capacity,100,32,11,Damietta,incubators,25,25,25,0,290.776,228.353
+private_hospital_capacity,100,32,11,Damietta,icu_beds,26,26,26,0,412.096,228.353
+private_hospital_capacity,100,32,11,Damietta,beds,423,423,423,0,507.208,228.353
+private_hospital_capacity,100,32,11,Damietta,hospitals,11,11,11,0,604.48,228.353
+private_hospital_capacity,100,32,12,Dakahlia,oxygen_cylinders,1528,1528,1528,0,186.16,245.993
+private_hospital_capacity,100,32,12,Dakahlia,incubators,160,160,160,0,287.968,248.369
+private_hospital_capacity,100,32,12,Dakahlia,icu_beds,187,187,187,0,409.288,248.369
+private_hospital_capacity,100,32,12,Dakahlia,beds,2322,2322,2322,0,504.472,248.369
+private_hospital_capacity,100,32,12,Dakahlia,hospitals,143,143,143,0,601.672,248.369
+private_hospital_capacity,100,32,13,Sharkia,oxygen_cylinders,1068,1068,1068,0,186.16,266.009
+private_hospital_capacity,100,32,13,Sharkia,incubators,153,153,153,0,287.968,268.385
+private_hospital_capacity,100,32,13,Sharkia,icu_beds,357,357,357,0,409.288,268.385
+private_hospital_capacity,100,32,13,Sharkia,beds,2348,2348,2348,0,504.472,268.385
+private_hospital_capacity,100,32,13,Sharkia,hospitals,43,43,43,0,604.48,268.385
+private_hospital_capacity,100,32,14,Kalyoubia,oxygen_cylinders,652,652,652,0,188.896,286.025
+private_hospital_capacity,100,32,14,Kalyoubia,incubators,153,153,153,0,287.968,288.401
+private_hospital_capacity,100,32,14,Kalyoubia,icu_beds,174,174,174,0,409.288,288.401
+private_hospital_capacity,100,32,14,Kalyoubia,beds,1215,1215,1215,0,504.472,288.401
+private_hospital_capacity,100,32,14,Kalyoubia,hospitals,43,43,43,0,604.48,288.401
+private_hospital_capacity,100,32,15,Kafr El Sheikh,oxygen_cylinders,491,491,491,0,188.896,305.969
+private_hospital_capacity,100,32,15,Kafr El Sheikh,incubators,96,96,96,0,290.776,308.345
+private_hospital_capacity,100,32,15,Kafr El Sheikh,icu_beds,98,98,98,0,412.096,308.345
+private_hospital_capacity,100,32,15,Kafr El Sheikh,beds,666,666,666,0,507.208,308.345
+private_hospital_capacity,100,32,15,Kafr El Sheikh,hospitals,24,24,24,0,604.48,308.345
+private_hospital_capacity,100,32,16,Gharbia,oxygen_cylinders,4444,4444,4444,0,186.16,325.985
+private_hospital_capacity,100,32,16,Gharbia,incubators,351,351,351,0,287.968,328.361
+private_hospital_capacity,100,32,16,Gharbia,icu_beds,511,511,511,0,409.288,328.361
+private_hospital_capacity,100,32,16,Gharbia,beds,3038,3038,3038,0,504.472,328.361
+private_hospital_capacity,100,32,16,Gharbia,hospitals,75,75,75,0,604.48,328.361
+private_hospital_capacity,100,32,17,Menoufia,oxygen_cylinders,855,855,855,0,188.896,346.001
+private_hospital_capacity,100,32,17,Menoufia,incubators,120,120,120,0,287.968,348.377
+private_hospital_capacity,100,32,17,Menoufia,icu_beds,152,152,152,0,409.288,348.377
+private_hospital_capacity,100,32,17,Menoufia,beds,1058,1058,1058,0,504.472,348.377
+private_hospital_capacity,100,32,17,Menoufia,hospitals,47,47,47,0,604.48,348.377
+private_hospital_capacity,100,32,18,Behera,oxygen_cylinders,1124,1124,1124,0,186.16,366.017
+private_hospital_capacity,100,32,18,Behera,incubators,256,256,256,0,287.968,368.393
+private_hospital_capacity,100,32,18,Behera,icu_beds,277,277,277,0,409.288,368.393
+private_hospital_capacity,100,32,18,Behera,beds,1299,1299,1299,0,504.472,368.393
+private_hospital_capacity,100,32,18,Behera,hospitals,43,43,43,0,604.48,368.393
+private_hospital_capacity,100,32,19,Ismailia,oxygen_cylinders,161,161,161,0,188.896,385.961
+private_hospital_capacity,100,32,19,Ismailia,incubators,20,20,20,0,290.776,388.337
+private_hospital_capacity,100,32,19,Ismailia,icu_beds,27,27,27,0,412.096,388.337
+private_hospital_capacity,100,32,19,Ismailia,beds,305,305,305,0,507.208,388.337
+private_hospital_capacity,100,32,19,Ismailia,hospitals,33,33,33,0,604.48,388.337
+private_hospital_capacity,100,32,21,Giza,oxygen_cylinders,3221,3221,3221,0,186.16,405.977
+private_hospital_capacity,100,32,21,Giza,incubators,379,379,379,0,287.968,408.353
+private_hospital_capacity,100,32,21,Giza,icu_beds,897,897,897,0,409.288,408.353
+private_hospital_capacity,100,32,21,Giza,beds,4552,4552,4552,0,504.472,408.353
+private_hospital_capacity,100,32,21,Giza,hospitals,128,128,128,0,601.672,408.353
+private_hospital_capacity,100,32,22,Beni Suef,oxygen_cylinders,302,302,302,0,188.896,425.993
+private_hospital_capacity,100,32,22,Beni Suef,incubators,49,49,49,0,290.776,428.369
+private_hospital_capacity,100,32,22,Beni Suef,icu_beds,46,46,46,0,412.096,428.369
+private_hospital_capacity,100,32,22,Beni Suef,beds,414,414,414,0,507.208,428.369
+private_hospital_capacity,100,32,22,Beni Suef,hospitals,14,14,14,0,604.48,428.369
+private_hospital_capacity,100,32,23,Fayoum,oxygen_cylinders,128,128,128,0,188.896,446.009
+private_hospital_capacity,100,32,23,Fayoum,incubators,32,32,32,0,290.776,448.385
+private_hospital_capacity,100,32,23,Fayoum,icu_beds,54,54,54,0,412.096,448.385
+private_hospital_capacity,100,32,23,Fayoum,beds,307,307,307,0,507.208,448.385
+private_hospital_capacity,100,32,23,Fayoum,hospitals,11,11,11,0,604.48,448.385
+private_hospital_capacity,100,32,24,Menia,oxygen_cylinders,210,210,210,0,188.896,465.953
+private_hospital_capacity,100,32,24,Menia,incubators,41,41,41,0,290.776,468.329
+private_hospital_capacity,100,32,24,Menia,icu_beds,58,58,58,0,412.096,468.329
+private_hospital_capacity,100,32,24,Menia,beds,330,330,330,0,507.208,468.329
+private_hospital_capacity,100,32,24,Menia,hospitals,14,14,14,0,604.48,468.329
+private_hospital_capacity,100,32,25,Assuit,oxygen_cylinders,587,587,587,0,188.896,485.969
+private_hospital_capacity,100,32,25,Assuit,incubators,71,71,71,0,290.776,488.345
+private_hospital_capacity,100,32,25,Assuit,icu_beds,143,143,143,0,409.288,488.345
+private_hospital_capacity,100,32,25,Assuit,beds,1226,1226,1226,0,504.472,488.345
+private_hospital_capacity,100,32,25,Assuit,hospitals,41,41,41,0,604.48,488.345
+private_hospital_capacity,100,32,26,Sohag,oxygen_cylinders,752,752,752,0,188.896,505.985
+private_hospital_capacity,100,32,26,Sohag,incubators,96,96,96,0,290.776,508.361
+private_hospital_capacity,100,32,26,Sohag,icu_beds,108,108,108,0,409.288,508.361
+private_hospital_capacity,100,32,26,Sohag,beds,948,948,948,0,507.208,508.361
+private_hospital_capacity,100,32,26,Sohag,hospitals,27,27,27,0,604.48,508.361
+private_hospital_capacity,100,32,27,Qena,oxygen_cylinders,296,296,296,0,188.896,526.001
+private_hospital_capacity,100,32,27,Qena,incubators,35,35,35,0,290.776,528.377
+private_hospital_capacity,100,32,27,Qena,icu_beds,35,35,35,0,412.096,528.377
+private_hospital_capacity,100,32,27,Qena,beds,409,409,409,0,507.208,528.377
+private_hospital_capacity,100,32,27,Qena,hospitals,10,10,10,0,604.48,528.377
+private_hospital_capacity,100,32,28,Aswan,oxygen_cylinders,123,123,123,0,188.896,545.945
+private_hospital_capacity,100,32,28,Aswan,incubators,7,7,7,0,293.584,548.321
+private_hospital_capacity,100,32,28,Aswan,icu_beds,39,39,39,0,412.096,548.321
+private_hospital_capacity,100,32,28,Aswan,beds,329,329,329,0,507.208,548.321
+private_hospital_capacity,100,32,28,Aswan,hospitals,12,12,12,0,604.48,548.321
+private_hospital_capacity,101,32,29,Luxur,oxygen_cylinders,60,60,60,0,191.704,123.737
+private_hospital_capacity,101,32,29,Luxur,incubators,7,7,7,0,293.584,126.113
+private_hospital_capacity,101,32,29,Luxur,icu_beds,17,17,17,0,412.096,126.113
+private_hospital_capacity,101,32,29,Luxur,beds,121,121,121,0,507.208,126.113
+private_hospital_capacity,101,32,29,Luxur,hospitals,5,5,5,0,607.288,126.113
+private_hospital_capacity,101,32,31,Red Sea,oxygen_cylinders,469,469,469,0,188.896,143.753
+private_hospital_capacity,101,32,31,Red Sea,incubators,19,19,19,0,290.776,146.129
+private_hospital_capacity,101,32,31,Red Sea,icu_beds,84,84,84,0,412.096,146.129
+private_hospital_capacity,101,32,31,Red Sea,beds,451,451,451,0,507.208,146.129
+private_hospital_capacity,101,32,31,Red Sea,hospitals,15,15,15,0,604.48,146.129
+private_hospital_capacity,101,32,32,El Wadi El Gidid,oxygen_cylinders,41,41,41,0,191.704,163.769
+private_hospital_capacity,101,32,32,El Wadi El Gidid,incubators,5,5,5,0,293.584,166.145
+private_hospital_capacity,101,32,32,El Wadi El Gidid,icu_beds,10,10,10,0,412.096,166.145
+private_hospital_capacity,101,32,32,El Wadi El Gidid,beds,68,68,68,0,510.016,166.145
+private_hospital_capacity,101,32,32,El Wadi El Gidid,hospitals,8,8,8,0,607.288,166.145
+private_hospital_capacity,101,32,33,Matrouh,oxygen_cylinders,81,81,81,0,191.704,183.785
+private_hospital_capacity,101,32,33,Matrouh,incubators,1,1,1,0,293.584,186.161
+private_hospital_capacity,101,32,33,Matrouh,icu_beds,13,13,13,0,412.096,186.161
+private_hospital_capacity,101,32,33,Matrouh,beds,227,227,227,0,507.208,186.161
+private_hospital_capacity,101,32,33,Matrouh,hospitals,4,4,4,0,607.288,186.161
+private_hospital_capacity,101,32,34,North Sinai,oxygen_cylinders,63,63,63,0,191.704,203.729
+private_hospital_capacity,101,32,34,North Sinai,incubators,10,10,10,0,290.776,206.105
+private_hospital_capacity,101,32,34,North Sinai,icu_beds,4,4,4,0,414.904,206.105
+private_hospital_capacity,101,32,34,North Sinai,beds,93,93,93,0,510.016,206.105
+private_hospital_capacity,101,32,34,North Sinai,hospitals,8,8,8,0,607.288,206.105
+private_hospital_capacity,101,32,35,South Sinai,oxygen_cylinders,117,117,117,0,188.896,223.745
+private_hospital_capacity,101,32,35,South Sinai,incubators,-,-,,1,294.664,226.121
+private_hospital_capacity,101,32,35,South Sinai,icu_beds,13,13,13,0,412.096,226.121
+private_hospital_capacity,101,32,35,South Sinai,beds,86,86,86,0,510.016,226.121
+private_hospital_capacity,101,32,35,South Sinai,hospitals,3,3,3,0,607.288,226.121
+ambulance_resources,197,62,0,Total,ambulance_vehicles,,3306,3306,0,216.6,137.255
+ambulance_resources,197,62,0,Total,ambulance_centers,,1744,1744,0,348.48,137.255
+ambulance_resources,197,62,1,Cairo,ambulance_vehicles,,309,309,0,219.36,155.765
+ambulance_resources,197,62,1,Cairo,ambulance_centers,,148,148,0,351.12,155.765
+ambulance_resources,197,62,21,Giza,ambulance_vehicles,,222,222,0,219.36,173.765
+ambulance_resources,197,62,21,Giza,ambulance_centers,,119,119,0,351.12,173.765
+ambulance_resources,197,62,14,Kaliobeya,ambulance_vehicles,,112,112,0,219.36,191.765
+ambulance_resources,197,62,14,Kaliobeya,ambulance_centers,,72,72,0,352.92,191.765
+ambulance_resources,197,62,2,Alexandria,ambulance_vehicles,,121,121,0,219.36,227.765
+ambulance_resources,197,62,2,Alexandria,ambulance_centers,,59,59,0,352.92,227.765
+ambulance_resources,197,62,18,Albuhayra,ambulance_vehicles,,140,140,0,219.36,245.765
+ambulance_resources,197,62,18,Albuhayra,ambulance_centers,,75,75,0,352.92,245.765
+ambulance_resources,197,62,33,Matrouh,ambulance_vehicles,,126,126,0,219.36,263.765
+ambulance_resources,197,62,33,Matrouh,ambulance_centers,,66,66,0,352.92,263.765
+ambulance_resources,197,62,12,Dakahlia,ambulance_vehicles,,131,131,0,219.36,299.765
+ambulance_resources,197,62,12,Dakahlia,ambulance_centers,,89,89,0,352.92,299.765
+ambulance_resources,197,62,16,Algharbia,ambulance_vehicles,,124,124,0,219.36,317.765
+ambulance_resources,197,62,16,Algharbia,ambulance_centers,,66,66,0,352.92,317.765
+ambulance_resources,197,62,17,Monoufia,ambulance_vehicles,,120,120,0,219.36,335.765
+ambulance_resources,197,62,17,Monoufia,ambulance_centers,,66,66,0,352.92,335.765
+ambulance_resources,197,62,11,Damietta,ambulance_vehicles,,89,89,0,221.04,353.765
+ambulance_resources,197,62,11,Damietta,ambulance_centers,,41,41,0,352.92,353.765
+ambulance_resources,197,62,15,Kafr El Sheikh,ambulance_vehicles,,93,93,0,221.04,371.765
+ambulance_resources,197,62,15,Kafr El Sheikh,ambulance_centers,,54,54,0,352.92,371.765
+ambulance_resources,197,62,19,Ismailia,ambulance_vehicles,,116,116,0,219.36,407.765
+ambulance_resources,197,62,19,Ismailia,ambulance_centers,,56,56,0,352.92,407.765
+ambulance_resources,197,62,4,Suez,ambulance_vehicles,,86,86,0,221.04,425.765
+ambulance_resources,197,62,4,Suez,ambulance_centers,,41,41,0,352.92,425.765
+ambulance_resources,197,62,13,Alsharqia,ambulance_vehicles,,176,176,0,219.36,443.765
+ambulance_resources,197,62,13,Alsharqia,ambulance_centers,,104,104,0,351.12,443.765
+ambulance_resources,197,62,3,Port Said,ambulance_vehicles,,52,52,0,221.04,461.765
+ambulance_resources,197,62,3,Port Said,ambulance_centers,,23,23,0,352.92,461.765
+ambulance_resources,197,62,35,South of Sinaa,ambulance_vehicles,,86,86,0,221.04,479.765
+ambulance_resources,197,62,35,South of Sinaa,ambulance_centers,,47,47,0,352.92,479.765
+ambulance_resources,197,62,34,North Sinai,ambulance_vehicles,,112,112,0,219.36,497.765
+ambulance_resources,197,62,34,North Sinai,ambulance_centers,,46,46,0,352.92,497.765
+ambulance_resources,197,62,23,Fayoum,ambulance_vehicles,,86,86,0,221.04,533.765
+ambulance_resources,197,62,23,Fayoum,ambulance_centers,,60,60,0,352.92,533.765
+ambulance_resources,197,62,24,Menia,ambulance_vehicles,,120,120,0,219.36,551.765
+ambulance_resources,197,62,24,Menia,ambulance_centers,,61,61,0,352.92,551.765
+ambulance_resources,197,62,22,Bani Sweif,ambulance_vehicles,,96,96,0,221.04,569.765
+ambulance_resources,197,62,22,Bani Sweif,ambulance_centers,,54,54,0,352.92,569.765
+ambulance_resources,197,62,25,Asyut,ambulance_vehicles,,128,128,0,219.36,605.765
+ambulance_resources,197,62,25,Asyut,ambulance_centers,,67,67,0,352.92,605.765
+ambulance_resources,197,62,32,Elwady el geded,ambulance_vehicles,,91,91,0,221.04,623.765
+ambulance_resources,197,62,32,Elwady el geded,ambulance_centers,,51,51,0,352.92,623.765
+ambulance_resources,197,62,26,Sohag,ambulance_vehicles,,110,110,0,219.36,641.765
+ambulance_resources,197,62,26,Sohag,ambulance_centers,,62,62,0,352.92,641.765
+ambulance_resources,197,62,28,Aswan,ambulance_vehicles,,132,132,0,219.36,677.765
+ambulance_resources,197,62,28,Aswan,ambulance_centers,,55,55,0,352.92,677.765
+ambulance_resources,197,62,27,Qena,ambulance_vehicles,,118,118,0,219.36,695.765
+ambulance_resources,197,62,27,Qena,ambulance_centers,,65,65,0,352.92,695.765
+ambulance_resources,197,62,29,Luxour,ambulance_vehicles,,102,102,0,219.36,713.765
+ambulance_resources,197,62,29,Luxour,ambulance_centers,,45,45,0,352.92,713.765
+ambulance_resources,197,62,31,The Red Sea,ambulance_vehicles,,108,108,0,219.36,731.765
+ambulance_resources,197,62,31,The Red Sea,ambulance_centers,,52,52,0,352.92,731.765

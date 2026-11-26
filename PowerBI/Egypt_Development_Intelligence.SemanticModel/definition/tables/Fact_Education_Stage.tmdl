@@ -1,0 +1,140 @@
+table Fact_Education_Stage
+	lineageTag: 48eccf3c-1d79-44eb-a412-0f88336f0bda
+
+	measure 'Stage Pupils' =
+			
+			SUM('Fact_Education_Stage'[pupils_total])
+		formatString: 0
+		lineageTag: a4e0c067-c993-4085-b08e-8b1b3daef5b4
+
+	measure 'Stage Pupils per Teacher' =
+			
+			DIVIDE(
+			    [Stage Pupils],
+			    SUM('Fact_Education_Stage'[teachers_total])
+			)
+		formatString: 0.00
+		lineageTag: 421ca6fd-83f7-47fd-a95e-f50c257e4c56
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: c4bc2a4e-7114-46c6-9626-8cbd5299d846
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_key
+		dataType: string
+		lineageTag: 7fc7cd10-8e03-4f16-8556-29fdfb45147e
+		summarizeBy: none
+		sourceColumn: stage_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column academic_year
+		dataType: string
+		lineageTag: 16d766c7-148d-4081-8701-8af4f7f86bbc
+		summarizeBy: none
+		sourceColumn: academic_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column teachers_total
+		dataType: int64
+		formatString: 0
+		lineageTag: a896a8aa-0e46-48f2-a5d4-5808bb8a880a
+		summarizeBy: sum
+		sourceColumn: teachers_total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	column teachers_female
+		dataType: int64
+		formatString: 0
+		lineageTag: ec36e3aa-75a8-44ae-a851-dee0d84fe485
+		summarizeBy: sum
+		sourceColumn: teachers_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column teachers_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 97547ba7-9605-4916-8c05-3a553391f594
+		summarizeBy: sum
+		sourceColumn: teachers_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_total
+		dataType: int64
+		formatString: 0
+		lineageTag: d4b49c82-14e8-4a20-9111-7700d2110b12
+		summarizeBy: sum
+		sourceColumn: pupils_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_female
+		dataType: int64
+		formatString: 0
+		lineageTag: a4a95633-ecb0-41df-b0e3-7f6211ff4790
+		summarizeBy: sum
+		sourceColumn: pupils_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_male
+		dataType: int64
+		formatString: 0
+		lineageTag: 16553b87-f60e-4ed2-bd5e-fcffa691940c
+		summarizeBy: sum
+		sourceColumn: pupils_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column classes
+		dataType: int64
+		formatString: 0
+		lineageTag: a6caad5d-8da3-4d7a-aabe-a5b996cd6d0a
+		summarizeBy: sum
+		sourceColumn: classes
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_units
+		dataType: int64
+		formatString: 0
+		lineageTag: c34575d4-e92d-40d4-87d5-d73caf59a538
+		summarizeBy: sum
+		sourceColumn: education_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_pdf_page
+		dataType: int64
+		formatString: 0
+		lineageTag: 90573811-bcb2-4a6c-ac3d-4d4be321b8c2
+		summarizeBy: none
+		sourceColumn: source_pdf_page
+
+		annotation SummarizationSetBy = User
+
+	partition Fact_Education_Stage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactEducationStage.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"stage_key", type text}, {"academic_year", type text}, {"teachers_total", Int64.Type}, {"teachers_female", Int64.Type}, {"teachers_male", Int64.Type}, {"pupils_total", Int64.Type}, {"pupils_female", Int64.Type}, {"pupils_male", Int64.Type}, {"classes", Int64.Type}, {"education_units", Int64.Type}, {"source_pdf_page", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

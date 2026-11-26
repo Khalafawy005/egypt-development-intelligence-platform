@@ -1,0 +1,16 @@
+﻿stage_key,education_system,education_system_ar,education_stage,education_stage_ar
+azhar|pre_primary,azhar,التعليم الأزهري,pre_primary,ما قبل الابتدائي
+azhar|preparatory,azhar,التعليم الأزهري,preparatory,إعدادي
+azhar|primary,azhar,التعليم الأزهري,primary,ابتدائي
+azhar|qiraat,azhar,التعليم الأزهري,qiraat,قراءات
+azhar|secondary,azhar,التعليم الأزهري,secondary,ثانوي أزهري
+moe_nontechnical|community,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,community,تعليم مجتمعي
+moe_nontechnical|general_secondary,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,general_secondary,ثانوي عام
+moe_nontechnical|pre_primary,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,pre_primary,ما قبل الابتدائي
+moe_nontechnical|preparatory,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,preparatory,إعدادي
+moe_nontechnical|primary,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,primary,ابتدائي
+moe_nontechnical|special_education,moe_nontechnical,التربية والتعليم: غير الفني، شامل الخاص والتربية الخاصة والمجتمعي,special_education,تربية خاصة
+moe_technical|agricultural_secondary,moe_technical,التربية والتعليم: التعليم الفني,agricultural_secondary,ثانوي زراعي
+moe_technical|commercial_secondary,moe_technical,التربية والتعليم: التعليم الفني,commercial_secondary,ثانوي تجاري عام
+moe_technical|hotel_secondary,moe_technical,التربية والتعليم: التعليم الفني,hotel_secondary,ثانوي فندقي
+moe_technical|industrial_secondary,moe_technical,التربية والتعليم: التعليم الفني,industrial_secondary,ثانوي صناعي

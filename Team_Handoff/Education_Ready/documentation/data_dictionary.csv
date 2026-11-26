@@ -1,0 +1,176 @@
+﻿table,column,dtype,description_ar
+education_governorate_totals,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_governorate_totals,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_governorate_totals,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,classes,int64,عدد الفصول
+education_governorate_totals,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_governorate_totals,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_governorate_totals,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_governorate_totals,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_governorate_totals,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_totals,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_governorate_totals,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_governorate_totals,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_governorate_totals,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_governorate_totals,technical_pupils_pct,float64,تلاميذ الفني بوزارة التربية والتعليم ÷ إجمالي التلاميذ العام والأزهري × 100
+education_governorate_systems,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_governorate_systems,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_governorate_systems,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,classes,int64,عدد الفصول
+education_governorate_systems,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_governorate_systems,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,source_row_label,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF بدءًا من 1، وليس رقم الصفحة المطبوع
+education_governorate_systems,education_system,str,moe_nontechnical يشمل الحكومي والخاص وغير الفني؛ لا يعني مدارس حكومية فقط
+education_governorate_systems,education_stage,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_governorate_systems,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_governorate_systems,education_stage_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,education_system_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_systems,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_governorate_systems,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_governorate_systems,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_governorate_systems,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_governorate_systems,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_governorate_stages,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_governorate_stages,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_governorate_stages,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,classes,int64,عدد الفصول
+education_governorate_stages,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_governorate_stages,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,source_row_label,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF بدءًا من 1، وليس رقم الصفحة المطبوع
+education_governorate_stages,education_system,str,moe_nontechnical يشمل الحكومي والخاص وغير الفني؛ لا يعني مدارس حكومية فقط
+education_governorate_stages,education_stage,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_governorate_stages,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_governorate_stages,education_stage_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,education_system_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_governorate_stages,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_governorate_stages,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_governorate_stages,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_governorate_stages,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_governorate_stages,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_national_summary,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_national_summary,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_national_summary,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,classes,int64,عدد الفصول
+education_national_summary,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_national_summary,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,source_row_label,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF بدءًا من 1، وليس رقم الصفحة المطبوع
+education_national_summary,education_system,str,moe_nontechnical يشمل الحكومي والخاص وغير الفني؛ لا يعني مدارس حكومية فقط
+education_national_summary,education_stage,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_national_summary,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_national_summary,education_stage_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,education_system_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_summary,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_national_summary,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_national_summary,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_national_summary,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_national_summary,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_national_stages,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_national_stages,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_national_stages,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,classes,int64,عدد الفصول
+education_national_stages,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_national_stages,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,source_row_label,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,source_pdf_page,int64,رقم الصفحة الفعلي داخل PDF بدءًا من 1، وليس رقم الصفحة المطبوع
+education_national_stages,education_system,str,moe_nontechnical يشمل الحكومي والخاص وغير الفني؛ لا يعني مدارس حكومية فقط
+education_national_stages,education_stage,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_national_stages,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_national_stages,education_stage_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,education_system_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_stages,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_national_stages,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_national_stages,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_national_stages,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_national_stages,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_national_total,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_national_total,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_national_total,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,classes,int64,عدد الفصول
+education_national_total,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_national_total,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_national_total,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_national_total,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_national_total,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_national_total,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_national_total,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_national_total,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_national_total,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_labor_context_2024,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,teachers_total,int64,عدد المدرسين كما ورد في الجدول
+education_labor_context_2024,teachers_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,teachers_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,pupils_total,int64,عدد التلاميذ المقيدين، وليس خريجين أو عدد سكان سن التعليم
+education_labor_context_2024,pupils_female,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,pupils_male,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,classes,int64,عدد الفصول
+education_labor_context_2024,education_units,int64,عدد المدارس أو المعاهد كما بالنشرة؛ ليس عدد المباني الفريدة
+education_labor_context_2024,academic_year,str,2023/2024، مختلف عن السنة الميلادية 2024 لبحث القوى العاملة
+education_labor_context_2024,academic_start_year,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,academic_end_year,int64,نهاية العام الدراسي، وليست سنة ميلادية كاملة للقياس
+education_labor_context_2024,country_code,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+education_labor_context_2024,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+education_labor_context_2024,pupils_per_teacher,float64,التلاميذ ÷ المدرسين؛ لا يساوي كثافة الفصل
+education_labor_context_2024,pupils_per_class,float64,التلاميذ ÷ الفصول؛ كثافة فصل مشتقة
+education_labor_context_2024,female_pupils_pct,float64,التلميذات ÷ إجمالي التلاميذ × 100
+education_labor_context_2024,female_teachers_pct,float64,المدرسات ÷ إجمالي المدرسين × 100
+education_labor_context_2024,technical_pupils_pct,float64,تلاميذ الفني بوزارة التربية والتعليم ÷ إجمالي التلاميذ العام والأزهري × 100
+education_labor_context_2024,labor_calendar_year,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_population_15plus,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_labor_force_15plus,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_employed_15plus,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_unemployed_15plus,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_unemployment_rate_pct,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_participation_rate_pct,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_employment_to_population_pct,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_records_labor_force_15plus,float64,مؤشر من جداول القوة العاملة السنوية 2024 المحققة سابقًا؛ وزن ORIGINAL والأعمار15+ للمؤشرات الرئيسية
+education_labor_context_2024,labor_data_available,int8,1 إذا كانت بيانات القوة العاملة متاحة، 0 إذا غابت؛ غياب شمال سيناء ليس صفر بطالة
+education_labor_context_2024,period_alignment,str,ربط سياقي بين فترتين متداخلتين؛ ليس قياسًا لنفس المجموعة أو لنفس الفترة تمامًا
+dim_governorate,governorate_id,int64,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+dim_governorate,governorate_code,string,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+dim_governorate,region_key,str,مفتاح داخلي للمشروع EGY- وكود المحافظة من رقمين؛ ليس ISO
+dim_governorate,governorate_name_en,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة
+dim_governorate,governorate_name_ar,str,بعد أو عدد موثق في README_AR.md والأسماء الإنجليزية للأعمدة

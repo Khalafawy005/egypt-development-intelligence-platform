@@ -1,0 +1,12 @@
+﻿rule,affected_count,decision
+preserve_all_observations,296724,No observation dropped or invented; no longitudinal person identity assumed.
+normalize_blank_strings,10871481,"Blank/whitespace numeric source cells converted to null, not zero."
+parse_numeric_source_strings,57,Integer fields verified before casting; no silent rounding.
+exclude_direct_identifiers,1,Names and original identifiers excluded; sequential observation_id used.
+exclude_empty_study_years,296724,STUDY_YEAR_NO is entirely blank; not inferred from qualifications.
+exclude_under15_from_headlines,96972,Retain records; indicator flags implement age15+ definition.
+q4_only_modules,74245,"Training, smoking and difficulty fields delivered separately; blanks not imputed."
+suspect_earnings_preserved_and_flagged,366,Heuristic review flags; original numeric amounts retained. No winsorization.
+unemployment_duration_outside_unemployment_scope,86,Excluded from unemployment detail table; core observation retained.
+undocumented_activity_mapping,79218,Source activity code retained as text and explicitly unverified.
+missing_north_sinai,0,"No records for code34; dimension marks absence, not zero population."

@@ -1,0 +1,43 @@
+relationship b359c70c-3cef-4b65-88cf-e04400ec8fe1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Population.population_reference_date
+	toColumn: LocalDateTable_133d77d9-1b70-41b6-bd18-c00ad139807e.Date
+
+relationship AutoDetected_5c2693d7-f8db-4a6c-8ef0-d63fe0d7ea96
+	fromColumn: Fact_Population.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_8cae6b67-a3c2-4dc0-a389-2e4cf4548236
+	fromColumn: Fact_Education.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_d4d41b2e-6f13-4915-9d25-b488b11b55f7
+	fromColumn: Fact_Health.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_5808b266-631b-4f96-b71f-c46b5cccf2ce
+	fromColumn: Fact_Labor_Annual.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_ba470793-b213-4926-b738-394486cd374a
+	fromColumn: Fact_Education_Stage.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_624757c6-6a88-4a8c-a233-32a73a8dd97a
+	fromColumn: Fact_Education_Stage.stage_key
+	toColumn: Dim_Education_Stage.stage_key
+
+relationship AutoDetected_dc0ce6f1-e595-47d7-8464-7dacfad022a2
+	fromColumn: Fact_Labor_Quarter.governorate_id
+	toColumn: Dim_Governorate.governorate_id
+
+relationship AutoDetected_d8d3e403-cdbd-486b-b0b4-9a0a7cc5cab0
+	fromColumn: Fact_Labor_Quarter.period_key
+	toColumn: Dim_Quarter.period_key
+
+relationship AutoDetected_ff8a9414-e784-4b46-97ff-87ba110ac152
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Governorate_Coordinates.region_key
+	toColumn: Dim_Governorate.region_key
+

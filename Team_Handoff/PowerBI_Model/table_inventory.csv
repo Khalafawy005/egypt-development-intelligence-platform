@@ -1,0 +1,10 @@
+﻿table,rows,columns,grain,unique_key,powerbi_import
+DimGovernorate,27,4,one governorate,governorate_id,core
+FactPopulation,27,16,governorate; July1 2024; all ages,governorate_id,core
+FactEducation,27,17,governorate; academic2023/2024,governorate_id,core
+FactHealth,27,44,governorate; health2024; partial/scoped components,governorate_id,core
+FactLaborAnnual,26,18,observed governorate; calendar2024; survey annual weights,governorate_id,core
+DimEducationStage,15,5,education system and stage,stage_key,optional
+FactEducationStage,405,12,governorate and system-stage; academic2023/2024,"governorate_id,stage_key",optional
+DimQuarter,4,4,labor survey quarter only,period_key,optional
+FactLaborQuarter,104,20,observed governorate and quarter; quarter survey weights,"governorate_id,period_key",optional

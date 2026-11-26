@@ -1,0 +1,9 @@
+flowchart LR
+  RAW[Original SAV and PDF inputs] --> PY[Domain Python preparation]
+  PY --> CLEAN[Prepared domain outputs]
+  CLEAN --> SQL[Aggregate SQL and CSV model]
+  SQL --> PQ[Power Query DataFolder]
+  PQ --> MODEL[Shared semantic model and DAX]
+  MODEL --> REPORT[Six domains in Dark and Light]
+  PY --> AUDIT[Audit and validation records]
+  SQL --> AUDIT

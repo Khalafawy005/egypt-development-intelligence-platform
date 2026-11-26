@@ -1,0 +1,212 @@
+table Fact_Education
+	lineageTag: 3cf55e38-b8b4-4574-b28c-25ffeb0725cf
+
+	measure Pupils = SUM('Fact_Education'[pupils_total])
+		formatString: 0
+		lineageTag: b7b566ef-9b5a-46a4-92a7-5128ec266278
+
+	measure Teachers = SUM('Fact_Education'[teachers_total])
+		formatString: 0
+		lineageTag: 12c499ac-c3b9-4f81-b194-2bfc3d2be424
+
+	measure 'Pupils per Teacher' = DIVIDE([Pupils], [Teachers])
+		lineageTag: 4324924d-625c-42ed-8b1e-a226b2169f64
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Pupils per Class' =
+			
+			DIVIDE(
+			    [Pupils],
+			    SUM('Fact_Education'[classes])
+			)
+		lineageTag: e55f83e7-37bd-42eb-8ceb-8c36921a89d5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Female Pupils Share' =
+			
+			DIVIDE(
+			    SUM('Fact_Education'[pupils_female]),
+			    [Pupils]
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a20463a9-e763-4109-b4a2-fe358d38ad3f
+
+	measure 'Teachers per 10000' =
+			
+			DIVIDE([Teachers], [Population]) * 10000
+		formatString: 0.00
+		lineageTag: fdd8a652-5506-4088-95e5-44b1cee6e9b1
+
+	column governorate_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 65230867-9a6d-4584-a14b-e1aa2a704a27
+		summarizeBy: none
+		sourceColumn: governorate_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column teachers_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 831ef43b-f970-47ca-92ca-c3d3b4fa7b74
+		summarizeBy: sum
+		sourceColumn: teachers_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column teachers_female
+		dataType: int64
+		formatString: 0
+		lineageTag: f43d8163-7c02-4641-964f-11241f463a45
+		summarizeBy: sum
+		sourceColumn: teachers_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column teachers_male
+		dataType: int64
+		formatString: 0
+		lineageTag: dd4c851d-30e1-4e75-80a4-84e9949db2a1
+		summarizeBy: sum
+		sourceColumn: teachers_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e25bcec-9bf0-4384-b12b-e64867d3944e
+		summarizeBy: sum
+		sourceColumn: pupils_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_female
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f424e6d-7a69-4156-96af-54723b265144
+		summarizeBy: sum
+		sourceColumn: pupils_female
+
+		annotation SummarizationSetBy = Automatic
+
+	column pupils_male
+		dataType: int64
+		formatString: 0
+		lineageTag: f0c85e85-53c4-469f-b0c5-074971b0ab39
+		summarizeBy: sum
+		sourceColumn: pupils_male
+
+		annotation SummarizationSetBy = Automatic
+
+	column classes
+		dataType: int64
+		formatString: 0
+		lineageTag: 98640a5f-bafe-4e0b-a1f6-11353c15f79a
+		summarizeBy: sum
+		sourceColumn: classes
+
+		annotation SummarizationSetBy = Automatic
+
+	column education_units
+		dataType: int64
+		formatString: 0
+		lineageTag: aa7c3f32-1a55-4908-aca8-f532b26a83d2
+		summarizeBy: sum
+		sourceColumn: education_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column academic_year
+		dataType: string
+		lineageTag: ca616b9c-d912-4f5e-8c44-d68c8e8d8f94
+		summarizeBy: none
+		sourceColumn: academic_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column academic_start_year
+		dataType: int64
+		formatString: 0
+		lineageTag: c11db09d-3e12-4e5c-b21a-45366de25883
+		summarizeBy: none
+		sourceColumn: academic_start_year
+
+		annotation SummarizationSetBy = User
+
+	column academic_end_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 39e3edff-67f8-4a95-9866-c70f06d08edc
+		summarizeBy: none
+		sourceColumn: academic_end_year
+
+		annotation SummarizationSetBy = User
+
+	column pupils_per_teacher
+		dataType: double
+		lineageTag: 6f0b9133-9382-492f-acda-a772f736189e
+		summarizeBy: none
+		sourceColumn: pupils_per_teacher
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pupils_per_class
+		dataType: double
+		lineageTag: ee73afb9-acbb-4390-a5c6-3459884489f2
+		summarizeBy: none
+		sourceColumn: pupils_per_class
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column female_pupils_pct
+		dataType: double
+		lineageTag: eca1e52a-fb6c-4f91-a5f1-1f629fa5b55b
+		summarizeBy: none
+		sourceColumn: female_pupils_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column female_teachers_pct
+		dataType: double
+		lineageTag: efc16399-5d89-4ec3-b509-f7990467ac42
+		summarizeBy: none
+		sourceColumn: female_teachers_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column technical_pupils_pct
+		dataType: double
+		lineageTag: 609eb47f-dbb5-405d-be48-496dcc010d1c
+		summarizeBy: none
+		sourceColumn: technical_pupils_pct
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Fact_Education = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactEducation.csv"),[Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"teachers_total", Int64.Type}, {"teachers_female", Int64.Type}, {"teachers_male", Int64.Type}, {"pupils_total", Int64.Type}, {"pupils_female", Int64.Type}, {"pupils_male", Int64.Type}, {"classes", Int64.Type}, {"education_units", Int64.Type}, {"academic_year", type text}, {"academic_start_year", Int64.Type}, {"academic_end_year", Int64.Type}, {"pupils_per_teacher", type number}, {"pupils_per_class", type number}, {"female_pupils_pct", type number}, {"female_teachers_pct", type number}, {"technical_pupils_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

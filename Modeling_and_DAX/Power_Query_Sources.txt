@@ -1,0 +1,83 @@
+// Query: Dim_Governorate
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\DimGovernorate.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"region_key", type text}, {"governorate_name_ar", type text}, {"governorate_name_en", type text}})
+in
+    #"Changed Type"
+
+// Query: Fact_Population
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactPopulation.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"population_total", Int64.Type}, {"population_female", Int64.Type}, {"population_male", Int64.Type}, {"population_rural", Int64.Type}, {"population_rural_female", Int64.Type}, {"population_rural_male", Int64.Type}, {"population_urban", Int64.Type}, {"population_urban_female", Int64.Type}, {"population_urban_male", Int64.Type}, {"governorate_id", Int64.Type}, {"population_reference_date", type date}, {"population_year", Int64.Type}, {"population_scope", type text}, {"source_pdf_page", Int64.Type}, {"population_urban_pct", type number}, {"population_female_pct", type number}})
+in
+    #"Changed Type"
+
+// Query: Fact_Education
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactEducation.csv"),[Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"teachers_total", Int64.Type}, {"teachers_female", Int64.Type}, {"teachers_male", Int64.Type}, {"pupils_total", Int64.Type}, {"pupils_female", Int64.Type}, {"pupils_male", Int64.Type}, {"classes", Int64.Type}, {"education_units", Int64.Type}, {"academic_year", type text}, {"academic_start_year", Int64.Type}, {"academic_end_year", Int64.Type}, {"pupils_per_teacher", type number}, {"pupils_per_class", type number}, {"female_pupils_pct", type number}, {"female_teachers_pct", type number}, {"technical_pupils_pct", type number}})
+in
+    #"Changed Type"
+
+// Query: Fact_Health
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactHealth.csv"),[Delimiter=",", Columns=44, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"health_year", Int64.Type}, {"gov_dialysis_devices", Int64.Type}, {"gov_oxygen_cylinders", Int64.Type}, {"gov_incubators", Int64.Type}, {"gov_icu_beds", Int64.Type}, {"gov_beds", Int64.Type}, {"gov_hospitals", Int64.Type}, {"directorate_health_assistants_female", Int64.Type}, {"directorate_health_assistants_male", Int64.Type}, {"directorate_nurses_female", Int64.Type}, {"directorate_nurses_male", Int64.Type}, {"directorate_dentists_female", Int64.Type}, {"directorate_dentists_male", Int64.Type}, {"directorate_pharmacists_female", Int64.Type}, {"directorate_pharmacists_male", Int64.Type}, {"directorate_physicians_female", Int64.Type}, {"directorate_physicians_male", Int64.Type}, {"directorate_physicians_total", Int64.Type}, {"directorate_dentists_total", Int64.Type}, {"directorate_pharmacists_total", Int64.Type}, {"directorate_nurses_total", Int64.Type}, {"phc_family_planning_mobile_clinics", Int64.Type}, {"phc_family_planning_fixed_rural", Int64.Type}, {"phc_family_planning_fixed_urban", Int64.Type}, {"phc_health_offices", Int64.Type}, {"phc_primary_care_facilities_total", Int64.Type}, {"phc_rural_family_medicine_units", Int64.Type}, {"phc_urban_comprehensive_insurance_facilities", Int64.Type}, {"phc_urban_family_medicine_centers", Int64.Type}, {"phc_urban_centers", Int64.Type}, {"phc_child_care_units", Int64.Type}, {"phc_comprehensive_urban_clinics", Int64.Type}, {"private_reported_oxygen_cylinders", Int64.Type}, {"private_reported_incubators", Int64.Type}, {"private_reported_icu_beds", Int64.Type}, {"private_reported_beds", Int64.Type}, {"private_reported_hospitals", Int64.Type}, {"ambulance_vehicles", Int64.Type}, {"ambulance_centers", Int64.Type}, {"covered_hospitals_reported_sum", Int64.Type}, {"covered_beds_reported_sum", Int64.Type}, {"private_detail_response_caveat", type text}, {"staff_scope", type text}})
+in
+    #"Changed Type"
+
+// Query: Fact_Labor_Annual
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactLaborAnnual.csv"),[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"year", Int64.Type}, {"governorate_id", Int64.Type}, {"records_all_ages", Int64.Type}, {"records_age15plus", Int64.Type}, {"records_employed_15plus", Int64.Type}, {"records_unemployed_15plus", Int64.Type}, {"records_labor_force_15plus", Int64.Type}, {"population_15plus", type number}, {"employed_15plus", type number}, {"unemployed_15plus", type number}, {"labor_force_15plus", type number}, {"outside_labor_force_15plus", type number}, {"population_all_ages_survey_estimate", type number}, {"unemployment_rate_pct", type number}, {"participation_rate_pct", type number}, {"employment_to_population_pct", type number}, {"low_labor_force_sample_flag", Int64.Type}, {"kish_effective_n_labor_force", type number}})
+in
+    #"Changed Type"
+
+// Query: Dim_Education_Stage
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\DimEducationStage.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}}),
+    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"stage_key", type text}, {"education_system", type text}, {"education_system_ar", type text}, {"education_stage", type text}, {"education_stage_ar", type text}}),
+    #"Added stage label" = Table.AddColumn(#"Changed Type1", "education_stage_label", each Record.FieldOrDefault([agricultural_secondary="Agricultural secondary", commercial_secondary="Commercial secondary", community="Community education", general_secondary="General secondary", hotel_secondary="Hotel secondary", industrial_secondary="Industrial secondary", pre_primary="Pre-primary", preparatory="Preparatory", primary="Primary", qiraat="Qira'at", secondary="Secondary", special_education="Special education"], [education_stage], [education_stage]), type text),
+    #"Added system label" = Table.AddColumn(#"Added stage label", "education_system_label", each Record.FieldOrDefault([azhar="Al-Azhar", moe_nontechnical="Ministry of Education (non-technical)", moe_technical="Ministry of Education (technical)"], [education_system], [education_system]), type text),
+    #"Added stage and system label" = Table.AddColumn(#"Added system label", "education_stage_system_label", each if [education_system] = "azhar" then "Al-Azhar | " & [education_stage_label] else [education_stage_label], type text)
+in
+    #"Added stage and system label"
+
+// Query: Fact_Education_Stage
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactEducationStage.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"governorate_id", Int64.Type}, {"stage_key", type text}, {"academic_year", type text}, {"teachers_total", Int64.Type}, {"teachers_female", Int64.Type}, {"teachers_male", Int64.Type}, {"pupils_total", Int64.Type}, {"pupils_female", Int64.Type}, {"pupils_male", Int64.Type}, {"classes", Int64.Type}, {"education_units", Int64.Type}, {"source_pdf_page", Int64.Type}})
+in
+    #"Changed Type"
+
+// Query: Dim_Quarter
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\DimQuarter.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"period_key", Int64.Type}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"quarter_label", type text}})
+in
+    #"Changed Type"
+
+// Query: Fact_Labor_Quarter
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\FactLaborQuarter.csv"),[Delimiter=",", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"year", Int64.Type}, {"quarter", Int64.Type}, {"period_key", Int64.Type}, {"governorate_id", Int64.Type}, {"records_all_ages", Int64.Type}, {"records_age15plus", Int64.Type}, {"records_employed_15plus", Int64.Type}, {"records_unemployed_15plus", Int64.Type}, {"records_labor_force_15plus", Int64.Type}, {"population_15plus", type number}, {"employed_15plus", type number}, {"unemployed_15plus", type number}, {"labor_force_15plus", type number}, {"outside_labor_force_15plus", type number}, {"population_all_ages_survey_estimate", type number}, {"unemployment_rate_pct", type number}, {"participation_rate_pct", type number}, {"employment_to_population_pct", type number}, {"low_labor_force_sample_flag", Int64.Type}, {"kish_effective_n_labor_force", type number}})
+in
+    #"Changed Type"
+
+// Query: Governorate_Coordinates
+let
+    Source = Csv.Document(File.Contents(DataFolder & "\Governorate_Coordinates.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"region_key", type text}, {"name_en", type text}, {"name_ar", type text}, {"latitude", type number}, {"longitude", type number}})
+in
+    #"Changed Type"

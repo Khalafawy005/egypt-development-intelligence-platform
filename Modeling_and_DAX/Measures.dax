@@ -1,0 +1,323 @@
+// Reference export of the 69 measures already installed in the delivered model.
+// Do not paste this entire file as a single New measure expression.
+
+// Table: Fact_Population
+Population =
+SUM('Fact_Population'[population_total])
+
+// Table: Fact_Education
+Pupils =
+SUM('Fact_Education'[pupils_total])
+
+// Table: Fact_Education
+Teachers =
+SUM('Fact_Education'[teachers_total])
+
+// Table: Fact_Education
+Pupils per Teacher =
+DIVIDE([Pupils], [Teachers])
+
+// Table: Fact_Education
+Pupils per Class =
+DIVIDE(
+    [Pupils],
+    SUM('Fact_Education'[classes])
+)
+
+// Table: Fact_Education
+Female Pupils Share =
+DIVIDE(
+    SUM('Fact_Education'[pupils_female]),
+    [Pupils]
+)
+
+// Table: Fact_Education
+Teachers per 10000 =
+DIVIDE([Teachers], [Population]) * 10000
+
+// Table: Fact_Health
+Covered Reported Beds =
+SUM('Fact_Health'[covered_beds_reported_sum])
+
+// Table: Fact_Health
+Covered Beds per 10000 =
+DIVIDE([Covered Reported Beds], [Population]) * 10000
+
+// Table: Fact_Labor_Annual
+Annual Labor Force =
+SUM('Fact_Labor_Annual'[labor_force_15plus])
+
+// Table: Fact_Labor_Annual
+Annual Unemployed =
+SUM('Fact_Labor_Annual'[unemployed_15plus])
+
+// Table: Fact_Labor_Annual
+Annual Unemployment Rate =
+DIVIDE([Annual Unemployed], [Annual Labor Force])
+
+// Table: Fact_Labor_Annual
+Annual Participation Rate =
+DIVIDE(
+    [Annual Labor Force],
+    SUM('Fact_Labor_Annual'[population_15plus])
+)
+
+// Table: Fact_Labor_Annual
+Annual Employment to Population =
+DIVIDE(
+    SUM('Fact_Labor_Annual'[employed_15plus]),
+    SUM('Fact_Labor_Annual'[population_15plus])
+)
+
+// Table: Fact_Health
+Government Beds per 10000 =
+DIVIDE(
+    SUM('Fact_Health'[gov_beds]),
+    [Population]
+) * 10000
+
+// Table: Fact_Health
+Directorate Physicians per 10000 =
+DIVIDE(
+    SUM('Fact_Health'[directorate_physicians_total]),
+    [Population]
+) * 10000
+
+// Table: Fact_Health
+Primary Care Facilities per 10000 =
+DIVIDE(
+    SUM('Fact_Health'[phc_primary_care_facilities_total]),
+    [Population]
+) * 10000
+
+// Table: Fact_Health
+Ambulance Vehicles per 10000 =
+DIVIDE(
+    SUM('Fact_Health'[ambulance_vehicles]),
+    [Population]
+) * 10000
+
+// Table: Fact_Labor_Annual
+Labor Governorates Available =
+DISTINCTCOUNT('Fact_Labor_Annual'[governorate_id])
+
+// Table: Fact_Education_Stage
+Stage Pupils =
+SUM('Fact_Education_Stage'[pupils_total])
+
+// Table: Fact_Education_Stage
+Stage Pupils per Teacher =
+DIVIDE(
+    [Stage Pupils],
+    SUM('Fact_Education_Stage'[teachers_total])
+)
+
+// Table: Fact_Labor_Quarter
+Quarter Labor Force =
+IF(
+    HASONEVALUE('Dim_Quarter'[period_key]),
+    SUM('Fact_Labor_Quarter'[labor_force_15plus]),
+    BLANK()
+)
+
+// Table: Fact_Labor_Quarter
+Quarter Unemployment Rate =
+IF(
+    HASONEVALUE('Dim_Quarter'[period_key]),
+    DIVIDE(
+        SUM('Fact_Labor_Quarter'[unemployed_15plus]),
+        SUM('Fact_Labor_Quarter'[labor_force_15plus])
+    ),
+    BLANK()
+)
+
+// Table: Fact_Labor_Quarter
+Quarter Participation Rate =
+IF(
+    HASONEVALUE('Dim_Quarter'[period_key]),
+    DIVIDE(
+        SUM('Fact_Labor_Quarter'[labor_force_15plus]),
+        SUM('Fact_Labor_Quarter'[population_15plus])
+    ),
+    BLANK()
+)
+
+// Table: KPIS
+Selected Governorate =
+SELECTEDVALUE(Dim_Governorate[governorate_name_en], "All Egypt")
+
+// Table: KPIS
+KPI Unemployment Text =
+IF(ISBLANK([Annual Unemployment Rate]), "Not available", FORMAT([Annual Unemployment Rate], "0.0%"))
+
+// Table: KPIS
+KPI Teachers Text =
+IF(ISBLANK([Teachers]), "Not available", FORMAT([Teachers], "#,0"))
+
+// Table: KPIS
+KPI Pupils (M) =
+DIVIDE([Pupils], 1000000)
+
+// Table: KPIS
+KPI Population (M) =
+DIVIDE([Population], 1000000)
+
+// Table: KPIS
+KPI Gov Beds Text =
+IF(ISBLANK(SUM(Fact_Health[gov_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_beds]), "#,0"))
+
+// Table: KPIS
+KPI Employed Text =
+IF(ISBLANK(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000), "0.0"))
+
+// Table: KPIS
+Card Unemployment =
+UNICHAR(8294) & FORMAT([Annual Unemployment Rate], "0.0%") & UNICHAR(8297) & "  |  مصر " & UNICHAR(8294) & FORMAT(CALCULATE([Annual Unemployment Rate], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0%") & UNICHAR(8297)
+
+// Table: KPIS
+Card Pupils per Teacher =
+IF(ISBLANK([Pupils per Teacher]), "Not available", FORMAT([Pupils per Teacher], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Pupils per Teacher], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+
+// Table: KPIS
+Card Pupils per Class =
+IF(ISBLANK([Pupils per Class]), "Not available", FORMAT([Pupils per Class], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Pupils per Class], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+
+// Table: KPIS
+Card Pop Share =
+IF(ISBLANK(DIVIDE([Population], CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)))), "Not available", FORMAT(DIVIDE([Population], CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates))), "0.0%"))
+
+// Table: KPIS
+Card Participation =
+UNICHAR(8294) & FORMAT([Annual Participation Rate], "0.0%") & UNICHAR(8297) & "  |  مصر " & UNICHAR(8294) & FORMAT(CALCULATE([Annual Participation Rate], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0%") & UNICHAR(8297)
+
+// Table: KPIS
+Card Beds per 10k =
+IF(ISBLANK([Government Beds per 10000]), "Not available", FORMAT([Government Beds per 10000], "0.0") & "  |  مصر " & FORMAT(CALCULATE([Government Beds per 10000], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)), "0.0"))
+
+// Table: KPIS
+Card Largest Governorate =
+VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) VAR AreaId = MAXX(TOPN(1, Scored, [__Pop], DESC, Dim_Governorate[governorate_id], ASC), Dim_Governorate[governorate_id]) RETURN CALCULATE(SELECTEDVALUE(Dim_Governorate[governorate_name_en]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)
+
+// Table: KPIS
+Card Smallest Governorate =
+VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) VAR AreaId = MAXX(TOPN(1, Scored, [__Pop], ASC, Dim_Governorate[governorate_id], ASC), Dim_Governorate[governorate_id]) RETURN CALCULATE(SELECTEDVALUE(Dim_Governorate[governorate_name_en]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)
+
+// Table: KPIS
+Card Top5 Share =
+VAR Areas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) VAR Scored = ADDCOLUMNS(Areas, "__Pop", VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId)) RETURN FORMAT(DIVIDE(SUMX(TOPN(5, Scored, [__Pop], DESC), [__Pop]), CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates))), "0.0%")
+
+// Table: KPIS
+Card Selected Population =
+IF(ISBLANK(DIVIDE([Population], 1000000)), "Not available", FORMAT(DIVIDE([Population], 1000000), "0.00"))
+
+// Table: KPIS
+Card Selected Rank =
+VAR SelectedId = SELECTEDVALUE(Dim_Governorate[governorate_id]) VAR SelectedPopulation = [Population] VAR AllAreas = CALCULATETABLE(VALUES(Dim_Governorate[governorate_id]), REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates)) RETURN IF(ISBLANK(SelectedId), "Select one governorate", FORMAT(RANKX(AllAreas, VAR AreaId = Dim_Governorate[governorate_id] RETURN CALCULATE([Population], REMOVEFILTERS(Dim_Governorate), REMOVEFILTERS(Governorate_Coordinates), Dim_Governorate[governorate_id] = AreaId), SelectedPopulation, DESC, DENSE), "0") & " of " & FORMAT(COUNTROWS(AllAreas), "0"))
+
+// Table: KPIS
+Card Selected Share =
+IF(ISBLANK(DIVIDE([Population], CALCULATE([Population], ALL(Dim_Governorate)))), "Not available", FORMAT(DIVIDE([Population], CALCULATE([Population], ALL(Dim_Governorate))), "0.0%"))
+
+// Table: KPIS
+Urban Population =
+SUM(Fact_Population[population_urban])
+
+// Table: KPIS
+Rural Population =
+SUM(Fact_Population[population_rural])
+
+// Table: KPIS
+Male Population =
+SUM(Fact_Population[population_male])
+
+// Table: KPIS
+Female Population =
+SUM(Fact_Population[population_female])
+
+// Table: KPIS
+Urban Share =
+IF(ISBLANK(DIVIDE([Urban Population], [Urban Population] + [Rural Population])), "Not available", FORMAT(DIVIDE([Urban Population], [Urban Population] + [Rural Population]), "0.0%"))
+
+// Table: KPIS
+Rural Share =
+IF(ISBLANK(DIVIDE([Rural Population], [Urban Population] + [Rural Population])), "Not available", FORMAT(DIVIDE([Rural Population], [Urban Population] + [Rural Population]), "0.0%"))
+
+// Table: KPIS
+Male Share =
+IF(ISBLANK(DIVIDE([Male Population], [Male Population] + [Female Population])), "Not available", FORMAT(DIVIDE([Male Population], [Male Population] + [Female Population]), "0.0%"))
+
+// Table: KPIS
+Female Share =
+IF(ISBLANK(DIVIDE([Female Population], [Male Population] + [Female Population])), "Not available", FORMAT(DIVIDE([Female Population], [Male Population] + [Female Population]), "0.0%"))
+
+// Table: KPIS
+Edu Pupils Text =
+IF(ISBLANK(DIVIDE([Pupils], 1000000)), "Not available", FORMAT(DIVIDE([Pupils], 1000000), "0.00"))
+
+// Table: KPIS
+Edu Teachers Text =
+IF(ISBLANK([Teachers]), "Not available", FORMAT([Teachers], "#,0"))
+
+// Table: KPIS
+Edu Pupils per Teacher Text =
+IF(ISBLANK([Pupils per Teacher]), "Not available", FORMAT([Pupils per Teacher], "0.0"))
+
+// Table: KPIS
+Edu Pupils per Class Text =
+IF(ISBLANK([Pupils per Class]), "Not available", FORMAT([Pupils per Class], "0.0"))
+
+// Table: KPIS
+Edu Female Pupils Share Text =
+IF(ISBLANK([Female Pupils Share]), "Not available", FORMAT([Female Pupils Share], "0.0%"))
+
+// Table: KPIS
+Edu Teachers per 10k Text =
+IF(ISBLANK([Teachers per 10000]), "Not available", FORMAT([Teachers per 10000], "0.0"))
+
+// Table: KPIS
+Health Gov Beds Text =
+IF(ISBLANK(SUM(Fact_Health[gov_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_beds]), "#,0"))
+
+// Table: KPIS
+Health Gov Hospitals Text =
+IF(ISBLANK(SUM(Fact_Health[gov_hospitals])), "Not available", FORMAT(SUM(Fact_Health[gov_hospitals]), "#,0"))
+
+// Table: KPIS
+Health ICU Beds Text =
+IF(ISBLANK(SUM(Fact_Health[gov_icu_beds])), "Not available", FORMAT(SUM(Fact_Health[gov_icu_beds]), "#,0"))
+
+// Table: KPIS
+Health Ambulance Text =
+IF(ISBLANK([Ambulance Vehicles per 10000]), "Not available", FORMAT([Ambulance Vehicles per 10000], "0.00"))
+
+// Table: KPIS
+Health Primary Care Text =
+IF(ISBLANK([Primary Care Facilities per 10000]), "Not available", FORMAT([Primary Care Facilities per 10000], "0.00"))
+
+// Table: KPIS
+Health Beds per 10k Text =
+IF(ISBLANK([Government Beds per 10000]), "Not available", FORMAT([Government Beds per 10000], "0.0"))
+
+// Table: KPIS
+Labor Force Text =
+IF(ISBLANK(DIVIDE([Annual Labor Force], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force], 1000000), "0.00"))
+
+// Table: KPIS
+Labor Unemployed Text =
+IF(ISBLANK(DIVIDE([Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Unemployed], 1000000), "0.00"))
+
+// Table: KPIS
+Labor Unemployment Text =
+IF(ISBLANK([Annual Unemployment Rate]), "Not available", FORMAT([Annual Unemployment Rate], "0.0%"))
+
+// Table: KPIS
+Labor Participation Text =
+IF(ISBLANK([Annual Participation Rate]), "Not available", FORMAT([Annual Participation Rate], "0.0%"))
+
+// Table: KPIS
+Labor Employment Ratio Text =
+IF(ISBLANK([Annual Employment to Population]), "Not available", FORMAT([Annual Employment to Population], "0.0%"))
+
+// Table: KPIS
+Labor Employed Text =
+IF(ISBLANK(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000)), "Not available", FORMAT(DIVIDE([Annual Labor Force] - [Annual Unemployed], 1000000), "0.00"))

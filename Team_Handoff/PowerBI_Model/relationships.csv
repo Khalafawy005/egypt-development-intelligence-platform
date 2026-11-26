@@ -1,0 +1,9 @@
+﻿from_table,from_column,to_table,to_column,cardinality,cross_filter,active
+DimGovernorate,governorate_id,FactPopulation,governorate_id,one_to_many,Single,True
+DimGovernorate,governorate_id,FactEducation,governorate_id,one_to_many,Single,True
+DimGovernorate,governorate_id,FactHealth,governorate_id,one_to_many,Single,True
+DimGovernorate,governorate_id,FactLaborAnnual,governorate_id,one_to_many,Single,True
+DimGovernorate,governorate_id,FactEducationStage,governorate_id,one_to_many,Single,True
+DimGovernorate,governorate_id,FactLaborQuarter,governorate_id,one_to_many,Single,True
+DimEducationStage,stage_key,FactEducationStage,stage_key,one_to_many,Single,True
+DimQuarter,period_key,FactLaborQuarter,period_key,one_to_many,Single,True

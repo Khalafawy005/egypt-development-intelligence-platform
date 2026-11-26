@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["DataFolder","Dim_Governorate","Fact_Population","Fact_Education","Fact_Health","Fact_Labor_Annual","Dim_Education_Stage","Fact_Education_Stage","Dim_Quarter","Fact_Labor_Quarter","Governorate_Coordinates"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Dim_Governorate
+ref table Fact_Population
+ref table DateTableTemplate_10cff156-3193-48c8-9c51-c936e4308ef5
+ref table LocalDateTable_133d77d9-1b70-41b6-bd18-c00ad139807e
+ref table Fact_Education
+ref table Fact_Health
+ref table Fact_Labor_Annual
+ref table Dim_Education_Stage
+ref table Fact_Education_Stage
+ref table Dim_Quarter
+ref table Fact_Labor_Quarter
+ref table Governorate_Coordinates
+ref table 'Map Metric'
+ref table KPIS
+
+ref cultureInfo en-US
+

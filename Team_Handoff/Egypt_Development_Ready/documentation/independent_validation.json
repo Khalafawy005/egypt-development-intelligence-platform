@@ -1,0 +1,271 @@
+{
+  "status": "passed",
+  "checks_passed": 66,
+  "checks": [
+    {
+      "check": "all_296724_observations_retained",
+      "passed": true
+    },
+    {
+      "check": "observation_id_unique",
+      "passed": true
+    },
+    {
+      "check": "four_2024_quarters",
+      "passed": true
+    },
+    {
+      "check": "known_observed_governorates",
+      "passed": true
+    },
+    {
+      "check": "source_codes_preserve_leading_zeros",
+      "passed": true
+    },
+    {
+      "check": "age15_filter",
+      "passed": true
+    },
+    {
+      "check": "employed_filter",
+      "passed": true
+    },
+    {
+      "check": "unemployed_filter",
+      "passed": true
+    },
+    {
+      "check": "lf_identity",
+      "passed": true
+    },
+    {
+      "check": "positive_nonmissing_weights",
+      "passed": true
+    },
+    {
+      "check": "quarterly_weight_relation_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "cube_unique_grain",
+      "passed": true
+    },
+    {
+      "check": "cube_preserves_record_counts",
+      "passed": true
+    },
+    {
+      "check": "annual_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "cube_annual_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_1_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_2_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_3_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_4_recompute_labor_force_15plus",
+      "passed": true
+    },
+    {
+      "check": "annual_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "cube_annual_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_1_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_2_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_3_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_4_recompute_employed_15plus",
+      "passed": true
+    },
+    {
+      "check": "annual_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "cube_annual_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_1_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_2_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_3_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_4_recompute_unemployed_15plus",
+      "passed": true
+    },
+    {
+      "check": "annual_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "cube_annual_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_1_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_2_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_3_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "quarter_4_recompute_population_15plus",
+      "passed": true
+    },
+    {
+      "check": "ur_matches_independent_recompute",
+      "passed": true
+    },
+    {
+      "check": "job_details_unique_and_complete",
+      "passed": true
+    },
+    {
+      "check": "unemployment_details_unique_and_complete",
+      "passed": true
+    },
+    {
+      "check": "q4_modules_unique_and_complete",
+      "passed": true
+    },
+    {
+      "check": "monthly_pay_has_monthly_period_only",
+      "passed": true
+    },
+    {
+      "check": "suspect_pay_not_in_monthly_analysis",
+      "passed": true
+    },
+    {
+      "check": "suspect_pay_original_preserved",
+      "passed": true
+    },
+    {
+      "check": "dim_period_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_period_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_governorate_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_governorate_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_sex_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_sex_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_residence_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_residence_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_education_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_education_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_education_group_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_education_group_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_age_group_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_age_group_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "dim_employment_status_unique_key",
+      "passed": true
+    },
+    {
+      "check": "dim_employment_status_referential_integrity",
+      "passed": true
+    },
+    {
+      "check": "sqlite_integrity",
+      "passed": true
+    },
+    {
+      "check": "sqlite_row_count",
+      "passed": true
+    },
+    {
+      "check": "sqlite_weighted_rate",
+      "passed": true
+    },
+    {
+      "check": "sqlite_employed_view",
+      "passed": true
+    },
+    {
+      "check": "all_14_published_benchmarks",
+      "passed": true
+    },
+    {
+      "check": "published_difference_within_declared_tolerances",
+      "passed": true
+    }
+  ],
+  "annual_unemployment_pct": 6.593888145444749
+}

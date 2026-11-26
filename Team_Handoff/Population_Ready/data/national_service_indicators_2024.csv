@@ -1,0 +1,15 @@
+﻿indicator,label_ar,numerator_sum,population_total,value,unit,population_reference_date,scope_caveat
+education_units_per_10k,المدارس والمعاهد حسب النشرة لكل10آلاف نسمة,73231,106556174,6.87252528418,"per10000 residents, all ages",2024-07-01,Contextual all-age population denominator; not an enrollment rate or unique-building count
+education_teachers_per_10k,المدرسون بالتعليم قبل الجامعي لكل10آلاف نسمة,1054816,106556174,98.9915422451,"per10000 residents, all ages",2024-07-01,Contextual all-age population denominator; not pupils per teacher
+education_classes_per_10k,الفصول بالتعليم قبل الجامعي لكل10آلاف نسمة,627947,106556174,58.9310761101,"per10000 residents, all ages",2024-07-01,Not class density; class density is pupils divided by classes
+gov_hospitals_per_10k,المستشفيات الحكومية في نطاق جدول2 لكل10آلاف نسمة,677,106556174,0.0635345634688,"per10000 residents, all ages",2024-07-01,Source table2 coverage only
+gov_beds_per_10k,الأسرة الحكومية في نطاق جدول2 لكل10آلاف نسمة,84225,106556174,7.90428154825,"per10000 residents, all ages",2024-07-01,Source table2 coverage only
+private_reported_hospitals_per_10k,المستشفيات الخاصة المستجيبة لكل10آلاف نسمة,1153,106556174,0.108205837045,"per10000 residents, all ages",2024-07-01,1153 respondents from1529-frame; not complete private sector
+private_reported_beds_per_10k,أسرة المستشفيات الخاصة المستجيبة لكل10آلاف نسمة,36014,106556174,3.37981354323,"per10000 residents, all ages",2024-07-01,Partial response; no response-rate inflation
+covered_hospitals_reported_per_10k,المستشفيات المغطاة بالجداول لكل10آلاف نسمة,1830,106556174,0.171740400514,"per10000 residents, all ages",2024-07-01,Government plus responding private; not every facility in Egypt
+covered_beds_reported_per_10k,الأسرة المغطاة بالجداول لكل10آلاف نسمة,120239,106556174,11.2840950915,"per10000 residents, all ages",2024-07-01,Government plus responding private; affected by source coverage and affiliation
+directorate_physicians_per_10k,أطباء مديريات الشؤون الصحية لكل10آلاف نسمة,88017,106556174,8.26015018144,"per10000 residents, all ages",2024-07-01,"Health affairs directorates only, NOT all doctors"
+directorate_nurses_per_10k,تمريض مديريات الشؤون الصحية لكل10آلاف نسمة,175054,106556174,16.4283300938,"per10000 residents, all ages",2024-07-01,"Health affairs directorates only, NOT all nurses"
+phc_facilities_per_10k,منشآت الرعاية الأولية حسب جدول27 لكل10آلاف نسمة,5206,106556174,0.488568592938,"per10000 residents, all ages",2024-07-01,Published primary-care total; do not add its components again
+ambulance_centers_per_10k,مراكز الإسعاف لكل10آلاف نسمة,1744,106556174,0.163669540162,"per10000 residents, all ages",2024-07-01,Regional subtotal rows excluded
+ambulance_vehicles_per_10k,مركبات الخدمة الإسعافية لكل10آلاف نسمة,3306,106556174,0.310258887486,"per10000 residents, all ages",2024-07-01,"Vehicle counts, not ambulance trips or response times"

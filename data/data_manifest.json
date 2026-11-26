@@ -1,0 +1,100 @@
+{
+  "source_file": "Egypt_Development_Intelligence_Visual_V2.pbix",
+  "source_sha256": "d48ef660effe75b9eea22cae28292b780acbc26e64420d71994998c7fc8d2c39",
+  "encoding": "UTF-8 BOM",
+  "date_format": "YYYY-MM-DD",
+  "numeric_precision": "Original values; shortest round-trip decimal representation; no rounding applied",
+  "null_representation": "Empty CSV field",
+  "tables": [
+    {
+      "table": "Dim_Governorate",
+      "file": "DimGovernorate.csv",
+      "rows": 27,
+      "columns": 4,
+      "null_cells": 0,
+      "sha256": "bdf955b42077bfdc7132187bfe4c2cf51091d9c9f64ff3b2753b8ce92f9c54b1",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Population",
+      "file": "FactPopulation.csv",
+      "rows": 27,
+      "columns": 16,
+      "null_cells": 0,
+      "sha256": "e37e05965a8df4d5ef1ccf4626e144ffc78564655c8a012f0830416801d5c41f",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Education",
+      "file": "FactEducation.csv",
+      "rows": 27,
+      "columns": 17,
+      "null_cells": 0,
+      "sha256": "fe12c23c50f827c1f5403d290fbadfc17358aa3addc6fe78092e9fd2eab1da69",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Health",
+      "file": "FactHealth.csv",
+      "rows": 27,
+      "columns": 44,
+      "null_cells": 90,
+      "sha256": "a2983ecd069cdf6317cc01bdc1b22f35c46ec694e4bf9e51674c5aef0ebbc65f",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Labor_Annual",
+      "file": "FactLaborAnnual.csv",
+      "rows": 26,
+      "columns": 18,
+      "null_cells": 0,
+      "sha256": "1717b8520b10e4565639f0f19c5c0f185d1a69a8d25fb5a6c8a5172b38150eeb",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Dim_Education_Stage",
+      "file": "DimEducationStage.csv",
+      "rows": 15,
+      "columns": 5,
+      "null_cells": 0,
+      "sha256": "3a887bf30282ccd6e8a6455a86ac4396ac4cb79e54a43c64afb69ba3d7d3d639",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Education_Stage",
+      "file": "FactEducationStage.csv",
+      "rows": 405,
+      "columns": 12,
+      "null_cells": 0,
+      "sha256": "2529f1074ee4740132354f6f8375fb26ae792667b3158361fe334ff9f8137c71",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Dim_Quarter",
+      "file": "DimQuarter.csv",
+      "rows": 4,
+      "columns": 4,
+      "null_cells": 0,
+      "sha256": "ba74da0e0f896f9ebcf48de71f9e85429b46461d5182a08504426418b0a8c4c3",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Fact_Labor_Quarter",
+      "file": "FactLaborQuarter.csv",
+      "rows": 104,
+      "columns": 20,
+      "null_cells": 0,
+      "sha256": "5ac6ff353935744249ce17c13b66bb20d04986462d6882d06fe201564adc6a8f",
+      "round_trip_exact": true
+    },
+    {
+      "table": "Governorate_Coordinates",
+      "file": "Governorate_Coordinates.csv",
+      "rows": 27,
+      "columns": 5,
+      "null_cells": 0,
+      "sha256": "450f4ac3ad06ec876e2d7cd540e6a926dd85e535ec96194b53348d201879b689",
+      "round_trip_exact": true
+    }
+  ]
+}

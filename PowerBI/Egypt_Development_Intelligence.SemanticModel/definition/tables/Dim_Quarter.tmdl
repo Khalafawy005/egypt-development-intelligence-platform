@@ -1,0 +1,52 @@
+table Dim_Quarter
+	lineageTag: 318ab20d-678c-49cb-b962-d25c296b6e7d
+
+	column period_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 4628b3a6-c647-47bf-9758-445f47b7a4b6
+		summarizeBy: none
+		sourceColumn: period_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 16391abe-5a32-4440-9035-302b1c34321d
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 560a63cd-e487-446c-a067-c4394d231e28
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter_label
+		dataType: string
+		lineageTag: 2834364b-49cc-4c44-bd34-b78dff10d12a
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Quarter = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimQuarter.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"period_key", Int64.Type}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"quarter_label", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,15 @@
+﻿indicator,numerator,denominator,multiplier,domain,label_ar,numerator_period,denominator_date,scope_caveat
+education_units_per_10k,education_units,population_total,10000,education,المدارس والمعاهد حسب النشرة لكل10آلاف نسمة,academic2023/24,2024-07-01,Contextual all-age population denominator; not an enrollment rate or unique-building count
+education_teachers_per_10k,teachers_total,population_total,10000,education,المدرسون بالتعليم قبل الجامعي لكل10آلاف نسمة,academic2023/24,2024-07-01,Contextual all-age population denominator; not pupils per teacher
+education_classes_per_10k,classes,population_total,10000,education,الفصول بالتعليم قبل الجامعي لكل10آلاف نسمة,academic2023/24,2024-07-01,Not class density; class density is pupils divided by classes
+gov_hospitals_per_10k,gov_hospitals,population_total,10000,health,المستشفيات الحكومية في نطاق جدول2 لكل10آلاف نسمة,calendar2024,2024-07-01,Source table2 coverage only
+gov_beds_per_10k,gov_beds,population_total,10000,health,الأسرة الحكومية في نطاق جدول2 لكل10آلاف نسمة,calendar2024,2024-07-01,Source table2 coverage only
+private_reported_hospitals_per_10k,private_reported_hospitals,population_total,10000,health,المستشفيات الخاصة المستجيبة لكل10آلاف نسمة,calendar2024,2024-07-01,1153 respondents from1529-frame; not complete private sector
+private_reported_beds_per_10k,private_reported_beds,population_total,10000,health,أسرة المستشفيات الخاصة المستجيبة لكل10آلاف نسمة,calendar2024,2024-07-01,Partial response; no response-rate inflation
+covered_hospitals_reported_per_10k,covered_hospitals_reported_sum,population_total,10000,health,المستشفيات المغطاة بالجداول لكل10آلاف نسمة,calendar2024,2024-07-01,Government plus responding private; not every facility in Egypt
+covered_beds_reported_per_10k,covered_beds_reported_sum,population_total,10000,health,الأسرة المغطاة بالجداول لكل10آلاف نسمة,calendar2024,2024-07-01,Government plus responding private; affected by source coverage and affiliation
+directorate_physicians_per_10k,directorate_physicians_total,population_total,10000,health,أطباء مديريات الشؤون الصحية لكل10آلاف نسمة,calendar2024,2024-07-01,"Health affairs directorates only, NOT all doctors"
+directorate_nurses_per_10k,directorate_nurses_total,population_total,10000,health,تمريض مديريات الشؤون الصحية لكل10آلاف نسمة,calendar2024,2024-07-01,"Health affairs directorates only, NOT all nurses"
+phc_facilities_per_10k,phc_primary_care_facilities_total,population_total,10000,health,منشآت الرعاية الأولية حسب جدول27 لكل10آلاف نسمة,calendar2024,2024-07-01,Published primary-care total; do not add its components again
+ambulance_centers_per_10k,ambulance_centers,population_total,10000,health,مراكز الإسعاف لكل10آلاف نسمة,calendar2024,2024-07-01,Regional subtotal rows excluded
+ambulance_vehicles_per_10k,ambulance_vehicles,population_total,10000,health,مركبات الخدمة الإسعافية لكل10آلاف نسمة,calendar2024,2024-07-01,"Vehicle counts, not ambulance trips or response times"

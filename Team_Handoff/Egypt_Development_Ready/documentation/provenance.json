@@ -1,0 +1,22 @@
+{
+  "source_file": "member_info_2024_last.sav",
+  "source_bytes": 1224993814,
+  "source_sha256": "b211eb3cc1f4d49662bf52a64b0500c05599e43c3e5e156ee37c1fb7a35d35aa",
+  "source_rows": 296724,
+  "source_variables": 235,
+  "observed_governorates": 26,
+  "period": "2024 Q1-Q4",
+  "row_grain": "individual survey observation; not guaranteed distinct people across quarters",
+  "catalog_url": "https://metadata.capmas.gov.eg/ar/index.php/catalog/1927",
+  "catalog_warning": "Catalog web dictionary displays 68,312 rows; supplied SAV has 296,724. Same variable schema but not asserted to be the identical public catalog snapshot.",
+  "code_mapping_governorates_url": "https://metadata.capmas.gov.eg/ar/index.php/catalog/1917/variable/F2/V10?name=GOV_CODE",
+  "weight_basis": "Source labels, exact quarterly/annual ratio=4, annual and Q4 benchmark agreement",
+  "source_files_modified": false,
+  "build_seconds": 58.05,
+  "software": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "pyreadstat": "1.3.7"
+  }
+}

@@ -1,0 +1,1841 @@
+{
+  "status": "passed",
+  "checks_passed": 361,
+  "checks": [
+    {
+      "check": "reference_date_in_source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "single_population_summary_table",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27_governorates_plus_national",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_1",
+      "passed": true,
+      "detail": "القاهرة"
+    },
+    {
+      "check": "integer_1_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_1_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_2",
+      "passed": true,
+      "detail": "اإلسكندرية"
+    },
+    {
+      "check": "integer_2_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_2_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_3",
+      "passed": true,
+      "detail": "بور سعيد"
+    },
+    {
+      "check": "integer_3_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_3_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_4",
+      "passed": true,
+      "detail": "السويس"
+    },
+    {
+      "check": "integer_4_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_4_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_11",
+      "passed": true,
+      "detail": "دمياط"
+    },
+    {
+      "check": "integer_11_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_11_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_12",
+      "passed": true,
+      "detail": "الدقهلية"
+    },
+    {
+      "check": "integer_12_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_12_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_13",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_13",
+      "passed": true,
+      "detail": "الشرقية"
+    },
+    {
+      "check": "integer_13_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_13_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_14",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_14",
+      "passed": true,
+      "detail": "القليوبية"
+    },
+    {
+      "check": "integer_14_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_14_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_15",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_15",
+      "passed": true,
+      "detail": "كفر الشيخ"
+    },
+    {
+      "check": "integer_15_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_15_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_16",
+      "passed": true,
+      "detail": "الغربية"
+    },
+    {
+      "check": "integer_16_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_16_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_17",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_17",
+      "passed": true,
+      "detail": "املنوفية"
+    },
+    {
+      "check": "integer_17_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_17_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_18",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_18",
+      "passed": true,
+      "detail": "البحرية"
+    },
+    {
+      "check": "integer_18_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_18_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_19",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_19",
+      "passed": true,
+      "detail": "اإلمساعيلية"
+    },
+    {
+      "check": "integer_19_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_19_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_21",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_21",
+      "passed": true,
+      "detail": "اجليزة"
+    },
+    {
+      "check": "integer_21_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_21_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_22",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_22",
+      "passed": true,
+      "detail": "بنى سويف"
+    },
+    {
+      "check": "integer_22_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_22_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_23",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_23",
+      "passed": true,
+      "detail": "الفيـــوم"
+    },
+    {
+      "check": "integer_23_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_23_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_24",
+      "passed": true,
+      "detail": "املنيــا"
+    },
+    {
+      "check": "integer_24_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_24_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_25",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_25",
+      "passed": true,
+      "detail": "أسيوط"
+    },
+    {
+      "check": "integer_25_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_25_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_26",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_26",
+      "passed": true,
+      "detail": "سوهاج"
+    },
+    {
+      "check": "integer_26_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_26_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_27",
+      "passed": true,
+      "detail": "قنــا"
+    },
+    {
+      "check": "integer_27_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_27_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_28",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_28",
+      "passed": true,
+      "detail": "أسوان"
+    },
+    {
+      "check": "integer_28_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_28_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_29",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_29",
+      "passed": true,
+      "detail": "األقصــر"
+    },
+    {
+      "check": "integer_29_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_29_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_31",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_31",
+      "passed": true,
+      "detail": "البحر األمحــر"
+    },
+    {
+      "check": "integer_31_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_31_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_32",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_32",
+      "passed": true,
+      "detail": "الوادى اجلديد"
+    },
+    {
+      "check": "integer_32_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_32_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_33",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_33",
+      "passed": true,
+      "detail": "مطــروح"
+    },
+    {
+      "check": "integer_33_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_33_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_34",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_34",
+      "passed": true,
+      "detail": "مشال سينــاء"
+    },
+    {
+      "check": "integer_34_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_34_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_35",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "governorate_label_35",
+      "passed": true,
+      "detail": "جنوب سينــاء"
+    },
+    {
+      "check": "integer_35_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_35_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_values_plus_row_label_0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integer_0_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "population_total_gender_identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "population_urban_gender_identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "population_rural_gender_identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "residence_identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "residence_identity_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "residence_identity_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_rural",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_rural_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_rural_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_urban",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_urban_female",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_sum_population_urban_male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national_106556174",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "positive_governorate_population",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "108_disjoint_population_cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "prior27_unique_governorates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "four_domain_join_27",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_population_joined",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_education_units",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_teachers_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_classes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_gov_hospitals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_gov_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_private_reported_hospitals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_private_reported_beds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_covered_hospitals_reported_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_covered_beds_reported_sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_directorate_physicians_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_directorate_nurses_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_phc_primary_care_facilities_total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_ambulance_centers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "complete_nonnegative_numerator_ambulance_vehicles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_calendar_year",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_population_15plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_labor_force_15plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_employed_15plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_unemployed_15plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_unemployment_rate_pct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_participation_rate_pct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_employment_to_population_pct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_records_labor_force_15plus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "labor_field_unchanged_labor_data_available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "north_sinai_labor_missing_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "academic_year_not_rewritten",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "health_denominator_reference_matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_bed_rate_matches_published_11_3_rounding",
+      "passed": true,
+      "detail": {
+        "calculated": 11.28409509147729,
+        "published": 11.3,
+        "source_health_pdf_page": 21
+      }
+    },
+    {
+      "check": "sqlite_integrity",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "table_rows": {
+    "population_governorate_2024": 27,
+    "population_by_residence_sex_2024": 108,
+    "population_national_2024": 1,
+    "development_governorate_master_2024": 27,
+    "national_service_indicators_2024": 14,
+    "indicator_catalog": 14,
+    "dim_governorate": 27
+  },
+  "source_file": "تقديرات السكان _ 2024.pdf",
+  "source_sha256": "7b748dbe29fe07fce553e44818077569b1e7486748f0cbb59ad9afcac6930e29",
+  "source_pages": 123,
+  "extracted_page": 1,
+  "scope": "Governorate summary only; district pages2-123 are not converted or summed.",
+  "population_reference_date": "2024-07-01",
+  "national_population": 106556174,
+  "derived_service_metrics": 14,
+  "source_files_modified": false,
+  "limits": [
+    "No population age bands; cannot calculate age-specific enrollment rates.",
+    "Private hospital details cover responders only; directorate staff is not all staff.",
+    "Education academic2023/24 versus population July2024 is contextual alignment.",
+    "North Sinai lacks supplied labor-force data and remains null.",
+    "No crude district totals are summed due to repeated hierarchical totals.",
+    "Source survey labor denominators and weights remain unchanged."
+  ]
+}

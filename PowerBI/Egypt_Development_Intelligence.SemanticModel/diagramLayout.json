@@ -1,0 +1,177 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 760.43838056855714,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 257.11534597754212,
+            "y": 414.06879124987353
+          },
+          "nodeIndex": "Dim_Governorate",
+          "nodeLineageTag": "a52bafde-121b-4a46-9f17-4d58de93a1ec",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 658.92641428825311
+          },
+          "nodeIndex": "Fact_Education",
+          "nodeLineageTag": "3cf55e38-b8b4-4574-b28c-25ffeb0725cf",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 591.68047562309187,
+            "y": 0
+          },
+          "nodeIndex": "Fact_Health",
+          "nodeLineageTag": "17d872b0-cc26-4c93-a6fb-d5537fc16715",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1629.3998234898856,
+            "y": 654.40611114036528
+          },
+          "nodeIndex": "Fact_Labor_Annual",
+          "nodeLineageTag": "a3f1eaf3-6350-467b-a782-f976c1538d5c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "Fact_Population",
+          "nodeLineageTag": "fb1df70a-fdbe-4cd4-ae9c-670ba7e07f4f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 854.46405409217357,
+            "y": 441.14143143220372
+          },
+          "nodeIndex": "Dim_Education_Stage",
+          "nodeLineageTag": "fb97600b-ddfe-4042-86c3-ea9cd27cc627",
+          "size": {
+            "height": 238.48930639182072,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1131.2774887305827,
+            "y": 0
+          },
+          "nodeIndex": "Fact_Education_Stage",
+          "nodeLineageTag": "48eccf3c-1d79-44eb-a412-0f88336f0bda",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1427.1160849205526,
+            "y": 455.15547807321406
+          },
+          "nodeIndex": "Dim_Quarter",
+          "nodeLineageTag": "318ab20d-678c-49cb-b962-d25c296b6e7d",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1644.2989141564631,
+            "y": 0
+          },
+          "nodeIndex": "Fact_Labor_Quarter",
+          "nodeLineageTag": "650967b6-c940-4c89-9272-428c054a6ddb",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1928.2989141564631,
+            "y": 379.46320714412656
+          },
+          "nodeIndex": "Governorate_Coordinates",
+          "nodeLineageTag": "122d5e41-d32a-4d3c-ab2e-20ae4ac135a2",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2212.2989141564631,
+            "y": 403.46320714412656
+          },
+          "nodeIndex": "Map Metric",
+          "nodeLineageTag": "b4da51c1-a9ff-4833-b7c0-70bbb0a930f8",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2496.2989141564631,
+            "y": 379.46320714412656
+          },
+          "nodeIndex": "KPIS",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 47.446314785322826,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
