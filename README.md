@@ -7,6 +7,12 @@ Open `PowerBI/Egypt_Development_Intelligence.pbip` with a recent Power BI Deskto
 
 The 10 CSVs in `data` are the report snapshot exported from the saved model. Six fact tables contain 27 population rows, 27 education rows, 405 education-stage rows, 27 health rows, 26 annual labor rows and 104 quarterly labor rows.
 
+## Web companion and submission documents
+- Arabic web companion (GitHub Pages, `main` branch, `/docs` folder): https://khalafawy005.github.io/egypt-development-intelligence-platform/
+- [Project description](docs/Project_Description.docx), [documentation](docs/Project_Documentation.docx) and [final presentation](docs/Final_Presentation.pptx).
+
+The Power BI project is the main product. The web page is a static companion view of the same aggregate data.
+
 ## Source structure
 - `Team_Handoff`: original Python cleaning/extraction code, SQL, notebook, dictionaries, aggregate outputs and historical validation records, with the existing relative directory structure preserved.
 - `PowerBI`: current editable report pages and semantic-model TMDL definitions. Report definitions match the separate Reviewed PBIX.
