@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Egypt Development Intelligence Platform</title>
+<style>
+:root{--bg:#0b1422;--top:#111c30;--card:#121e33;--line:#22314d;--ink:#eef2f8;--mute:#a9b6cc;--gold:#e3b85c;--teal:#2fb5a5;--rose:#e57787;--btn:#1d2a44}
+:root.light{--bg:#f4f6fa;--top:#fff;--card:#fff;--line:#d9e0eb;--ink:#14213a;--mute:#55617a;--gold:#a87812;--teal:#12877a;--rose:#bd3d52;--btn:#e6ebf4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px "Segoe UI",system-ui,sans-serif}
+header{background:var(--top);border-bottom:1px solid var(--line);padding:14px 16px}
+.wrap{max-width:1280px;margin:0 auto}h1{margin:0 0 10px;font-weight:400;font-size:26px}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+button{font:inherit;color:var(--ink);background:var(--btn);border:0;border-radius:7px;padding:7px 16px;cursor:pointer}
+button[aria-current="page"]{background:var(--gold);color:#101828;font-weight:600}
+#theme{margin-left:auto}
+main{padding:12px 16px 24px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:14px}
+h2{margin:0;font-size:17px;font-weight:400}
+label{color:var(--mute);font-size:12px}select{display:block;min-width:230px;font:inherit;padding:6px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.kpi span{color:var(--mute)}.kpi b{display:block;color:var(--gold);font-size:28px;margin-top:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h3{margin:0;font-size:16px}.sub{color:var(--mute);font-size:12px;margin:3px 0 10px}
+svg{display:block;width:100%}svg text{fill:var(--mute);font-size:11px}svg .v{fill:var(--ink)}svg .tm{fill:#14213a}
+.axis{stroke:var(--line)}.scroll{max-height:380px;overflow:auto}
+.key{color:var(--mute);font-size:12px;margin-top:6px}.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 5px 0 10px}
+.text p{margin:6px 0}footer{color:var(--mute);font-size:12px;margin-top:16px;line-height:1.6}footer a{color:var(--gold)}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}h1{font-size:20px}.kpi b{font-size:22px}}
+</style></head><body>
+<header><div class="wrap"><h1>Egypt Development Intelligence Platform</h1><nav id="nav"></nav></div></header>
+<main class="wrap">
+<div class="bar"><h2 id="sub"></h2><label>Governorate<select id="gov"></select></label></div>
+<div id="page"></div>
+<footer>Source: CAPMAS | Population: 1 Jul 2024; education: 2023/24; health and labor: 2024. Comparison charts retain all governorates; cards and composition/trend charts reflect the selection. Labor estimates cover 26 supplied governorates; North Sinai is unavailable. Higher resource counts alone do not establish better service quality.<br>Web version of the Power BI report. <a href="https://github.com/Khalafawy005/egypt-development-intelligence-platform">Project source on GitHub</a></footer>
+</main>
+<script>
+const D=__DATA__;
+const PAGES={Overview:'A snapshot of people, learning, healthcare and work.',Population:'Population size, residence and sex composition.',Education:'Pupils, teachers and classroom load.',Healthcare:'Reported government capacity, primary care and ambulance resources.','Labor Market':'Employment and unemployment among people aged 15+.','Data Guide':'Sources, definitions and interpretation'};
+const $=s=>document.querySelector(s);let page='Overview',sel='';
+const sum=(a,f)=>a.reduce((t,x)=>t+(f(x)||0),0);
+const area=()=>sel===''?D:[D[+sel]];
+const f0=v=>v==null?'Not available':Math.round(v).toLocaleString('en-US');
+const fx=(v,d=1)=>v==null||!isFinite(v)?'Not available':v.toFixed(d);
+const pc=v=>v==null||!isFinite(v)?'Not available':(v*100).toFixed(1)+'%';
+const M=v=>(v/1e6).toFixed(1)+'M';
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const lab=()=>area().filter(g=>g.lab).map(g=>g.lab);
+const ratio=(a,n,d)=>a.length?sum(a,x=>x[n])/sum(a,x=>x[d]):null;
+const kpis=l=>'<div class="kpis">'+l.map(([t,v])=>`<div class="box kpi"><span>${t}</span><b>${v}</b></div>`).join('')+'</div>';
+let charts=[];
+function box(title,sub,draw,cls=''){const id='c'+charts.length;charts.push([id,draw]);return `<div class="box"><h3>${title}</h3><div class="sub">${sub}</div><div id="${id}" class="${cls}"></div></div>`}
+const svg=(w,h,body,label)=>`<svg viewBox="0 0 ${w} ${h}" height="${h}" role="img" aria-label="${label}">${body}</svg>`;
+const key=l=>'<div class="key">'+l.map(([n,c])=>`<i style="background:var(--${c})"></i>${n}`).join('')+'</div>';
+const nice=m=>{const p=10**Math.floor(Math.log10(m||1));return [1,2,2.5,5,10].map(k=>k*p).find(v=>v>=m)};
+function bars(rows,fmt,names=['']){return w=>{const L=100,R=52,max=nice(Math.max(...rows.map(r=>sum(r[1],v=>v)))),h=rows.length*(rows.length>12?18:30);const step=h/rows.length;
+ return svg(w,h,rows.map(([n,vals,on],i)=>{let x=L;const y=i*step;const seg=vals.map((v,j)=>{const bw=(v||0)/max*(w-L-R);const s=`<rect x="${x}" y="${y+step*.2}" width="${bw}" height="${step*.6}" fill="var(--${j?'gold':'teal'})"><title>${esc(n)} ${names[j]}: ${fmt(v||0)}</title></rect>`;x+=bw;return s}).join('');
+ return `<text x="${L-8}" y="${y+step/2+4}" text-anchor="end" class="${on?'v':''}" ${on?'font-weight="700"':''}>${esc(n)}</text>${seg}<text class="v" x="${x+6}" y="${y+step/2+4}">${fmt(sum(vals,v=>v))}</text>`}).join(''),'Bar chart')+(names.length>1?key([[names[0],'teal'],[names[1],'gold']]):'')}}
+function scatter(pts,xl,yl){return w=>{const h=300,L=44,B=36,xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),x0=Math.floor(Math.min(...xs)/5)*5,x1=x0+4*nice((Math.max(...xs)-x0)/4),y1=nice(Math.max(...ys)),r=Math.max(...pts.map(p=>p.s));
+ const X=v=>L+(v-x0)/(x1-x0)*(w-L-24),Y=v=>h-B-v/y1*(h-B-22);let g='';
+ for(let i=0;i<=4;i++){const v=y1*i/4,u=x0+(x1-x0)*i/4;g+=`<line class="axis" x1="${L}" x2="${w-12}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${+v.toFixed(1)}</text><text x="${X(u)}" y="${h-B+15}" text-anchor="middle">${+u.toFixed(1)}</text>`}
+ g+=pts.map(p=>`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${3+Math.sqrt(p.s/r)*13}" fill="var(--${p.on?'gold':'teal'})" fill-opacity=".75"><title>${esc(p.n)}: ${xl} ${p.x.toFixed(1)}, ${yl} ${p.y.toFixed(2)}</title></circle>`).join('');
+ return svg(w,h,g+`<text x="${(w+L)/2}" y="${h-3}" text-anchor="middle">${xl}</text><text x="4" y="11">${yl}</text>`,'Scatter chart')}}
+function donut(parts){return w=>{const t=sum(parts,p=>p[1]);if(!t)return '<p>Not available</p>';const C=2*Math.PI*52;let o=0;
+ return svg(w,140,parts.map(([n,v,c])=>{const l=v/t*C,s=`<circle cx="${w/2}" cy="70" r="52" fill="none" stroke="var(--${c})" stroke-width="24" stroke-dasharray="${l} ${C-l}" stroke-dashoffset="${-o}" transform="rotate(-90 ${w/2} 70)"><title>${n}: ${f0(v)}</title></circle>`;o+=l;return s}).join(''),'Donut chart')+key(parts.map(([n,v,c])=>[`${n} ${(v/t*100).toFixed(2)}%`,c]))}}
+function treemap(items){return w=>{const h=340;let out='';(function split(a,x,y,W,H){if(a.length===1){const [n,v]=a[0];out+=`<rect x="${x}" y="${y}" width="${W}" height="${H}" fill="#e3b85c" stroke="var(--card)" stroke-width="2"><title>${esc(n)}: ${f0(v)}</title></rect>`+(W>n.length*6.5+8&&H>18?`<text class="tm" style="fill:#14213a" x="${x+5}" y="${y+15}">${esc(n)}</text>`:'');return}
+ const t=sum(a,i=>i[1]);let s=0,k=0;while(k<a.length-1&&s+a[k][1]/2<t/2)s+=a[k++][1];k=k||1;s=sum(a.slice(0,k),i=>i[1]);const f=s/t;
+ if(W>H){split(a.slice(0,k),x,y,W*f,H);split(a.slice(k),x+W*f,y,W*(1-f),H)}else{split(a.slice(0,k),x,y,W,H*f);split(a.slice(k),x,y+H*f,W,H*(1-f))}})(items,0,0,w,h);return svg(w,h,out,'Treemap')}}
+const STAGE={agricultural_secondary:'Agricultural secondary',commercial_secondary:'Commercial secondary',community:'Community education',community_education:'Community education',general_secondary:'General secondary',hotel_secondary:'Hotel secondary',industrial_secondary:'Industrial secondary',preparatory:'Preparatory',pre_primary:'Pre-primary',primary:'Primary',qiraat:"Qira'at",secondary:'Secondary',special:'Special education',special_education:'Special education'};
+const stageName=k=>STAGE[k]||k.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase());
+function stages(){const m={};area().forEach(g=>Object.entries(g.stage).forEach(([k,v])=>{const t=m[stageName(k)]||(m[stageName(k)]=[0,0]);t[0]+=v[0];t[1]+=v[1]}));
+ const rows=Object.keys(m).sort().map(k=>[k,m[k],false]);return w=>{const max=nice(Math.max(...rows.map(r=>Math.max(...r[1])))),L=142,R=62,step=28;
+ return svg(w,rows.length*step,rows.map(([n,v],i)=>`<text x="${L-8}" y="${i*step+17}" text-anchor="end">${esc(n)}</text>`+v.map((x,j)=>`<rect x="${L}" y="${i*step+3+j*11}" width="${x/max*(w-L-R)}" height="10" fill="var(--${j?'gold':'teal'})"><title>${n} ${j?'female':'male'}: ${f0(x)}</title></rect>`).join('')+`<text class="v" x="${L+Math.max(...v)/max*(w-L-R)+6}" y="${i*step+17}">${f0(v[0]+v[1])}</text>`).join(''),'Pupils by stage and sex')+key([['Male pupils','teal'],['Female pupils','gold']])}}
+function trend(){const a=area();const v=[1,2,3,4].map(q=>{const r=a.map(g=>g.q[q]).filter(Boolean);const x=ratio(r,'unemployed_15plus','labor_force_15plus');return x==null?null:x*100});
+ return w=>{if(v[0]==null)return '<p>Not available</p>';const h=330,L=40,max=nice(Math.max(...v)*1.15),X=i=>L+30+i*(w-L-70)/3,Y=y=>h-28-y/max*(h-50);let g='';
+ for(let i=0;i<=4;i++){const t=max*i/4;g+=`<line class="axis" x1="${L}" x2="${w}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${+t.toFixed(2)}%</text>`}
+ g+=`<polyline fill="none" stroke="var(--rose)" stroke-width="2.5" points="${v.map((y,i)=>X(i)+','+Y(y)).join(' ')}"/>`+v.map((y,i)=>`<circle cx="${X(i)}" cy="${Y(y)}" r="4" fill="var(--rose)"/><text class="v" x="${X(i)}" y="${Y(y)-9}" text-anchor="middle">${y.toFixed(2)}%</text><text x="${X(i)}" y="${h-8}" text-anchor="middle">2024 Q${i+1}</text>`).join('');return svg(w,h,g,'Quarterly unemployment')}}
+const rank=(f,n)=>D.map((g,i)=>({g,i,v:f(g)})).filter(o=>o.v!=null).sort((a,b)=>b.v-a.v).slice(0,n);
+const isSel=i=>sel!==''&&+sel===i;
+const pts=(x,y,s)=>D.map((g,i)=>({n:g.name,x:x(g),y:y(g),s:s(g),on:isSel(i)}));
+const text=(t,l)=>`<div class="box text"><h3>${t}</h3>${l.map(x=>`<p>${x}</p>`).join('')}</div>`;
+const V={
+Overview(){const a=area(),l=lab();return kpis([['Population (millions)',fx(sum(a,g=>g.population_total)/1e6)],['Pupils (millions)',fx(sum(a,g=>g.pupils_total)/1e6)],['Government hospital beds',f0(sum(a,g=>g.gov_beds))],['Unemployment rate (age 15+)',pc(ratio(l,'unemployed_15plus','labor_force_15plus'))]])+'<div class="grid">'+
+ box('Largest 10 governorates by population','National comparison; residents on 1 July 2024',bars(rank(g=>g.population_total,10).map(o=>[o.g.name,[o.v],isSel(o.i)]),M))+
+ box('Classroom load and hospital capacity','Each bubble is a governorate; size = residents. Compare patterns, not causal effects.',scatter(pts(g=>g.pupils_total/g.classes,g=>g.gov_beds/g.population_total*1e4,g=>g.population_total),'Pupils per class','Government beds per 10,000'))+'</div><div style="margin-top:16px">'+
+ text('Egypt reference | period-specific context',['45.4 pupils per class, school year 2023/24.','44.2% labor-force participation, age 15+, 26 supplied governorates.','39.5% of residents live in the five largest governorates, 1 July 2024.'])+'</div>'},
+Population(){const a=area(),p=sum(a,g=>g.population_total);return kpis([['Population (millions)',fx(p/1e6,2)],['Urban share',pc(sum(a,g=>g.population_urban)/p)],['Rural share',pc(sum(a,g=>g.population_rural)/p)],['Female share',pc(sum(a,g=>g.population_female)/p)]])+'<div class="grid">'+
+ box("Share of Egypt's population",'Tile area represents population; all governorates stay visible.',treemap(rank(g=>g.population_total,27).map(o=>[o.g.name,o.v])))+'<div style="display:grid;gap:16px">'+
+ box('Population by sex','Selected area; male and female residents.',donut([['Male',sum(a,g=>g.population_male),'teal'],['Female',sum(a,g=>g.population_female),'gold']]))+
+ box('Largest 7 governorates','National comparison; estimate on 1 July 2024.',bars(rank(g=>g.population_total,7).map(o=>[o.g.name,[o.v],isSel(o.i)]),M))+'</div></div>'},
+Education(){const a=area(),p=sum(a,g=>g.pupils_total),t=sum(a,g=>g.teachers_total);return kpis([['Pupils (millions)',fx(p/1e6,2)],['Teachers',f0(t)],['Pupils per class',fx(p/sum(a,g=>g.classes))],['Pupils per teacher',fx(p/t)]])+'<div class="grid">'+
+ box('Pupils by education stage and sex','School year 2023/24; supplied systems combined by stage.',stages())+
+ box('Teaching and classroom load','All governorates; bubble size = pupils.',scatter(pts(g=>g.pupils_total/g.teachers_total,g=>g.pupils_total/g.classes,g=>g.pupils_total),'Pupils per teacher','Pupils per class'))+'</div>'},
+Healthcare(){const a=area(),p=sum(a,g=>g.population_total),per=k=>sum(a,g=>g[k])/p*1e4;return kpis([['Government hospital beds',f0(sum(a,g=>g.gov_beds))],['Government beds per 10,000',fx(per('gov_beds'))],['Primary care facilities per 10,000',fx(per('phc_primary_care_facilities_total'),2)],['Ambulance vehicles per 10,000',fx(per('ambulance_vehicles'),2)]])+'<div class="grid">'+
+ box('Reported hospital beds by sector','Government and responding private hospitals; private coverage is incomplete.',bars(rank(g=>(g.gov_beds||0)+(g.private_reported_beds||0),27).map(o=>[o.g.name,[o.g.gov_beds,o.g.private_reported_beds],isSel(o.i)]),f0,['Government beds','Responding private beds']),'scroll')+
+ box('Beds and ambulance availability','All governorates; per 10,000 residents. Bubble size = population.',scatter(pts(g=>g.gov_beds/g.population_total*1e4,g=>g.ambulance_vehicles/g.population_total*1e4,g=>g.population_total),'Government beds per 10,000','Ambulance vehicles per 10,000'))+'</div>'},
+'Labor Market'(){const l=lab(),n=k=>l.length?fx(sum(l,x=>x[k])/1e6,2):'Not available';return kpis([['Labor force (millions)',n('labor_force_15plus')],['Employed people (millions)',n('employed_15plus')],['Unemployed people (millions)',n('unemployed_15plus')],['Unemployment rate (age 15+)',pc(ratio(l,'unemployed_15plus','labor_force_15plus'))]])+'<div class="grid">'+
+ box('Unemployment through 2024','Selected area; four quarterly weighted estimates, age 15+.',trend())+'<div style="display:grid;gap:16px">'+
+ box('Highest 7 unemployment rates','26 supplied governorates; differences are not significance tests.',bars(rank(g=>g.lab?g.lab.unemployed_15plus/g.lab.labor_force_15plus*100:null,7).map(o=>[o.g.name,[o.v],isSel(o.i)]),v=>v.toFixed(1)+'%'))+
+ box('Employment within the labor force','Selected area; annual weighted estimates, age 15+.',donut(l.length?[['Employed',sum(l,x=>x.employed_15plus),'teal'],['Unemployed',sum(l,x=>x.unemployed_15plus),'gold']]:[]))+'</div></div>'},
+'Data Guide'(){return '<div class="grid">'+
+ text('Periods and coverage',['Population: 1 July 2024; 27 governorates; residents inside Egypt.','Education: school year 2023/24; supplied pre-university systems.','Healthcare: 2024; government + responding private capacity.','Labor: 2024; 26 supplied governorates; age 15+; survey weighted.','North Sinai labor observations are unavailable, not zero.'])+
+ text('How to read the indicators',['Unemployment = unemployed people / labor force.','Participation = labor force / population aged 15+.','Pupils per class = total pupils / total reported classes.','Beds per 10,000 = reported beds / residents x 10,000.','Ratios use summed counts; percentages are not added.'])+
+ text('Evidence and limits',['Private hospital details: 1,153 respondents from a frame of 1,529.','Workforce counts cover Health Affairs Directorates only.','Bed counts do not establish care quality or travel-time access.','Survey point estimates do not establish significant differences.','An association across governorates does not establish causation.'])+
+ text('Using this page',['The governorate choice is kept across pages.','National comparison charts keep every governorate and highlight the selected one.','Cards and composition charts follow the selected governorate.','Point at a bar or bubble to see its value.'])+'</div>'}};
+function paint(){charts.forEach(([id,draw])=>{const e=document.getElementById(id);e.innerHTML=draw(Math.max(260,e.clientWidth))})}
+function render(){charts=[];$('#sub').textContent=page+' | '+PAGES[page];$('#page').innerHTML=V[page]();paint();
+ document.querySelectorAll('[data-p]').forEach(b=>b.dataset.p===page?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'))}
+$('#nav').innerHTML=Object.keys(PAGES).map(p=>`<button data-p="${p}">${p}</button>`).join('')+'<button id="theme">Light</button>';
+$('#nav').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='theme'){const on=document.documentElement.classList.toggle('light');b.textContent=on?'Dark':'Light';return}page=b.dataset.p;render()};
+$('#gov').innerHTML='<option value="">All</option>'+D.map((g,i)=>[g.name,i]).sort().map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');
+$('#gov').onchange=e=>{sel=e.target.value;render()};
+let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(paint,150)});
+render();
+</script></body></html>
