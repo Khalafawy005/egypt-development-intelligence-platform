@@ -10,6 +10,9 @@ The 10 CSVs in `data` are the report snapshot exported from the saved model. Six
 ## Submission documents
 [Project description](docs/Project_Description.docx), [documentation](docs/Project_Documentation.docx) and [final presentation](docs/Final_Presentation.pptx).
 
+## Live web version
+https://khalafawy005.github.io/egypt-development-intelligence-platform/ (GitHub Pages, `main` branch, `/docs`). A static English page with the same six report pages, built by `python tools/build_web.py`. It is not an embedded Power BI report.
+
 ## Source structure
 - `Team_Handoff`: original Python cleaning/extraction code, SQL, notebook, dictionaries, aggregate outputs and historical validation records, with the existing relative directory structure preserved.
 - `PowerBI`: current editable report pages and semantic-model TMDL definitions. Report definitions match the separate Reviewed PBIX.
